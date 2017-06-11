@@ -1,26 +1,25 @@
-Yleisimmät käyttötapaukset 
+# Yleisimmät käyttötapaukset 
 <ul>
-<li>[Pinta-alaraportti](p1)<li>
-<li><a href="p1">1. Pinta-alaraportti </a></li>
-<li>[2. Pituudet. Ajoradat ja kevyen liikenteen väylät pintamateriaaleittain. km.](#C5)</li>
+<li>1. Pinta-alaraportti</li>
+<li>2. Pituudet. Ajoradat ja kevyen liikenteen väylät pintamateriaaleittain. km.</li>
 <li>3. Jätelistat. Roskakorin tai syväkeräyssäiliön sijainti, osoite, merkki ja malli. </li>
 <li>4. Puiden hoitotoimenpiteet. </li>
 </ul>
   
-(#p1)1. Pinta-alaraportti 
+## 1. Pinta-alaraportti 
 Erilliset aluetaulut kaduille ja viheralueille
 
-`EXPLAIN ANALYZE`
-`SELECT SUM(ST_Area(geom)) AS pintaala, `
-`maintenanceclasstext`
-`FROM katu`
-`GROUP BY maintenanceclasstext`
-`UNION `
-`SELECT SUM(ST_Area(geom)) AS pintaala, `
-`maintenanceclasstext`
-`FROM viher`
-`GROUP BY maintenanceclasstext`
-`;`
+> `EXPLAIN ANALYZE`
+> `SELECT SUM(ST_Area(geom)) AS pintaala, `
+> `maintenanceclasstext`
+> `FROM katu`
+> `GROUP BY maintenanceclasstext`
+> `UNION `
+> `SELECT SUM(ST_Area(geom)) AS pintaala, `
+> `maintenanceclasstext`
+> `FROM viher`
+> `GROUP BY maintenanceclasstext`
+> `;`
 
 HashAggregate  (cost=20264.24..20264.45 rows=21 width=546) (actual time=1092.138..1092.143 rows=23 loops=1)
   Group Key: (sum(st_area(katu.geom))), katu.maintenanceclasstext
