@@ -1,6 +1,6 @@
 Yleisimmät käyttötapaukset 
 [1. Pinta-alaraportti ](#C4)
-2. Pituudet. Ajoradat ja kevyen liikenteen väylät pintamateriaaleittain. km.
+[2. Pituudet. Ajoradat ja kevyen liikenteen väylät pintamateriaaleittain. km.](#C5)
 3. Jätelistat. Roskakorin tai syväkeräyssäiliön sijainti, osoite, merkki ja malli. 
 4. Puiden hoitotoimenpiteet. 
   
@@ -45,3 +45,5 @@ HashAggregate  (cost=17852.80..17853.00 rows=20 width=463) (actual time=439.457.
   ->  Seq Scan on assetarea  (cost=0.00..16483.60 rows=182560 width=463) (actual time=0.025..78.140 rows=182560 loops=1)
 Planning time: 0.045 ms
 Execution time: 439.510 ms
+
+<h2 id="C5">2. Pituudet</h2> 
