@@ -4,7 +4,7 @@ Yleisimmät käyttötapaukset
 3. Jätelistat. Roskakorin tai syväkeräyssäiliön sijainti, osoite, merkki ja malli. 
 4. Puiden hoitotoimenpiteet. 
   
-<h2 id="C4">1. Pinta-alaraportti </h2> 
+<h2 id="#C4">1. Pinta-alaraportti </h2> 
 Erilliset aluetaulut kaduille ja viheralueille
 
 `EXPLAIN ANALYZE`
@@ -46,4 +46,4 @@ HashAggregate  (cost=17852.80..17853.00 rows=20 width=463) (actual time=439.457.
 Planning time: 0.045 ms
 Execution time: 439.510 ms
 
-<h2 id="C5">2. Pituudet</h2> 
+<h2 id="#C5">2. Pituudet</h2> 
