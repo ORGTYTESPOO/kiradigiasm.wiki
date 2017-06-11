@@ -9,17 +9,17 @@
 ## 1. Pinta-alaraportti 
 Erilliset aluetaulut kaduille ja viheralueille
 
-* > `EXPLAIN ANALYZE`
-* > `SELECT SUM(ST_Area(geom)) AS pintaala, `
-* > `maintenanceclasstext`
-* > `FROM katu`
-* > `GROUP BY maintenanceclasstext`
-* > `UNION `
-* > `SELECT SUM(ST_Area(geom)) AS pintaala, `
-* > `maintenanceclasstext`
-* > `FROM viher`
-* > `GROUP BY maintenanceclasstext`
-* > `;`
+1.   `EXPLAIN ANALYZE`
+1.   `SELECT SUM(ST_Area(geom)) AS pintaala, `
+1.   `maintenanceclasstext`
+1.   `FROM katu`
+1.   `GROUP BY maintenanceclasstext`
+1.   `UNION `
+1.   `SELECT SUM(ST_Area(geom)) AS pintaala, `
+1.   `maintenanceclasstext`
+1.   `FROM viher`
+1.   `GROUP BY maintenanceclasstext`
+1.   `;`
 
 * `HashAggregate  (cost=20264.24..20264.45 rows=21 width=546) (actual time=1092.138..1092.143 rows=23 loops=1)`
 * `  Group Key: (sum(st_area(katu.geom))), katu.maintenanceclasstext`
