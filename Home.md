@@ -6,7 +6,7 @@ Yleisimmät käyttötapaukset
 <li>4. Puiden hoitotoimenpiteet. 
 </ul>
   
-#C4 <h2>1. Pinta-alaraportti </h2> 
+<h2 id="C4">1. Pinta-alaraportti </h2> 
 Erilliset aluetaulut kaduille ja viheralueille
 
 `EXPLAIN ANALYZE`
