@@ -7,7 +7,7 @@
 </ul>
   
 ## 1. Pinta-alaraportti 
-Erilliset aluetaulut kaduille ja viheralueille
+### 1.1 Erilliset aluetaulut kaduille ja viheralueille
 
 1.   `EXPLAIN ANALYZE`
 1.   `SELECT SUM(ST_Area(geom)) AS pintaala, `
@@ -33,7 +33,7 @@ Erilliset aluetaulut kaduille ja viheralueille
 * `Planning time: 0.081 ms`
 * `Execution time: 1092.224 ms`
 
-Yhdistetyt aluetaulut
+### 1.2 Yhdistetyt aluetaulut
 
 1. `EXPLAIN ANALYZE`
 1. `SELECT SUM(ST_Area(geom)) AS pintaala, `
@@ -48,4 +48,4 @@ Yhdistetyt aluetaulut
 * ` Planning time: 0.045 ms`
 * ` Execution time: 439.510 ms`
 
-<h2 id="#C5">2. Pituudet</h2> 
+## 2. Pituudet
