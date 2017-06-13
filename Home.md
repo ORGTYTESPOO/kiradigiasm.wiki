@@ -1,9 +1,10 @@
 # Yleisimmät käyttötapaukset 
 <ul>
-<li>1. Pinta-alaraportti</li>
-<li>2. Pituudet. Ajoradat ja kevyen liikenteen väylät pintamateriaaleittain. km.</li>
-<li>3. Jätelistat. Roskakorin tai syväkeräyssäiliön sijainti, osoite, merkki ja malli. </li>
-<li>4. Puiden hoitotoimenpiteet. </li>
+<li>Pinta-alaraportti (ajantasaisuus kerran yössä)</li>
+<li>Liikennemerkkien operatiivinen päivittäminen (max. 10 kpl insert) </li>
+<li>Pituudet. Ajoradat ja kevyen liikenteen väylät pintamateriaaleittain. km.</li>
+<li>Jätelistat. Roskakorin tai syväkeräyssäiliön sijainti, osoite, merkki ja malli. </li>
+<li>Puiden hoitotoimenpiteet. </li>
 </ul>
   
 ## 1. Pinta-alaraportti 
