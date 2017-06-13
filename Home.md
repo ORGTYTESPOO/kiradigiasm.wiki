@@ -1,9 +1,11 @@
 # Yleisimmät käyttötapaukset 
 <ul>
 <li>Pinta-alaraportti (ajantasaisuus kerran yössä)</li>
-<li>Liikennemerkkien operatiivinen päivittäminen (max. 10 kpl insert) </li>
+<li>Varusteiden operatiivinen päivittäminen (max. 500 kpl update) </li>
+<li>Varusteiden operatiivinen lisääminen (max. 10 kpl insert) </li>
+<li>Varusteiden operatiivinen poistaminen (max. 10 kpl update) </li>
 <li>Pituudet. Ajoradat ja kevyen liikenteen väylät pintamateriaaleittain. km.</li>
-<li>Jätelistat. Roskakorin tai syväkeräyssäiliön sijainti, osoite, merkki ja malli. </li>
+<li>Varustelistat. Kaikkien varusteiden sijainti, osoite, merkki ja malli. </li>
 <li>Puiden hoitotoimenpiteet. </li>
 </ul>
   
