@@ -3,11 +3,11 @@
 * [landuse](landuse) 
 * [maintenanceClass](maintenanceClass) 
 * [winterMaintenance](winterMaintenance) 
-* owner 
-* possessor
-* assetStatus
-* partClass
-* planNumber
-* condition
+* [owner](owner) 
+* [possessor](possessor)
+* [assetStatus](assetStatus)
+* [partClass](partClass)
+* [planNumber](planNumber)
+* [condition](condition)
 * [surface material](surfacematerial)
 * [traffic calming](trafficcalming)
