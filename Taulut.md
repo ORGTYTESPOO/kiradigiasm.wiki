@@ -1,2 +1,2 @@
 1.Asset
-2.Equipment
+1.Equipment
