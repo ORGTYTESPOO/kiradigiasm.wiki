@@ -1,0 +1,1 @@
+Owner kertoo omaisuuden omistajan.
