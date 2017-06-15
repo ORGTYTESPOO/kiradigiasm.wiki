@@ -1,3 +1,8 @@
+### Selite
+Surfacematerial kertoo, mistä pintamateriaalista omaisuus on valmistettu.
+***
+### Tyypilliset arvot
+***
 | Column  | Description  | Picture  |
 |----|-----|------|
 | AA | Avoin asfalttibetoni ||
