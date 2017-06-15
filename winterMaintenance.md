@@ -1,0 +1,1 @@
+WinterMaintenance attribuutti kertoo, onko kohteella talvikunnossapitoa.
