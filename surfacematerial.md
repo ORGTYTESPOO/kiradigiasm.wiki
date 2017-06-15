@@ -1,10 +1,10 @@
 | Column  | Description  |
 |----|-----|
 | AA | Avoin asfalttibetoni |
-| AB ||
-| ABK ||
-| Betonikivipäällyste(sidekiveys)||
-| Betonikivipäällyste(sidekiveys)||
+| AB | Asfalttibetoni|
+| ABK | Avoin asfalttibetoni|
+| Betonikivipäällyste(sidekiveys)| laatoitus|
+| Betonikivipäällyste(sidekiveys)| laatoitus|
 | Betonilaatta||
 | Betoniliukuvalukivi ||
 | Betonireunakivi||
@@ -14,7 +14,7 @@
 | KBAB||
 | Kenttäkivi (seulanpää kivestä)||
 | Kivituhka||
-| saumausmassa||
+| Saumausmassa||
 | Kuorihiekka||
 | Noppakivi||
 | Nupukivi||
