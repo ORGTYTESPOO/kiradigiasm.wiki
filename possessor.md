@@ -1,0 +1,1 @@
+Possessor kertoo omaisuuden haltijan.
