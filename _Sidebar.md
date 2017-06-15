@@ -9,3 +9,4 @@
 * partClass
 * planNumber
 * condition
+* surface material
