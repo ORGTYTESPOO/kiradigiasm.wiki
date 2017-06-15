@@ -9,5 +9,5 @@
 * partClass
 * planNumber
 * condition
-* surface material
+* [surface material](surfacematerial)
 * traffic calming
