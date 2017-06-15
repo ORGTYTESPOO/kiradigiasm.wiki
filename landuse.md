@@ -1,0 +1,1 @@
+Landuse = käyttötyyppi tai toiminnallinen luokka
