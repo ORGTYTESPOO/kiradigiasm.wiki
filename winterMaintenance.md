@@ -1,1 +1,1 @@
-WinterMaintenance-attribuutti kertoo, onko kohteella talvikunnossapitoa.
+WinterMaintenance-attribuutti kertoo, onko omaisuus talvikunnossapidossa.
