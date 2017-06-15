@@ -1,7 +1,7 @@
 1. [Tehokkuustestit](Home)
 1. Attributes
 * [landuse](landuse) 
-* maintenanceClass 
+* [maintenanceClass](maintenanceClass) 
 * winterMaintenace 
 * owner 
 * possessor
