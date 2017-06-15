@@ -1,6 +1,7 @@
 **Selite**
 ***
 MaintenanceClass kertoo omaisuuden kunnossapitoluokan
+
 **Tyypilliset arvot**
 ***
 | Kunnossapitoluokka  | Selite  |
