@@ -1,11 +1,10 @@
-Description
-
+Selite
 ***
 
 Landuse = käyttötyyppi tai toiminnallinen luokka
 
 
-Common values
+Tyypilliset arvot
 
 ***
 1. 
