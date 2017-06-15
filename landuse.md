@@ -1,7 +1,7 @@
 Selite
 ***
 
-Landuse = käyttötyyppi tai toiminnallinen luokka
+Landuseon on alueen käyttötyyppi tai toiminnallinen luokka
 
 
 Tyypilliset arvot
