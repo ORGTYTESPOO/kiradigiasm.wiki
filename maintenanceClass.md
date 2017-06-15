@@ -1,0 +1,1 @@
+maintenanceClass = Kunnossapitoluokka.
