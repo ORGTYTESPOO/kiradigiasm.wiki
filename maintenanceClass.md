@@ -1,1 +1,1 @@
-maintenanceClass = Kunnossapitoluokka.
+MaintenanceClass kertoo omaisuuden kunnossapitoluokan
