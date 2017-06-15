@@ -3,8 +3,8 @@
 | AA | Avoin asfalttibetoni ||
 | AB | Asfalttibetoni||
 | ABK | Avoin asfalttibetoni||
-| Betonikivipäällyste(sidekiveys)| laatoitus||
-| Betonikivipäällyste(sidekiveys)| laatoitus||
+| Betonikivipäällyste(sidekiveys)| Laatoitus||
+| Betonikivipäällyste(sidekiveys)| Laatoitus||
 | Betonilaatta|||
 | Betoniliukuvalukivi |||
 | Betonireunakivi|||
