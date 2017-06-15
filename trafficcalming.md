@@ -8,9 +8,14 @@ Hidastetyypit
 
 ![Korotettualue](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/korotettualue.jpg?ssl=1&w=450)
 
-* Korotetut liittymäalueet
+* Korotettu liittymäalue
 
 ![Korotetutliittymäalueet](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/korotettuliittymc3a4.jpg?ssl=1&w=450)
+
+* Tyynyhidaste
+
+![Tyynyhidaste](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tyynyhidaste.jpg?ssl=1&w=450)
+
 
 
 
