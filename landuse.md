@@ -1,7 +1,7 @@
 ****Selite****
 ***
 
-Landuseon on alueen käyttötyyppi tai toiminnallinen luokka
+Landuse tarkoittaa alueen käyttötyyppiä tai toiminnallista luokkaa.
 
 
 
