@@ -2,7 +2,7 @@
 1. Attributes
 * [landuse](landuse) 
 * [maintenanceClass](maintenanceClass) 
-* winterMaintenance 
+* [winterMaintenance](winterMaintenance) 
 * owner 
 * possessor
 * assetStatus
