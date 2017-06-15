@@ -1,4 +1,4 @@
-| Column  | Description  |
+| Column  | Description  | Picture |
 |----|-----|
 | AA | Avoin asfalttibetoni |
 | AB | Asfalttibetoni|
