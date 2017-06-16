@@ -1,7 +1,7 @@
 ### Selite
 ***
 
-Landuse tarkoittaa alueen käyttötyyppiä tai toiminnallista luokkaa.
+Alueen käyttötyyppi tai toiminnallinen luokka.
 
 ### Tyypilliset arvot
 
