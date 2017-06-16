@@ -9,6 +9,7 @@ Katuosalaji
   * Moottoriajoneuvo liikenteelle tarkoitettu katuosuus
 * Kevyt liikenne
   * Kevyelle liikenteelle, kuten kävelylle ja pyöräilylle tarkoitettu katuosuus
+***
 Viheralueosalaji
 * Kiinteistön piha
 * Liikennevihreä
