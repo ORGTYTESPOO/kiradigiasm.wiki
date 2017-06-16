@@ -11,7 +11,7 @@
 ![Korotettualue](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/korotettualue.jpg?ssl=1&w=450)
 
 * Korotettu liittymäalue
-  * _(Selite)_
+  * Korotetulla liittymäalueella voidaan vaikuttaa liittymä- ja risteysalueen turvallisuuteen. Liittymäalue on korotettu muuhun ajorataan verrattuna.
 
 ![Korotetutliittymäalueet](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/korotettuliittymc3a4.jpg?ssl=1&w=450)
 
