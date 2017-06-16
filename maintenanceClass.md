@@ -20,7 +20,7 @@ MaintenanceClass kertoo omaisuuden kunnossapitoluokan.
 | Hoitoluokka  | Selite  |
 | -----  | ----  |
 | Hoidon ulkopuolella oleva alue  ||
-| Edustusviheralue  ||
+| Edustusviheralue  | Rakennetaan ja ylläpidetään erittäin korkeatasoisesti. Kasvillisuuden, rakenteiden ja laitteiden turvallisuutta ja alueen siisteyttä tarkkaillaan säännöllisesti ja havaitut puutteet korjataan heti.|
 | Käyttöviheralue  ||
 | Käyttö- ja suojaviheralue  ||
 | Maisemapelto  ||
