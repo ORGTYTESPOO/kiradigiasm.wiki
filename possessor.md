@@ -8,9 +8,9 @@ Possessor kertoo omaisuuden hallitsijan.
 * Espoon kaupunki ()
 * Espoon kaupunki (Varikko)
 * Espoon kaupunki (Vuokrattu)
-* Hsy
+* HSY
 * Liikennevirasto
-* Other
+* Muu
 * Tiekunta
 * Tonttiyksikkö
 * Valtio
