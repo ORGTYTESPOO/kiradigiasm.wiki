@@ -8,7 +8,7 @@ Possessor indícates who is possessing the asset.
 * City of Espoo ()
 * City of Espoo (Depot)
 * City of Espoo (Rent)
-* Hsy
+* HSY
 * Finnish Transport Agency
 * Other
 * Road maintenance association
