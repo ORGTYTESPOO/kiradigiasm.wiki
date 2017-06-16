@@ -3,7 +3,7 @@ Surfacematerial kertoo, mistä pintamateriaalista omaisuus on valmistettu.
 ***
 ### Tyypilliset arvot
 ***
-## katualue
+## Katualue
 ***
 | Arvo  | Selite  | Kuva  |
 |----|-----|------|
@@ -37,3 +37,11 @@ Surfacematerial kertoo, mistä pintamateriaalista omaisuus on valmistettu.
 ***
 ## Viheralue
 ***
+| Pintamateriaaliryhmä  | Pintamateriaali  | Kuva  |
+|----|-----|------|
+| Kovat pinnat  | Asfaltti, betoni, kallio  ||
+| Kiveykset / Laatoitukset (sidotut pinnat)  | Betonikivi, luonnonkivi, nurmikivi  ||
+| Kivituhka (sitomattomat pinnat)  | Hiekka, kivituhka, leikkihiekka, sepeli / sora, turvasora  ||
+| Kasvillisuus | Kasvillisuus, kesäkukka, kosteikko, köynnös, leikattu aita / aidanne, metsitysalue, metsä, muu nurmi- ja niittyverhous, niitty (murskaus), niitty (niitto), nurmi, pensas, perenna.  ||
+| Muu päällyste  | Hiekkatekonurmi, kumimatot, kuorikate / hake, metalli, puu, tartan, valetut turva-alustat. ||
+| Vesi  | Vesi  ||
