@@ -21,6 +21,6 @@
 ![Tyynyhidaste](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tyynyhidaste.jpg?ssl=1&w=450)
 
 * Töyssy
-  * _(Selite)_
+  * Töyssy on tyynyhidastetta leveämpi hidastetyyppi ...
 
 ![Töyssy](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/tc3b6yssy1.jpg?ssl=1&w=450)
