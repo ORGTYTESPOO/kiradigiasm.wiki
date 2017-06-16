@@ -25,10 +25,10 @@ MaintenanceClass kertoo omaisuuden kunnossapitoluokan.
 | Käyttö- ja suojaviheralue  | Usein asutuksen läheisyydessä, liittää rakennetun alueen rakentamattomaan ympäristöön. Kasvillisuus pääosin luonnonkasvillisuutta, jota on täydennetty istutuksilla ja niittymäisillä nurmialueilla. Rakenteita on niukasti. Aluetta käytetään ulkoiluun, oleskeluun ja liikuntaan. Alueella on puistomainen ilme.|
 | Maisemapelto  | Viljelykasvien tai kukkivien maisemapeltokasvien viljely.|
 | Maisemaniitty- ja laidunalue  | Avoimia tai puoliavoimia alueita, jonka kasvipeite koostuu pääasiassa ruohovartisista luonnonkasveista. Alueella voi kasvaa yksittäisiä puu- tai pensasryhmiä.|
-| Maisema-aukea ja näkymä  ||
-| Arvoniitty  ||
-| Lähimetsä  ||
-| Ulkoilu- ja virkistysmetsä  ||
+| Maisema-aukea ja näkymä  | Avoimia tai puoliavoimia viheralueita esim. taajaman tuloväylien, teiden ja muiden väylien varrella. Luokkaan kuuluvat myös luonnonniityt, rantaniityt ja ruovikoit, joiden hoito on pelkkää ajoittaista vesakon poistoa.|
+| Arvoniitty  | Lajistoltaan arvokas niitty esim. perinnemaisema. Alueelle tehdään kohdekohtainen hoitosuunnitelma.|
+| Lähimetsä  | Sijaitsee tiiviin asutuksen välittömässä läheisyydessä. Alueella sijaitsee käytävä- ja polkuverkostoja päivittäiseen ulkoiluun. Lähimetsään kohdistuu voimakas kulutus runsaasta käytöstä johtuen. Luokkaan kuuluvat myös asutuksen väliin jäävät pienialaiset asuinalueelle väljyyttä antavat taajamametsät.|
+| Ulkoilu- ja virkistysmetsä  | Sijaitsee asutuksen liepeillä laajempina vihervyöhykkeinä. Aluetta käytetään virkistystoimintaan mm. ulkoiluun ja retkeilyyn. Käytävä verkosto on yleensä harva ja virkistyskäyttö on osittain ohjattu poluille. Alueella voi olla avoimia luonnonalueita kuten soita ja kalliolakia. Hoidon tavoitteena on metsämaiseman ja alkuperäisen luonnon säilyttäminen sekä ulkoilumahdollisuuksien turvaaminen.|
 | Suojametsä  ||
 | Arvometsä  ||
 | Erityisalue  ||
