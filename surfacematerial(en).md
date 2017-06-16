@@ -35,12 +35,12 @@ Surfacematerial indicates what surface material has been used in the asset.
 | Vihreä asfaltti|||
 | Punainen asfaltti|||
 ***
-## Viheralue
+## Green area
 ***
-| Pintamateriaaliryhmä  | Pintamateriaali  | Kuva  |
+| Surface material group  | Surface material  | Picture  |
 |----|-----|------|
-| Kovat pinnat  | Asfaltti, betoni, kallio  ||
-| Kiveykset / Laatoitukset (sidotut pinnat)  | Betonikivi, luonnonkivi, nurmikivi  ||
+| Hard materials  | Asphalt, concrete, rock  ||
+| Pavings / Tilings  | Concrete stone, natural stone, n  ||
 | Kivituhka (sitomattomat pinnat)  | Hiekka, kivituhka, leikkihiekka, sepeli / sora, turvasora  ||
 | Kasvillisuus | Kasvillisuus, kesäkukka, kosteikko, köynnös, leikattu aita / aidanne, metsitysalue, metsä, muu nurmi- ja niittyverhous, niitty (murskaus), niitty (niitto), nurmi, pensas, perenna.  ||
 | Muu päällyste  | Hiekkatekonurmi, kumimatot, kuorikate / hake, metalli, puu, tartan, valetut turva-alustat. ||
