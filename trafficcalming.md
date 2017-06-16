@@ -1,7 +1,7 @@
 ### Hidastetyypit
 ***
 * Kavennus
-  * _(Selite)_
+  * Kavennus ajokaistassa, joka pakottaa hidastamaan vauhtia.
 
 ![Kavennus](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kavennus.jpg?ssl=1&w=450)
 
