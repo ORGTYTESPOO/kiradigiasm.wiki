@@ -1,12 +1,12 @@
 ### Hidastetyypit
 ***
 * Kavennus
-  * Kavennus ajokaistassa, joka pakottaa hidastamaan vauhtia.
+  * Kavennus on keskitetty tiettyyn kohtaan ajorataa, joka pakottaa hidastamaan vauhtia. Kavennus voidaan tehdä keskisaarekkeella tai ajoradan reunoilta sivuesteillä.
 
 ![Kavennus](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kavennus.jpg?ssl=1&w=450)
 
 * Korotettu alue
-  * _(Selite)_
+  * Ajoradassa oleva kohta, joka on korotettu muusta ajoradasta. Korotusten vaikutus perustuu ajoneuvoon ja kuljettajaan kohdistuvaan pystykiihtyvyyden nopeaan muutokseen. Ajoradan korotus soveltuu erityisesti liittymään sekä suojatien tai pyörätien jatkeen kohtaan.
 
 ![Korotettualue](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/korotettualue.jpg?ssl=1&w=450)
 
