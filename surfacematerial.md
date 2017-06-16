@@ -25,7 +25,7 @@ Surfacematerial kertoo, mistä pintamateriaalista omaisuus on valmistettu.
 | Nupukivi|||
 | PAB-B|||
 | Reikäle-ruohokivi |||
-| SIP/SOP|||
+| SIP/SOP| Sirotepintaus/Sorapintaus||
 | SMA|||
 | Uraremix|||
 | VA|||
