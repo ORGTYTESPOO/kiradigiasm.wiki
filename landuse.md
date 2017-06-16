@@ -12,7 +12,7 @@ Landuse tarkoittaa alueen käyttötyyppiä tai toiminnallista luokkaa.
 
 | Luokka  | Selite  | Kuva  |
 |-------  | ------  | ----  |
-| Pääväylä  |||
+| Pääväylä  |Palvelevat suuria liikennevirtoja||
 | Pääkatu  |||
 | Kokoojakatu  |||
 | Tontti-/Asunto-/Liityntä-/Pihakatu  |||
