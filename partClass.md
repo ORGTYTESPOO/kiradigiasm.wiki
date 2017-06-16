@@ -1,6 +1,6 @@
 ### Selite
 ***
-PartClass kertoo, mihin luokkaan puisto- tai katualue kuuluu.
+PartClass kertoo mihin luokkaan puisto- tai katualue kuuluu.
 
 ### Tyypilliset arvot
 ***
