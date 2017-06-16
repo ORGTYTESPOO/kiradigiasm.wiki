@@ -1,6 +1,6 @@
 ### Description
 ***
-Owner kertoo omaisuuden omistajan.
+Owner-attribute indicates who owns the asset.
 
 ### Common values
 ***
