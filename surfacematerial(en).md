@@ -7,10 +7,10 @@ Surfacematerial indicates what surface material has been used in the asset.
 ***
 | Value  | Description  | Picture  |
 |----|-----|------|
-| AA | Avoin asfalttibetoni ||
-| AB | Asfalttibetoni||
-| ABK | Avoin asfalttibetoni||
-| Betonikivipäällyste(sidekiveys)|||
+| AA |||
+| AB |||
+| ABK |||
+| Betonikivipäällyste|||
 | Betonikivipäällyste(sidekiveys)|||
 | Betonilaatta|||
 | Betoniliukuvalukivi |||
@@ -27,7 +27,7 @@ Surfacematerial indicates what surface material has been used in the asset.
 | Nupukivi|||
 | PAB-B|||
 | Reikäle-ruohokivi |||
-| SIP/SOP| Sirotepintaus/Sorapintaus||
+| SIP/SOP|||
 | SMA|||
 | Uraremix|||
 | VA|||
