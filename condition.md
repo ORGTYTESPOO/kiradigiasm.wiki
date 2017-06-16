@@ -1,5 +1,8 @@
 ### Selite
 Condition kertoo, missä kunnossa omaisuus on.
+***
+## Tyypilliset arvot
+**
 
 * Vika / Puute
 * Vika / Puute korjattu
