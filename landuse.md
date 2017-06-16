@@ -7,6 +7,9 @@ Landuse tarkoittaa alueen käyttötyyppiä tai toiminnallista luokkaa.
 
 ***
 Katualueet
+
+***
+
 | Luokka  | Selite  | Kuva  |
 |-------  | ------  | ----  |
 | Pääväylä  |||
@@ -21,7 +24,12 @@ Katualueet
 | Tori/Aukio  |||
 | Liikenteenjakaja  |||
 
+***
+
 Viheralueet
+
+****
+
 | Luokka  | Selite  | Kuva  |
 | -----  | -----  | ---  |
 | Asukaspuisto  |||
