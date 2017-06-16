@@ -6,7 +6,7 @@ Landuse tarkoittaa alueen käyttötyyppiä tai toiminnallista luokkaa.
 ### Tyypilliset arvot
 
 ***
-## Katualueet
+#### Katualueet
 
 ***
 
@@ -26,7 +26,7 @@ Landuse tarkoittaa alueen käyttötyyppiä tai toiminnallista luokkaa.
 
 ***
 
-## Viheralueet
+#### Viheralueet
 
 ****
 
