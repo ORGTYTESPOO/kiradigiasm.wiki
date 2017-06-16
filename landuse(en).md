@@ -32,20 +32,20 @@ Landuse is an attribute that indicates particular area's functional class or typ
 | Residents' parks  |||
 | Field  |||
 | Dog fence  |||
-|   |||
-| Käytävä  |||
-| Leikkipaikka  |||
-| Matonpesupaikka  |||
-| Portaat  |||
-| Pulkkamäki  |||
-| Puurekisteri  |||
-| Sähkölinja  |||
-| Uimaranta  |||
-| Ulkoilualue  |||
-| Ulkoilureitti  |||
-| Ulkoilusaari  |||
-| Venesatama  |||
-| Vesiaihe  |||
-| Viheralue  |||
-| Viljelypalsta  |||
-| Haitallliset kasvilajit  |||
+| Exercise area  |||
+| Corridor  |||
+| Playground  |||
+| Carpet-washing place  |||
+| Stairway  |||
+| Toboggan slide  |||
+| Wood register  |||
+| Power line  |||
+| Beach  |||
+| Outdoor recreation area  |||
+| Outdoor recreation route  |||
+| Outdoor recreation island  |||
+| Marina  |||
+| Water statue  |||
+| Green area  |||
+| Allotment garden  |||
+| Harmful plant specie  |||
