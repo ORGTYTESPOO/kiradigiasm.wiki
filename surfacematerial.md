@@ -3,6 +3,8 @@ Surfacematerial kertoo, mistä pintamateriaalista omaisuus on valmistettu.
 ***
 ### Tyypilliset arvot
 ***
+## katualue
+***
 | Arvo  | Selite  | Kuva  |
 |----|-----|------|
 | AA | Avoin asfalttibetoni ||
@@ -32,3 +34,6 @@ Surfacematerial kertoo, mistä pintamateriaalista omaisuus on valmistettu.
 | Melua vaimentava asfaltti|||
 | Vihreä asfaltti|||
 | Punainen asfaltti|||
+***
+## Viheralue
+***
