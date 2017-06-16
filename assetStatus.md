@@ -5,4 +5,6 @@ AssetStatus kertoo omaisuuden "statuksen" eli työvaiheen. Vaihtoehtoisia statuk
 ***
 
 * Kesken
+  * Työvaihe on kesken 
 * Valmis
+  * Työvaihe on valmis
