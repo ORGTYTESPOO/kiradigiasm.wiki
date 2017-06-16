@@ -20,7 +20,7 @@ MaintenanceClass kertoo omaisuuden kunnossapitoluokan.
 | Arvo  | Hoitoluokka  | Selite  | Kuva  |
 | ----  | -----  | ----  | --  |
 | 0  | Hoidon ulkopuolella oleva alue  | Esim. Haltuunotetut kadut, joita ei vielä ole rakennettu.|
-| A1  | Edustusviheralue  | Rakennetaan ja ylläpidetään erittäin korkeatasoisesti. Kasvillisuuden, rakenteiden ja laitteiden turvallisuutta ja alueen siisteyttä tarkkaillaan säännöllisesti ja havaitut puutteet korjataan heti.||
+| A1  | Edustusviheralue  | Sijaitsee keskeisesti kaupunkirakenteessa mm. tärkeiden julkisten rakennusten välittömässä läheisyydessä. Rakennetaan ja ylläpidetään erittäin korkeatasoisesti. Kasvillisuuden, rakenteiden ja laitteiden turvallisuutta ja alueen siisteyttä tarkkaillaan säännöllisesti ja havaitut puutteet korjataan heti. Jatkuvasti edustava ja erittäin hyvässä kunnossa.||
 | A2  | Käyttöviheralue  | Sijaitsee keskeisesti rakennetussa ympäristössä (mm. Puistot ja leikkipaikat). Yleensä runsaasti istutuksia, puita ja nurmialueita sekä paikoittain korkeatasoisia rakenteita. Viheralueelle kohdistuu kovaa kulutusta.||
 | A3  | Käyttö- ja suojaviheralue  | Usein asutuksen läheisyydessä, liittää rakennetun alueen rakentamattomaan ympäristöön. Kasvillisuus pääosin luonnonkasvillisuutta, jota on täydennetty istutuksilla ja niittymäisillä nurmialueilla. Rakenteita on niukasti. Aluetta käytetään ulkoiluun, oleskeluun ja liikuntaan. Alueella on puistomainen ilme.||
 | B1  | Maisemapelto  | Viljelykasvien tai kukkivien maisemapeltokasvien viljely.||
