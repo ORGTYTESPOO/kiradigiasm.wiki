@@ -22,7 +22,7 @@ MaintenanceClass kertoo omaisuuden kunnossapitoluokan.
 | Hoidon ulkopuolella oleva alue  ||
 | Edustusviheralue  | Rakennetaan ja ylläpidetään erittäin korkeatasoisesti. Kasvillisuuden, rakenteiden ja laitteiden turvallisuutta ja alueen siisteyttä tarkkaillaan säännöllisesti ja havaitut puutteet korjataan heti.|
 | Käyttöviheralue  | Sijaitsee keskeisesti rakennetussa ympäristössä(mm. Puistot ja leikkipaikat). Yleensä runsaasti istutuksia, puita ja nurmialueita sekä paikoittain korkeatasoisia rakenteita. Viheralueelle kohdistuu kovaa kulutusta.|
-| Käyttö- ja suojaviheralue  ||
+| Käyttö- ja suojaviheralue  | Usein asutuksen läheisyydessä, liittää rakennetun alueen rakentamattomaan ympäristöön. Kasvillisuus pääosin luonnonkasvillisuutta, jota on täydennetty istutuksilla ja niittymäisillä nurmialueilla. Rakenteita on niukasti. Aluetta käytetään ulkoiluun, oleskeluun ja liikuntaan. Alueella on puistomainen ilme|
 | Maisemapelto  ||
 | Maisemaniitty- ja laidunalue  ||
 | Maisema-aukea ja näkymä  ||
