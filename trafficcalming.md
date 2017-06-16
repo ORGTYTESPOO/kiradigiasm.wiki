@@ -16,7 +16,7 @@
 ![Korotetutliittymäalueet](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/korotettuliittymc3a4.jpg?ssl=1&w=450)
 
 * Tyynyhidaste
-  * _(Selite)_
+  * Ajorataan asennettu ajoradan pinnan yläpuolella oleva este, joka pakottaa hidastamaan vauhtia.
 
 ![Tyynyhidaste](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tyynyhidaste.jpg?ssl=1&w=450)
 
