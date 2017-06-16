@@ -25,12 +25,12 @@ MaintenanceClass kertoo omaisuuden kunnossapitoluokan.
 | A3  | Käyttö- ja suojaviheralue  | Usein asutuksen läheisyydessä, liittää rakennetun alueen rakentamattomaan ympäristöön. Kasvillisuus pääosin luonnonkasvillisuutta, jota on täydennetty istutuksilla ja niittymäisillä nurmialueilla. Rakenteita on niukasti. Aluetta käytetään ulkoiluun, oleskeluun ja liikuntaan. Alueella on puistomainen ilme.||
 | B1  | Maisemapelto  | Viljelykasvien tai kukkivien maisemapeltokasvien viljely.||
 | B3  | Maisemaniitty- ja laidunalue  | Avoimia tai puoliavoimia alueita, jonka kasvipeite koostuu pääasiassa ruohovartisista luonnonkasveista. Alueella voi kasvaa yksittäisiä puu- tai pensasryhmiä.||
-| B4  | Maisema-aukea ja näkymä  | Avoimia tai puoliavoimia viheralueita esim. taajaman tuloväylien, teiden ja muiden väylien varrella. Luokkaan kuuluvat myös luonnonniityt, rantaniityt ja ruovikoit, joiden hoito on pelkkää ajoittaista vesakon poistoa.||
-| B5  | Arvoniitty  | Lajistoltaan arvokas niitty esim. perinnemaisema. Alueelle tehdään kohdekohtainen hoitosuunnitelma.||
+| B4  | Maisema-aukea ja näkymä  | Avoimia tai puoliavoimia viheralueita esim. Taajaman tuloväylien, teiden ja muiden väylien varrella. Luokkaan kuuluvat myös luonnonniityt, rantaniityt ja ruovikoit, joiden hoito on pelkkää ajoittaista vesakon poistoa.||
+| B5  | Arvoniitty  | Lajistoltaan arvokas niitty esim. Perinnemaisema. Alueelle tehdään kohdekohtainen hoitosuunnitelma.||
 | C1  | Lähimetsä  | Sijaitsee tiiviin asutuksen välittömässä läheisyydessä. Alueella sijaitsee käytävä- ja polkuverkostoja päivittäiseen ulkoiluun. Lähimetsään kohdistuu voimakas kulutus runsaasta käytöstä johtuen. Luokkaan kuuluvat myös asutuksen väliin jäävät pienialaiset asuinalueelle väljyyttä antavat taajamametsät.||
 | C2  | Ulkoilu- ja virkistysmetsä  | Sijaitsee asutuksen liepeillä laajempina vihervyöhykkeinä. Aluetta käytetään virkistystoimintaan mm. ulkoiluun ja retkeilyyn. Käytävä verkosto on yleensä harva ja virkistyskäyttö on osittain ohjattu poluille. Alueella voi olla avoimia luonnonalueita kuten soita ja kalliolakia. Hoidon tavoitteena on metsämaiseman ja alkuperäisen luonnon säilyttäminen sekä ulkoilumahdollisuuksien turvaaminen.||
 | C3  | Suojametsä  | Sijaitsevat pääväylien, teollisuusalueiden ja vesistöjen reuna-alueilla. Alueet toimivat suojavyöhykkeenä lieventäen melu-, pöly-, tuuli- ja saastehaittoja. Virkistyskäyttö on vähäistä ja alueella ei ole ulkoiluun tarkoitettuja rakenteita tai varusteita. Alueen halki voi johtaa polku tai kevyen liikenteen väylä. Hoidon tavoitteena on kasvillisuuden monikerroksisuuden, peittävyyden ja suojavaikutusten ylläpitäminen.||
-| C5  | Arvometsä  | Lajistoltaan arvokas metsä, esim. jalopuumetsä tai kulttuurihistorian puolesta arvokasmetsä. Alueelle tehdään kohdekohtainen hoitosuunnitelma.||
+| C5  | Arvometsä  | Lajistoltaan arvokas metsä, esim. Jalopuumetsä tai kulttuurihistorian puolesta arvokasmetsä. Alueelle tehdään kohdekohtainen hoitosuunnitelma.||
 | E  | Erityisalue  | Viljelypalstat, hulavesiaiheet eli viivytys- ja pidätysaltaat sekä rakennetut kosteikot.||
 | -  | Ei kunnossapidossa  |||
 | -  | Vuokrattu  |||
