@@ -3,36 +3,36 @@
 Landuse is an attribute that indicates particular area's functional class or type of usage.
 ### Common Values
 ***
-### Katualueet
+### Road areas
 
 ***
 
-| Luokka  | Selite  | Kuva  |
+| Class  | Description  | Picture  |
 |-------  | ------  | ----  |
-| Pääväylä  |||
-| Pääkatu  |||
-| Kokoojakatu  |||
-| Tontti-/Asunto-/Liityntä-/Pihakatu  |||
-| Joukkoliikenne/Terminaali  |||
-| Yhdistetty pyörätie ja jalkakäytävä  |||
-| Jalkakäytävä  |||
-| Puistoraitti  |||
-| Pysäköintialue  |||
-| Tori/Aukio  |||
-| Liikenteenjakaja  |||
+| Major road  |||
+| Main street  |||
+| Collector road  |||
+| Property-/Residence-/Connection-/Yard road  |||
+| Public transport/Terminal  |||
+| Connected cycling road and pavement  |||
+| Pavement  |||
+| Park street  |||
+| Parking area  |||
+| Market place/square  |||
+| Traffic island  |||
 
 ***
 
-### Viheralueet
+### Green areas
 
-****
+***
 
-| Luokka  | Selite  | Kuva  |
+| Class  | Description  | Picture  |
 | -----  | -----  | ---  |
-| Asukaspuisto  |||
-| Kenttä  |||
-| Koira-aitaus  |||
-| Kuntoilupaikka  |||
+| Residents' parks  |||
+| Field  |||
+| Dog fence  |||
+|   |||
 | Käytävä  |||
 | Leikkipaikka  |||
 | Matonpesupaikka  |||
