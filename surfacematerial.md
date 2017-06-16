@@ -3,7 +3,7 @@ Surfacematerial kertoo, mistä pintamateriaalista omaisuus on valmistettu.
 ***
 ### Tyypilliset arvot
 ***
-| Column  | Description  | Picture  |
+| Arvo  | Selite  | Kuva  |
 |----|-----|------|
 | AA | Avoin asfalttibetoni ||
 | AB | Asfalttibetoni||
