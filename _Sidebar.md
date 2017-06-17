@@ -1,4 +1,5 @@
-1. [Tehokkuustestit](Home)
+1. [About](home)
+1. [Tehokkuustestit](tehokkuus)
 1. Attributes
 * [landuse](landuse) 
 * [maintenanceClass](maintenanceClass) 
