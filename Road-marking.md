@@ -6,22 +6,35 @@ Katu- / ajoratamerkinnät. Tehdään massamerkintöinä katuun
 ### Tyypilliset arvot
 
 ***
-
-* Symbolit
-  * Jalankulku / pyörätie
-    * Osoittaa mikä osuus kevyenliikenteenväylästä on tarkoitettu jalankululle ja mikä pyöräilylle
-  * Inva-paikka
-    * Osoittaa mikä paikka parkkialueella on tarkoitettu invapysäköintiin
-  * Bussi
-  * Taxi
-* Viivat
-  * Keskilinja
-    * Osoittaa ajoradan keskilinjan
-  * Reunaviiva
-   * Osoittaa ajoradan reunaviivan
-* Nuolet
-  * Kääntyvä kaista tai suoraan menevä kaista
-* Suojatiet
-* Nopeusrajoitukset
-* Kiertoliittymä
-* Sulkuviiva
+| Arvo | Selite | Kuva |
+| --- | --- | --- |
+| Ajokaistanuoli 1-kärkinen |||
+| Ajokaistanuoli 2-kärkinen |||
+| Ajokaistanuoli 3-kärkinen ||| 
+| Herätejyrsintä |||
+| Heräteraita, valkoinen |||
+| INVA -merkintä (h=1,0 m) |||
+| Keski-, kaista- ja sulkuviiva valk. (10-20cm) |||
+| Keski-, kaista- ja sulkuviiva valk. (10-20cm) |||
+| Merkinnän poisto |||
+| Nopeusrajoitus (h=1,6 m) |||
+| Pieni nuoli (bussikaista) |||
+| PP-/JK_ symboli |||
+| Pysäköintiviiva (lev. 0,1 m) |||
+| Pysäytysviiva |||
+| Pyöräti/Jalkakäytävä, valkoinen erotusviiva |||
+| Pyörätien jatke |||
+| Pyörätien jatke |||
+| Reunaviiva, valkoinen (lev. 0,1 m) |||
+| Reunaviiva, valkoinen (lev. 0,1 m) |||
+| Reunaviiva, valkoinen (lev. 0,1 m) |||
+| Risteysruudukko, valkoinen (lev. 0,1 m) |||
+| Ruutumerkintä, (Töyssymerkintä) |||
+| Sulku- ja varoitusviiva, keltainen |||
+| Sulku- ja varoitusviiva, keltainen |||
+| Sulkualue, keltainen |||
+| Sulkualue, valkoinen |||
+| Suojatie |||
+| Symboli (TAXI, BUS, STOP) |||
+| Väistämisvelvollisuutta osoittava enn, kolmio (h=5,0m) |||
+| Väistämisviivan kolmio  (h= 0,6 m),  P 3 |||
