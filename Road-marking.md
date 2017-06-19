@@ -17,7 +17,7 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | Keski-, kaista- ja sulkuviiva valk. (10-20cm) |||
 | Keski-, kaista- ja sulkuviiva valk. (10-20cm) |||
 | Merkinnän poisto |||
-| Nopeusrajoitus (h=1,6 m) |||
+| Nopeusrajoitus (h=1,6 m) | Voidaan tehostaa liikennemerkillä osoitettua nopeusrajoitusta. Merkintä tehdään ajokaistan keskelle ja sitä ei käytetä yli 60 km/h nopeuksissa. ||
 | Pieni nuoli (bussikaista) |||
 | PP-/JK_ symboli |||
 | Pysäköintiviiva (lev. 0,1 m) |||
