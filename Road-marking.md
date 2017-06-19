@@ -8,7 +8,7 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 ***
 | Arvo | Selite | Kuva |
 | --- | --- | --- |
-| Ajokaistanuoli 1-kärkinen |||
+| Ajokaistanuoli 1-kärkinen | Osoitetaan ryhmittymistä varten, mihin suuntaan ajokaistaa käyttävä saa risteyksestä poistua.||
 | Ajokaistanuoli 2-kärkinen |||
 | Ajokaistanuoli 3-kärkinen ||| 
 | Herätejyrsintä |Keski- ja reunaviivoja voidaan tehostaa tärinää ja ääntä synnyttävillä jyrsinnöillä||
@@ -23,7 +23,7 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | Pysäköintiviiva (lev. 0,1 m) |||
 | Pysäytysviiva | Osoitetaan paikka, jota ennen ajoneuvo on liikennemerkin tai liikennevalon mukaisesti pysäytettävä.||
 | Pyöräti/Jalkakäytävä, valkoinen erotusviiva |||
-| Pyörätien jatke |||
+| Pyörätien jatke | Osoittaa tien osaa, joka on tarkoitettu pyöräilyjöiden ajoradan ylittäimiseen. Merkitään kahdella valkoisella katkoviivalla.||
 | Pyörätien jatke |||
 | Reunaviiva, valkoinen (lev. 0,1 m) |||
 | Reunaviiva, valkoinen (lev. 0,1 m) |||
@@ -34,7 +34,7 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | Sulku- ja varoitusviiva, keltainen |||
 | Sulkualue, keltainen | Sulkualue on keltainen, kun se erottaa vastakkaiset liikennesuunnat toisistaan, muulloin valkoinen.||
 | Sulkualue, valkoinen | Sulkualuetta käytetään liikennetilan jäsennöintiin. Käytetään liikennevirtojen ohjaamiseen sekä osoittamaan alueita, joilla ajoneuvon kuljettaminen ja pysäköinti ovat kiellettyjä. ||
-| Suojatie |||
+| Suojatie | Osoitetaan valkoisella ajoradan suuntaisella ja levyisellä juovituksella. ||
 | Symboli (TAXI, BUS, STOP) | Linja-autokaista||
 | Väistämisvelvollisuutta osoittava enn, kolmio (h=5,0m) |||
 | Väistämisviivan kolmio  (h= 0,6 m) | Väistämisviiva on pienistä valkoisista kolmioista muodostuva tien poikittaissuuntainen viiva. ||
