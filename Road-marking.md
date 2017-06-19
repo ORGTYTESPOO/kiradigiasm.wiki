@@ -15,8 +15,6 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | Heräteraita, valkoinen | Kapeat viivat poikittain ajosuuntaan nähden ilmoittavat kohdista, joissa tulee noudattaa erityistä varovaisuutta. Raidat sijoitetaan sopivam etäisyyden päähän toisistaan.||
 | INVA -merkintä (h=1,0 m) |Invalidin ajoneuvolle tarkoitetun pysäköintipaikan merkintä. Tehostetaan paikan havaittavuutta, merkintä sijoitetaan niin, että se on ajosuunnasta luettavissa. ||
 | Keski-, kaista- ja sulkuviiva valk. (10-20cm) | Keskiviiva on valkoinen katkoviiva, joka erottaa samalla ajoradalla vastakkaiset liikennesuunnat toisistaan. Sulkuviiva on yhtenäinen ajokaistojen välissä oleva viiva. Ajoneuvo ei saa ylittää ajosuunnalleen tarkoitettua sulkuviivaa eikä ajaa sen päällä.||
-| Keski-, kaista- ja sulkuviiva valk. (10-20cm) |||
-| Merkinnän poisto |||
 | Nopeusrajoitus (h=1,6 m) | Voidaan tehostaa liikennemerkillä osoitettua nopeusrajoitusta. Merkintä tehdään ajokaistan keskelle ja sitä ei käytetä yli 60 km/h nopeuksissa. ||
 | Pieni nuoli (bussikaista) |||
 | PP-/JK_ symboli |||
@@ -30,8 +28,7 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | Reunaviiva, valkoinen (lev. 0,1 m) |||
 | Risteysruudukko, valkoinen (lev. 0,1 m) |||
 | Ruutumerkintä, (Töyssymerkintä) |||
-| Sulku- ja varoitusviiva, keltainen |||
-| Sulku- ja varoitusviiva, keltainen |||
+| Sulku- ja varoitusviiva, keltainen | Sulkuviiva on keltainen silloin, kun se erottaa vastakkaiset liikennesuunnat toisistaan. ||
 | Sulkualue, keltainen | Sulkualue on keltainen, kun se erottaa vastakkaiset liikennesuunnat toisistaan, muulloin valkoinen.||
 | Sulkualue, valkoinen | Sulkualuetta käytetään liikennetilan jäsennöintiin. Käytetään liikennevirtojen ohjaamiseen sekä osoittamaan alueita, joilla ajoneuvon kuljettaminen ja pysäköinti ovat kiellettyjä. ||
 | Suojatie | Osoitetaan valkoisella ajoradan suuntaisella ja levyisellä juovituksella. ||
