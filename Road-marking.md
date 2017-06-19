@@ -11,10 +11,12 @@ Katu- / ajoratamerkinnät. Tehdään massamerkintöinä katuun
   * Jalankulku / pyörätie
     * Osoittaa mikä osuus kevyenliikenteenväylästä on tarkoitettu jalankululle ja mikä pyöräilylle
   * Inva-paikka
+    * Osoittaa parkkialueella mikä paikka on tarkoitettu invapysäköintiin
   * Bussi
   * Taxi
 * Viivat
   * Keskilinja
+    * Osoittavat ajoradan keskilinjan
   * Reunaviiva
 * Nuolet
 * Suojatiet
