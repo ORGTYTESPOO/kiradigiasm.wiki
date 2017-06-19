@@ -24,8 +24,6 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | Pyörätien jatke | Osoittaa tien osaa, joka on tarkoitettu pyöräilyjöiden ajoradan ylittäimiseen. Merkitään kahdella valkoisella katkoviivalla.||
 | Pyörätien jatke |||
 | Reunaviiva, valkoinen (lev. 0,1 m) |||
-| Reunaviiva, valkoinen (lev. 0,1 m) |||
-| Reunaviiva, valkoinen (lev. 0,1 m) |||
 | Risteysruudukko, valkoinen (lev. 0,1 m) |||
 | Ruutumerkintä, (Töyssymerkintä) |||
 | Sulku- ja varoitusviiva, keltainen | Sulkuviiva on keltainen silloin, kun se erottaa vastakkaiset liikennesuunnat toisistaan. ||
