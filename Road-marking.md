@@ -1,7 +1,8 @@
 ## Katu- / ajoratamerkinnät
 Tehdään massamerkintöinä katuun
 
-**
+***
+
 * Symbolit
   * Jalankulku / pyörätie
   * Inva-paikka
@@ -14,4 +15,4 @@ Tehdään massamerkintöinä katuun
 * Suojatiet
 * Nopeusrajoitukset
 * Kiertoliittymä
-* Sulkuvuuva
+* Sulkuviiva
