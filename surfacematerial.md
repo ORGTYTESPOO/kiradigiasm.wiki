@@ -7,7 +7,7 @@ Surfacematerial kertoo, mistä pintamateriaalista omaisuus on valmistettu.
 ***
 | Arvo  | Selite  | Kuva  |
 |----|-----|------|
-| AA | Avoin asfalttibetoni ||
+| AA | Avoin asfalttibetoni. Ei ole tiivis pinta, läpäisee vettä. Käytettään kaksikerroksisessa asfaltissa pohjamssana. Yleensä 100-120cm. Kaksikerroksista asfalttia käytetään kohteissa, joissa on suuret liikennemäärät. ||
 | AB | Asfalttibetoni||
 | ABK | Avoin asfalttibetoni||
 | Betonikivipäällyste(sidekiveys)| Laatoitus||
