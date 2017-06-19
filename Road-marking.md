@@ -9,6 +9,7 @@ Katu- / ajoratamerkinnät. Tehdään massamerkintöinä katuun
 
 * Symbolit
   * Jalankulku / pyörätie
+    * Osoittaa mikä osuus kevyenliikenteenväylästä on tarkoitettu jalankululle ja mikä pyöräilylle
   * Inva-paikka
   * Bussi
   * Taxi
