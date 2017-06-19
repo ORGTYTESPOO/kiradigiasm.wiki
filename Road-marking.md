@@ -9,9 +9,9 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | Arvo | Selite | Kuva |
 | --- | --- | --- |
 | Ajokaistanuoli 1-kärkinen | Osoitetaan ryhmittymistä varten, mihin suuntaan ajokaistaa käyttävä saa risteyksestä poistua.||
-| Ajokaistanuoli 2-kärkinen |||
-| Ajokaistanuoli 3-kärkinen ||| 
-| Herätejyrsintä |Keski- ja reunaviivoja voidaan tehostaa tärinää ja ääntä synnyttävillä jyrsinnöillä||
+| Ajokaistanuoli 2-kärkinen | Ajokaistaa käyttävä saa poistua risteyksestä kahteen eri suuntaan.||
+| Ajokaistanuoli 3-kärkinen | Ajokaistaa käyttävä saa poistua risteyksestä kolmeen eri suuntaan. || 
+| Herätejyrsintä |Keski- ja reunaviivoja voidaan tehostaa tärinää ja ääntä synnyttävillä jyrsinnöillä. ||
 | Heräteraita, valkoinen |||
 | INVA -merkintä (h=1,0 m) |||
 | Keski-, kaista- ja sulkuviiva valk. (10-20cm) |||
