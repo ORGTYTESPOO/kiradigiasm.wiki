@@ -20,7 +20,7 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | PP-/JK_ symboli |||
 | Pysäköintiviiva (lev. 0,1 m) |||
 | Pysäytysviiva | Osoitetaan paikka, jota ennen ajoneuvo on liikennemerkin tai liikennevalon mukaisesti pysäytettävä.||
-| Pyöräti/Jalkakäytävä, valkoinen erotusviiva |||
+| Pyörätie/Jalkakäytävä, valkoinen erotusviiva | Pyöräilijöille ja jalankulkijoille tarkoitetut kadunosat erotetaan yhtenäisellä valkoisella viivalla. ||
 | Pyörätien jatke | Osoittaa tien osaa, joka on tarkoitettu pyöräilyjöiden ajoradan ylittäimiseen. Merkitään kahdella valkoisella katkoviivalla.||
 | Reunaviiva, valkoinen (lev. 0,1 m) | Yhtenäinen viiva, joka osoittaa ajoradan reunan. ||
 | Risteysruudukko, valkoinen (lev. 0,1 m) |||
