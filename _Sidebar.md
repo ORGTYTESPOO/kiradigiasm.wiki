@@ -12,4 +12,3 @@
 * [condition](condition)
 * [surface material](surfacematerial)
 * [traffic calming](trafficcalming)
-* [road marking]
