@@ -1,5 +1,9 @@
-## Katu- / ajoratamerkinnät
-Tehdään massamerkintöinä katuun
+### Selite
+Katu- / ajoratamerkinnät. Tehdään massamerkintöinä katuun
+
+***
+
+### Tyypilliset arvot
 
 ***
 
