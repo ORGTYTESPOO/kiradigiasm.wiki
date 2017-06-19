@@ -36,5 +36,5 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | Sulkualue, valkoinen | Sulkualuetta käytetään liikennetilan jäsennöintiin. Käytetään liikennevirtojen ohjaamiseen sekä osoittamaan alueita, joilla ajoneuvon kuljettaminen ja pysäköinti ovat kiellettyjä. ||
 | Suojatie | Osoitetaan valkoisella ajoradan suuntaisella ja levyisellä juovituksella. ||
 | Symboli (TAXI, BUS, STOP) | Taxiasemaa tai - ruutua osoittava merkintä, linja-autokaistaa, linja-autolle tarkoitettua pysäköintipaikkaa tai pysäkkiä osoittava merkintä, pakollista pysäyttämistä osoittava merkintä. ||
-| Väistämisvelvollisuutta osoittava enn, kolmio (h=5,0m) |||
+| Väistämisvelvollisuutta osoittava enn, kolmio (h=5,0m) | Väistämisvelvollisuutta osoittava merkintä sijoitetaan keskelle ajorataa, enintää 25 metriä ennen risteystä tai väistämisvelvollisuutta. ||
 | Väistämisviivan kolmio  (h= 0,6 m) | Väistämisviiva on pienistä valkoisista kolmioista muodostuva tien poikittaissuuntainen viiva. ||
