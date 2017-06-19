@@ -13,7 +13,7 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | Ajokaistanuoli 3-kärkinen | Ajokaistaa käyttävä saa poistua risteyksestä kolmeen eri suuntaan. || 
 | Herätejyrsintä | Keski- ja reunaviivoja voidaan tehostaa tärinää ja ääntä synnyttävillä jyrsinnöillä. ||
 | Heräteraita, valkoinen | Kapeat viivat poikittain ajosuuntaan nähden ilmoittavat kohdista, joissa tulee noudattaa erityistä varovaisuutta. Raidat sijoitetaan sopivam etäisyyden päähän toisistaan.||
-| INVA -merkintä (h=1,0 m) |||
+| INVA -merkintä (h=1,0 m) |Invalidin ajoneuvolle tarkoitetun pysäköintipaikan merkintä. Tehostetaan paikan havaittavuutta, merkintä sijoitetaan niin, että se on ajosuunnasta luettavissa. ||
 | Keski-, kaista- ja sulkuviiva valk. (10-20cm) |||
 | Keski-, kaista- ja sulkuviiva valk. (10-20cm) |||
 | Merkinnän poisto |||
