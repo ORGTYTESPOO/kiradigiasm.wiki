@@ -24,7 +24,7 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | Pyörätien jatke | Osoittaa tien osaa, joka on tarkoitettu pyöräilyjöiden ajoradan ylittäimiseen. Merkitään kahdella valkoisella katkoviivalla.||
 | Reunaviiva, valkoinen (lev. 0,1 m) | Yhtenäinen viiva, joka osoittaa ajoradan reunan. ||
 | Risteysruudukko, valkoinen (lev. 0,1 m) |||
-| Ruutumerkintä, (Töyssymerkintä) |||
+| Ruutumerkintä, (Töyssymerkintä) | Töyssy tai korotettu suojatie merkitään valkoisella ruutumerkinnällä, jotta havaittavuus on parempi. Merkintä tehdään viisteen mittaiseksi ja se voidaan sijoittaa myös välittömästi viisteen eteen. ||
 | Sulku- ja varoitusviiva, keltainen | Sulkuviiva on keltainen silloin, kun se erottaa vastakkaiset liikennesuunnat toisistaan. ||
 | Sulkualue, keltainen | Sulkualue on keltainen, kun se erottaa vastakkaiset liikennesuunnat toisistaan, muulloin valkoinen.||
 | Sulkualue, valkoinen | Sulkualuetta käytetään liikennetilan jäsennöintiin. Käytetään liikennevirtojen ohjaamiseen sekä osoittamaan alueita, joilla ajoneuvon kuljettaminen ja pysäköinti ovat kiellettyjä. ||
