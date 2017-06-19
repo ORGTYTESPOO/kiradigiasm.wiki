@@ -11,8 +11,8 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | Ajokaistanuoli 1-kärkinen | Osoitetaan ryhmittymistä varten, mihin suuntaan ajokaistaa käyttävä saa risteyksestä poistua.||
 | Ajokaistanuoli 2-kärkinen | Ajokaistaa käyttävä saa poistua risteyksestä kahteen eri suuntaan.||
 | Ajokaistanuoli 3-kärkinen | Ajokaistaa käyttävä saa poistua risteyksestä kolmeen eri suuntaan. || 
-| Herätejyrsintä |Keski- ja reunaviivoja voidaan tehostaa tärinää ja ääntä synnyttävillä jyrsinnöillä. ||
-| Heräteraita, valkoinen |||
+| Herätejyrsintä | Keski- ja reunaviivoja voidaan tehostaa tärinää ja ääntä synnyttävillä jyrsinnöillä. ||
+| Heräteraita, valkoinen | Kapeat viivat poikittain ajosuuntaan nähden ilmoittavat kohdista, joissa tulee noudattaa erityistä varovaisuutta. Raidat sijoitetaan sopivam etäisyyden päähän toisistaan.||
 | INVA -merkintä (h=1,0 m) |||
 | Keski-, kaista- ja sulkuviiva valk. (10-20cm) |||
 | Keski-, kaista- ja sulkuviiva valk. (10-20cm) |||
@@ -35,6 +35,6 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | Sulkualue, keltainen | Sulkualue on keltainen, kun se erottaa vastakkaiset liikennesuunnat toisistaan, muulloin valkoinen.||
 | Sulkualue, valkoinen | Sulkualuetta käytetään liikennetilan jäsennöintiin. Käytetään liikennevirtojen ohjaamiseen sekä osoittamaan alueita, joilla ajoneuvon kuljettaminen ja pysäköinti ovat kiellettyjä. ||
 | Suojatie | Osoitetaan valkoisella ajoradan suuntaisella ja levyisellä juovituksella. ||
-| Symboli (TAXI, BUS, STOP) | Linja-autokaista||
+| Symboli (TAXI, BUS, STOP) | Taxiasemaa tai - ruutua osoittava merkintä, linja-autokaistaa, linja-autolle tarkoitettua pysäköintipaikkaa tai pysäkkiä osoittava merkintä, pakollista pysäyttämistä osoittava merkintä. ||
 | Väistämisvelvollisuutta osoittava enn, kolmio (h=5,0m) |||
 | Väistämisviivan kolmio  (h= 0,6 m) | Väistämisviiva on pienistä valkoisista kolmioista muodostuva tien poikittaissuuntainen viiva. ||
