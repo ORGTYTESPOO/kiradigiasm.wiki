@@ -8,11 +8,11 @@ Omaisuuden kunnossapitoluokka.
 
 | Kunnossapitoluokka  | Selite  |
 |-----|----|
-| Luokka I  ||
-| Luokka II  ||
-| Luokka III  ||
-| Luokka A  ||
-| Luokka B  ||
+| Luokka I  |Ajorata|
+| Luokka II  |Ajorata|
+| Luokka III  |Ajorata|
+| Luokka A  |Kevyt liikenne|
+| Luokka B  |Kevyt liikenne|
 | Ei hoidossa  ||
 ***
 ### Viheralueet
