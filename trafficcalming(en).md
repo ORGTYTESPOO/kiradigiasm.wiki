@@ -10,13 +10,14 @@
 
 ![Korotettualue](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/korotettualue.jpg?ssl=1&w=450)
 
-* Korotettu liittymäalue
-  * Korotetulla liittymäalueella voidaan vaikuttaa liittymä- ja risteysalueen turvallisuuteen. Liittymäalue on korotettu muuhun ajorataan verrattuna.
+* Heightened intersection area
+  * Heightened intersection area improves security of intersection area. Intersection area lies above other other areas of the road.
 
 ![Korotetutliittymäalueet](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/korotettuliittymc3a4.jpg?ssl=1&w=450)
 
-* Tyynyhidaste
+* Pillow bump
   * Ajorataan asennettu ajoradan pinnan yläpuolella oleva este, joka pakottaa hidastamaan vauhtia. Tyynyhidasteet ovat niin kapeitä, että ne mahtuvat raskasajoneuvon renkaiden väliin, mutta niin leveitä, että henkilöautot joutuvat hidastamaan. Asennetaan katuun valmiina.
+  *
 
 ![Tyynyhidaste](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tyynyhidaste.jpg?ssl=1&w=450)
 
