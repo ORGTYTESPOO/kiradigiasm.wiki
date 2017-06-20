@@ -18,7 +18,7 @@ Alueen käyttötyyppi tai toiminnallinen luokka.
 | Yhdistetty pyörätie ja jalkakäytävä | Kevyen liikenteen väylä, jossa on sallittua liikkua jalan tai pyörällä, joskus myös mopolla. ||
 | Jalkakäytävä | Kevyen liikenteen väylä, jossa on sallittua liikkua ainoastaan jalan. ||
 | Puistoraitti |||
-| Pysäköintialue | Ajoneuvon pysäköintiin tarkoitettu alue. ||
+| Pysäköintialue | Ajoneuvon pysäköintiin tarkoitettu alue. Liikennemerkissä on ilmoitettu sallitut pysäköintiajat. ||
 | Tori/Aukio |||
 | Liikenteenjakaja |||
 
