@@ -1,7 +1,7 @@
 ### Traffic calming types
 ***
 * Road Narrowing
-  * Road narrowing is located to a certain point of road. It forces vehicles to decrease their speeds. Road narrowing can be implemented in two different ways: either by central island or by barriers that are located on both sides of road.
+  * Road narrowing is located to a certain point of road. It forces vehicles to decrease their speeds. Road narrowing can be implemented in two different ways: either by central island or by obstacles that are located on both sides of road.
 
 ![Kavennus](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kavennus.jpg?ssl=1&w=450)
 
