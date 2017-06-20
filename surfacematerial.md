@@ -10,7 +10,7 @@ Surfacematerial kertoo, mistä pintamateriaalista omaisuus on valmistettu.
 | AB | Asfalttibetoni. Tiivis pintamassa. Kestää kulutusta paremmin kuin pohjamassana käytettävä ABK. Asfalttibetonia käytetään joko kaksikerroksisessa asfaltissa pohjamassan päällä tai sellaisenaan kadun pintamateriaalina.||
 | ABK | Avoin asfalttibetoni. Avointa asfalttibetonia käytetään pohjamassana kaksikerroksisessa asfaltissa. Sen pinta ei ole tiivis, eli ABK läpäisee vettä. Kaksikerroksista asfalttia (ja täten ABK:ta) käytetään kohteissa, joissa on suuret liikennemäärät.||
 | Betonikivipäällyste(sidekiveys)| Sidekiveys tai betonilaatta. Kevyelle liikenteelle tarkoitettu betonikivipäällyste on 6cm korkea, liikennöidyillä alueilla korkeus on 8cm. ||
-| Betonilaatta|Betonilaattoja käytetään korotetuilla suojateillä, korotetuilla risteysalueilla, hidasteissa. Voidaan toisinaan käyttää myös kevyen liikenteen väylän reunassa||
+| Betonilaatta|Betonilaattoja käytetään korotetuilla suojateillä, korotetuilla risteysalueilla ja hidasteissa. Voidaan toisinaan käyttää myös kevyen liikenteen väylän reunassa||
 | Betoniliukuvalukivi |Käytetään reunakivenä/reunatukena. Yleensä 8,12 tai 16cm korkea.||
 | Betonireunakivi|Betonireunakivi erottaa kevyen liikenteen väylän ja katualueen. Korkeutta 6, 8, 12 tai 16cm. Upotettavalla betonireunakivellä 300cm.||
 | Gran. laatta|Graniittilaattaa käytetään satunnaisesti esimerkiksi symbolimerkeissä.||
