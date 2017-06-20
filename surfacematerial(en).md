@@ -40,5 +40,5 @@ Surfacematerial indicates what surface material has been used in the asset.
 | Pavings / Tilings (combined surfaces)  | Concrete stone, natural stone, grass stone  ||
 | Kivituhka (uncombined surfaces)  | Sand, kivituhka, playing sand, crushed stone / gravel, security gravel  ||
 | Vegetation | Vegetation, flower (on summer), wetland, garland, fence (cut), afforestation zone, forest, other grass- and meadow area, meadow (crushed), meadow (niitto), grass, bush, perennial plant.  ||
-| Other paving  | Grass-artificial turf, rubber mating, kuorikate / hake, metal, wood, tartan, valetut turva-alustat. ||
+| Other paving  | Grass-artificial turf, rubber mating, metal, wood, tartan, valetut turva-alustat. ||
 | Water  | Water  ||
