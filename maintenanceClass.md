@@ -5,7 +5,7 @@ Omaisuuden kunnossapitoluokka.
 ### Tyypilliset arvot
 ***
 ## Katualueet
-***
+
 | Kunnossapitoluokka  | Selite  |
 |-----|----|
 | Luokka I  ||
@@ -16,7 +16,7 @@ Omaisuuden kunnossapitoluokka.
 | Ei hoidossa  ||
 ***
 ## Viheralueet
-***
+
 | Arvo  | Hoitoluokka  | Selite  | Kuva  |
 | ----  | -----  | ----  | --  |
 | 0  | Hoidon ulkopuolella oleva alue  | Esim. Haltuunotetut kadut, joita ei vielä ole rakennettu.|
