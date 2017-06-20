@@ -18,7 +18,7 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | Nopeusrajoitus (h=1,6 m) | Voidaan tehostaa liikennemerkillä osoitettua nopeusrajoitusta. Merkintä tehdään ajokaistan keskelle ja sitä ei käytetä yli 60 km/h nopeuksissa. ||
 | Pieni nuoli (bussikaista) | Linja-autolle sallittua ajosuuntaa osoittava merkintä. ||
 | PP-/JK_ symboli | Polkupyörä- / jalankulkuliikenteelle tarkoitettua tienosaa osoittavat merkinnät. ||
-| Pysäköintiviiva (lev. 0,1 m) |||
+| Pysäköintiviiva (lev. 0,1 m) | Yhtenäinen valkoinen viiva, jolla osoitetaan pysäköintialue sekä ajoneuvon sijoitus alueen sisällä. ||
 | Pysäytysviiva | Osoitetaan paikka, jota ennen ajoneuvo on liikennemerkin tai liikennevalon mukaisesti pysäytettävä.||
 | Pyörätie/Jalkakäytävä, valkoinen erotusviiva | Pyöräilijöille ja jalankulkijoille tarkoitetut kadunosat erotetaan yhtenäisellä valkoisella viivalla. ||
 | Pyörätien jatke | Osoittaa tien osaa, joka on tarkoitettu pyöräilyjöiden ajoradan ylittäimiseen. Merkitään kahdella valkoisella katkoviivalla.||
