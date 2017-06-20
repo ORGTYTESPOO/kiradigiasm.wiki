@@ -14,11 +14,11 @@ Surfacematerial kertoo, mistä pintamateriaalista omaisuus on valmistettu.
 | Betoniliukuvalukivi |Käytetään reunakivenä/reunatukena. Yleensä 8,12 tai 16cm korkea.||
 | Betonireunakivi|Betonireunakivi erottaa kevyen liikenteen väylän ja katualueen. Korkeutta 6, 8, 12 tai 16cm. Upotettavalla betonireunakivellä 300cm.||
 | Gran. laatta|Graniittilaattaa käytetään satunnaisesti esimerkiksi symbolimerkeissä.||
-| Graniittinen reunakivi|Graniittista reunakiveä käytetään uusissa kaduissa reunakivenä. Valtaosassa kaduissa on graniittinen reunakivi. Vähänliikennöidyillä kaduilla käytetään melko harvoin.||
+| Graniittinen reunakivi|Käytetään uusissa kaduissa reunakivenä. Valtaosassa kaduissa on graniittinen reunakivi. Vähänliikennöidyillä kaduilla käytetään melko harvoin.||
 | KBVA|Kumibitumivaluasfaltti. Käytetään teiden paikkauksissa.||
 | KBAB|Kumibitumiasfalttibetoni. Käytetään erikoiskohteissa, kuten kiertoliittymissä.||
 | Kenttäkivi (seulanpää kivestä)|Käytetään mm. saarekkeissa sekä katu- ja viheralueiden välissä. Paljon käytetty pintamateriaali.||
-| Kivituhka|Kivituhkaa käytetään esim. puistokäytävillä, luontopoluilla ja asennushiekkana kiveyksille.||
+| Kivituhka|Raekooltaan pieni kiviaines, tyypillisesti 0,5-0,8mm. Käytetään esim. puistokäytävillä, luontopoluilla ja asennushiekkana kiveyksille.||
 | Saumausmassa|Saumausmassa voi olla esim. maakosteaabetonia, filleriä tai kivituhkaa. Sitä käytetään kivi- ja laatta-asennuksissa.||
 | Noppakivi|100x100x100mm graniittinen luonnonkivi. Käytetään esim. ajoesteiden luiskissa.||
 | Nupukivi|150x300x150mm graniittinen luonnonkivi. Käytetään esim. toreilla ja ajoesteiden luiskissa.||
