@@ -30,7 +30,7 @@ Alueen käyttötyyppi tai toiminnallinen luokka.
 | -----  | -----  | ---  |
 | Asukaspuisto | Asuinalueen asukkaiden käyttöön tarkoitettu puistoalue. ||
 | Kenttä || ![Kenttä](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kirkkojc3a4rvenrannankuntoilupaikka.jpg?ssl=1&w=450) |
-| Koira-aitaus |||
+| Koira-aitaus || ![Koira-aitaus](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/lasipuistonkoira-aitaus_palvelukartta2014-009-1.jpg?ssl=1&w=450)|
 | Kuntoilupaikka |||
 | Käytävä |||
 | Leikkipaikka || [Leikkipaikka](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/palttinapuistonleikkipaikka_dsc00394-1.jpg?ssl=1&w=450) |
