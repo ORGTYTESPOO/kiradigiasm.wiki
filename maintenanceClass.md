@@ -1,10 +1,10 @@
-### Selite
+## Selite
 ***
 Omaisuuden kunnossapitoluokka.
 
-### Tyypilliset arvot
+## Tyypilliset arvot
 ***
-## Katualueet
+### Katualueet
 
 | Kunnossapitoluokka  | Selite  |
 |-----|----|
@@ -15,7 +15,7 @@ Omaisuuden kunnossapitoluokka.
 | Luokka B  ||
 | Ei hoidossa  ||
 ***
-## Viheralueet
+### Viheralueet
 
 | Arvo  | Hoitoluokka  | Selite  | Kuva  |
 | ----  | -----  | ----  | --  |
