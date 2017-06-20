@@ -15,8 +15,8 @@ Alueen käyttötyyppi tai toiminnallinen luokka.
 | Kokoojakatu | Kokoaa liikenteen pääkaduille tai maantielle. ||
 | Tontti-/Asunto-/Liityntä-/Pihakatu | Kadulla on välitön yhteys tontille. Liittää maankäytön kokoojakadulle tai maantielle. ||
 | Joukkoliikenne/Terminaali |||
-| Yhdistetty pyörätie ja jalkakäytävä |||
-| Jalkakäytävä |||
+| Yhdistetty pyörätie ja jalkakäytävä | Kevyen liikenteen väylä, jossa on sallittua liikkua jalan tai pyörällä, joskus myös mopolla. ||
+| Jalkakäytävä | Kevyen liikenteen väylä, jossa on sallittua liikkua ainoastaan jalan. ||
 | Puistoraitti |||
 | Pysäköintialue |||
 | Tori/Aukio |||
