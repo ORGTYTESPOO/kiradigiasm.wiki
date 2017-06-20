@@ -1,9 +1,9 @@
-### Selite
+## Selite
 ***
 
 Alueen käyttötyyppi tai toiminnallinen luokka.
 
-### Tyypilliset arvot
+## Tyypilliset arvot
 
 ***
 ### Katualueet
