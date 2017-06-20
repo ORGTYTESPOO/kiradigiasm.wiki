@@ -34,7 +34,7 @@ Alueen käyttötyyppi tai toiminnallinen luokka.
 | Kuntoilupaikka |||
 | Käytävä |||
 | Leikkipaikka || [Leikkipaikka](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/palttinapuistonleikkipaikka_dsc00394-1.jpg?ssl=1&w=450) |
-| Matonpesupaikka |||
+| Matonpesupaikka || [Matonpesupaikka](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/espoonlahdenmatonpesupaikka1.jpg?ssl=1&w=450) |
 | Portaat |||
 | Pulkkamäki |||
 | Puurekisteri |||
