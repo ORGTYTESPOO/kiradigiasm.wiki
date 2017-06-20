@@ -28,23 +28,23 @@ Alueen käyttötyyppi tai toiminnallinen luokka.
 
 | Luokka  | Selite  | Kuva  |
 | -----  | -----  | ---  |
-| Asukaspuisto  |||
-| Kenttä  |||
-| Koira-aitaus  |||
-| Kuntoilupaikka  |||
-| Käytävä  |||
-| Leikkipaikka  |||
-| Matonpesupaikka  |||
-| Portaat  |||
-| Pulkkamäki  |||
-| Puurekisteri  |||
-| Sähkölinja  |||
-| Uimaranta  |||
-| Ulkoilualue  |||
-| Ulkoilureitti  |||
-| Ulkoilusaari  |||
-| Venesatama  |||
-| Vesiaihe  |||
-| Viheralue  |||
-| Viljelypalsta  || [Viljelypalsta](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/bondaksen-palsta-e1497948738104.jpg?ssl=1&w=450) |
-| Haitallliset kasvilajit  |||
+| Asukaspuisto | Asuinalueen asukkaiden käyttöön tarkoitettu puistoalue. ||
+| Kenttä |||
+| Koira-aitaus |||
+| Kuntoilupaikka |||
+| Käytävä |||
+| Leikkipaikka |||
+| Matonpesupaikka |||
+| Portaat |||
+| Pulkkamäki |||
+| Puurekisteri |||
+| Sähkölinja |||
+| Uimaranta |||
+| Ulkoilualue |||
+| Ulkoilureitti |||
+| Ulkoilusaari |||
+| Venesatama |||
+| Vesiaihe |||
+| Viheralue |||
+| Viljelypalsta || [Viljelypalsta](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/bondaksen-palsta-e1497948738104.jpg?ssl=1&w=450) |
+| Haitalliset kasvilajit |||
