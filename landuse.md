@@ -12,8 +12,8 @@ Alueen käyttötyyppi tai toiminnallinen luokka.
 |------- | ------  | ----  |
 | Pääväylä |Palvelevat suuria liikennevirtoja. Kaupunkialueiden ohikulku-, läpikulku- ja sisääntuloväylät. Palvelevat valtakunnallista ja seudullista liikennettä sekä kaupunginosien välistä liikennettä.||
 | Pääkatu | Palvelee pääasiassa alueen sisäistä yhdysliikennettä. Pääkadulla voi olla myös kauko-, kauttakulku- ja sisääntuloliikennettä. ||
-| Kokoojakatu |||
-| Tontti-/Asunto-/Liityntä-/Pihakatu |||
+| Kokoojakatu | Kokoaa liikenteen pääkaduille tai maantielle. ||
+| Tontti-/Asunto-/Liityntä-/Pihakatu | Kadulla on välitön yhteys tontille. Liittää maankäytön kokoojakadulle tai maantielle. ||
 | Joukkoliikenne/Terminaali |||
 | Yhdistetty pyörätie ja jalkakäytävä |||
 | Jalkakäytävä |||
