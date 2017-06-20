@@ -8,8 +8,6 @@ Alueen käyttötyyppi tai toiminnallinen luokka.
 ***
 ### Katualueet
 
-***
-
 | Luokka  | Selite  | Kuva  |
 |-------  | ------  | ----  |
 | Pääväylä  |Palvelevat suuria liikennevirtoja. Kaupunkialueiden ohikulku-, läpikulku- ja sisääntuloväylät. Palvelevat valtakunnallista ja seudullista liikennettä sekä kaupunginosien välistä liikennettä||
@@ -27,8 +25,6 @@ Alueen käyttötyyppi tai toiminnallinen luokka.
 ***
 
 ### Viheralueet
-
-****
 
 | Luokka  | Selite  | Kuva  |
 | -----  | -----  | ---  |
