@@ -7,8 +7,7 @@ Surfacematerial indicates what surface material has been used in the asset.
 ***
 | Value  | Description  | Picture  |
 |----|-----|------|
-| AA |||
-| AB |||
+| AC |Asphalt concrete. ||
 | ABK |||
 | Betonikivipäällyste|||
 | Betonikivipäällyste(sidekiveys)|||
@@ -22,7 +21,6 @@ Surfacematerial indicates what surface material has been used in the asset.
 | Kenttäkivi (seulanpää kivestä)|||
 | Kivituhka|||
 | Saumausmassa|||
-| Kuorihiekka|||
 | Noppakivi|||
 | Nupukivi|||
 | PAB-B|||
