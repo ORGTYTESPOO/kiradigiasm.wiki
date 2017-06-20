@@ -18,16 +18,7 @@ Alueen käyttötyyppi tai toiminnallinen luokka.
 | Yhdistetty pyörätie ja jalkakäytävä | Kevyen liikenteen väylä, jossa on sallittua liikkua jalan tai pyörällä, joskus myös mopolla. ||
 | Jalkakäytävä | Kevyen liikenteen väylä, jossa on sallittua liikkua ainoastaan jalan. ||
 | Puistoraitti |||
-| Pysäköintialue | Ajoneuvon pysäköintiin tarkoitettu alue. Liikennemerkissä on ilmoitettu sallitut pysäköintiajat.|![Pysäköintialue](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kylc3a4vainiontie.jpg?ssl=1&w=450)|
-| Tori/Aukio |||
-| Liikenteenjakaja |||
-
-***
-
-### Viheralueet
-
-| Luokka  | Selite  | Kuva  |
-| -----  | -----  | ---  |
+| Pysäköintialue | Ajoneuvon pysäköintiin tarkoitettu alue. Liikennemerkissä on ilmoitettu sallitut pysäköintiajat.|[Pysäköintialue](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kylc3a4vainiontie.jpg?ssl=1&w=450)----  | ---  |
 | Asukaspuisto | Asuinalueen asukkaiden käyttöön tarkoitettu puistoalue. ||
 | Kenttä || ![Kenttä](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kirkkojc3a4rvenrannankuntoilupaikka.jpg?ssl=1&w=450) |
 | Koira-aitaus || ![Koira-aitaus](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/lasipuistonkoira-aitaus_palvelukartta2014-009-1.jpg?ssl=1&w=450)|
