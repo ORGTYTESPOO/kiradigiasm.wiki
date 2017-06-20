@@ -8,19 +8,19 @@ Alueen käyttötyyppi tai toiminnallinen luokka.
 ***
 ### Katualueet
 
-| Luokka  | Selite  | Kuva  |
-|-------  | ------  | ----  |
-| Pääväylä  |Palvelevat suuria liikennevirtoja. Kaupunkialueiden ohikulku-, läpikulku- ja sisääntuloväylät. Palvelevat valtakunnallista ja seudullista liikennettä sekä kaupunginosien välistä liikennettä||
-| Pääkatu  |||
-| Kokoojakatu  |||
-| Tontti-/Asunto-/Liityntä-/Pihakatu  |||
-| Joukkoliikenne/Terminaali  |||
-| Yhdistetty pyörätie ja jalkakäytävä  |||
-| Jalkakäytävä  |||
-| Puistoraitti  |||
-| Pysäköintialue  |||
-| Tori/Aukio  |||
-| Liikenteenjakaja  |||
+| Luokka | Selite  | Kuva  |
+|------- | ------  | ----  |
+| Pääväylä |Palvelevat suuria liikennevirtoja. Kaupunkialueiden ohikulku-, läpikulku- ja sisääntuloväylät. Palvelevat valtakunnallista ja seudullista liikennettä sekä kaupunginosien välistä liikennettä.||
+| Pääkatu |||
+| Kokoojakatu |||
+| Tontti-/Asunto-/Liityntä-/Pihakatu |||
+| Joukkoliikenne/Terminaali |||
+| Yhdistetty pyörätie ja jalkakäytävä |||
+| Jalkakäytävä |||
+| Puistoraitti |||
+| Pysäköintialue |||
+| Tori/Aukio |||
+| Liikenteenjakaja |||
 
 ***
 
