@@ -8,7 +8,7 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 ***
 | Arvo | Selite | Kuva |
 | --- | --- | --- |
-| Ajokaistanuoli 1-kärkinen (h=5,0m) | Osoitetaan ryhmittymistä varten, mihin suuntaan ajokaistaa käyttävä saa risteyksestä poistua.||
+| Ajokaistanuoli 1-kärkinen (h=5,0m) | Osoitetaan ryhmittymistä varten, mihin suuntaan ajokaistaa käyttävä ajoneuvo saa risteyksestä poistua.||
 | Ajokaistanuoli 2-kärkinen (h=5,0m) | Ajokaistaa käyttävä saa poistua risteyksestä kahteen eri suuntaan.||
 | Ajokaistanuoli 3-kärkinen (h=5,0m) | Ajokaistaa käyttävä saa poistua risteyksestä kolmeen eri suuntaan. || 
 | Herätejyrsintä | Keski- ja reunaviivoja voidaan tehostaa tärinää ja ääntä synnyttävillä jyrsinnöillä. ||
