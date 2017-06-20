@@ -1,7 +1,7 @@
 ### Traffic calming types
 ***
 * Road narrowing
-  * Road narrowing is located to a certain point of road. It forces vehicles to decrease their speeds. Road narrowing can be implemented in two different ways: either by central island or by obstacles that are located on both sides of road.
+  * Road narrowing is located to a certain point of road. It forces vehicles to reduce their speeds. Road narrowing can be implemented in two different ways: either by central island or by obstacles that are located on both sides of road.
 
 ![Kavennus](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kavennus.jpg?ssl=1&w=450)
 
@@ -16,12 +16,11 @@
 ![Korotetutliittymäalueet](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/korotettuliittymc3a4.jpg?ssl=1&w=450)
 
 * Pillow bump
-  * Ajorataan asennettu ajoradan pinnan yläpuolella oleva este, joka pakottaa hidastamaan vauhtia. Tyynyhidasteet ovat niin kapeitä, että ne mahtuvat raskasajoneuvon renkaiden väliin, mutta niin leveitä, että henkilöautot joutuvat hidastamaan. Asennetaan katuun valmiina.
-  *
+  * An obstacle that has been mounted above road's normal surface level. It forces vehicles to reduce speed. Pillow bumps are so narrow that they fit between tires of large goods vehicles, but smaller cars have to reduce their speeds. Pillow bumps are ready-made when they are mounted to roads.
 
 ![Tyynyhidaste](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tyynyhidaste.jpg?ssl=1&w=450)
 
-* Töyssy
-  * Töyssy on tyynyhidastetta leveämpi hidastetyyppi ...
+* Bump
+  * Bump is wider and longer than pillow bump, so every vehicle needs to reduce speed when corssing bump.
 
 ![Töyssy](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/tc3b6yssy1.jpg?ssl=1&w=450)
