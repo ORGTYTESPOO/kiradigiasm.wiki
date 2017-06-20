@@ -7,10 +7,9 @@ Surfacematerial indicates what surface material has been used in the asset.
 ***
 | Value  | Description  | Picture  |
 |----|-----|------|
-| AC |Asphalt concrete. ||
-| ABK |||
-| Betonikivipäällyste|||
-| Betonikivipäällyste(sidekiveys)|||
+| AC |Asphalt concrete. A compact surface mass. AC is a very durable material. It is used either as a surface layer on two-storey asphalt or alone as a road's surface material. ||
+| ABK |"Open" asphalt concrete. Open asphalt concrete is used as a bottom mass on two-storey  asphalt. Its surface is not compact, so water penetrates through it. Two-storey asphalt (and therefore ABK as well) is used on roads with higg traffic volumes. ||
+| Concrete-stone pavement |Bandage paving or concrete flagstone. Concrete-stone pavement that is aimed for light traffic is 6cm high. On the other hand, on traffic areas the height is 8cm. |
 | Betonilaatta|||
 | Betoniliukuvalukivi |||
 | Betonireunakivi|||
