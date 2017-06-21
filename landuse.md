@@ -17,7 +17,7 @@ Alueen käyttötyyppi tai toiminnallinen luokka.
 | Joukkoliikenne/Terminaali | Joukkoliikenteen päätepisteeksi varattu ja varustettu alue kuten pysäkkialueet, linja-autojen pysäköintialueet sekä terminaalirakennukset. ||
 | Yhdistetty pyörätie ja jalkakäytävä | Kevyen liikenteen väylä, jossa on sallittua liikkua jalan tai pyörällä, joskus myös mopolla. ||
 | Jalkakäytävä | Kevyen liikenteen väylä, jossa on sallittua liikkua ainoastaan jalan. ||
-| Puistoraitti |||
+| Puistoraitti | Kulkureitti, joka sijaitsee puistoalueella. ||
 | Pysäköintialue | Ajoneuvon pysäköintiin tarkoitettu alue. Liikennemerkissä on ilmoitettu sallitut pysäköintiajat.|[Pysäköintialue](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kylc3a4vainiontie.jpg?ssl=1&w=450)|
 | Tori / aukio |||
 | Liikenteenjakaja | Liikenteenjakajalla osoitetaan, mistä ajoneuvo saa kyseisen liikennemerkin sivuuttaa. ||
