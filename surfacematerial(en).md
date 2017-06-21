@@ -17,13 +17,13 @@ Surfacematerial indicates what surface material has been used in the asset.
 | Granite curb| Is used as curb on most of the roads. Quite rare on roads that have low traffic volumes.||
 | Bitumen rubber asphalt|Is used in patching of roads.||
 | Bitumen rubber asphalt concrete|Is used in some special cases, such as surface of roundabouts.||
-| Kenttäkivi (seulanpää kivestä)|||
-| Kivituhka|||
-| Saumausmassa|||
-| Noppakivi|||
-| Nupukivi|||
-| PAB-B|||
-| Reikäle-ruohokivi |||
+| Fieldstone|A much used surface material. Is used for example on traffic islands and between road- and green areas.||
+| Stone dust|A very small material by its grain size, typically grain size is 0,5-0,8 millimeters. Stone dust is used for example on parks, nature trails and as a mounting sand for pavings.||
+| Jointing mass|Jointing mass can be for example semi-dry concrete or stone dust. Jointing mass is used in stone and flagstone mountings.||
+| Noppakivi|100x100x100mm granite natural stone. Is used for example on the sides of roads||
+| Sett|150x300x150mm granite natural stone. Is used for example on marketplaces and sides of roads.||
+| PAB-B|Soft asphalt concrete. PAP-B is used in roads that are in bad condition. Flexible.||
+| Reikäle-ruohokivi |400x400mm holey flagstone.||
 | SIP/SOP|||
 | SMA|||
 | Uraremix|||
@@ -38,7 +38,7 @@ Surfacematerial indicates what surface material has been used in the asset.
 |----|-----|------|
 | Hard materials  | Asphalt, concrete, rock  ||
 | Pavings / Tilings (combined surfaces)  | Concrete stone, natural stone, grass stone  ||
-| Kivituhka (uncombined surfaces)  | Sand, kivituhka, playing sand, crushed stone / gravel, security gravel  ||
+| Stone dust (uncombined surfaces)  | Sand, stone dust, playing sand, crushed stone / gravel, security gravel  ||
 | Vegetation | Vegetation, flower (on summer), wetland, garland, fence (cut), afforestation zone, forest, other grass- and meadow area, meadow (crushed), meadow (mowed), grass, bush, perennial plant.  ||
 | Other paving  | Grass-artificial turf, rubber mating, metal, wood, tartan, valetut turva-alustat. ||
 | Water  | Water  ||
