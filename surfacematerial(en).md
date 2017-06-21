@@ -14,7 +14,7 @@ Surfacematerial indicates what surface material has been used in the asset.
 | Betoniliukuvalukivi |Used as curb. The height of betoniliukuvalukivi is usually either 8, 12 or 16 centimeters.||
 | Concrete curb|Seperates light traffic lane and road. The height of concrete curb is either 6, 8, 12 or 16 centimeters. Can be submersible as well; in this case the height is 300 centimeters.||
 | Granite flagstone|Is used occasionally for example on symbols.||
-| Granite curb| Is used as curb on most of the roads. Quite rare on roads that have low traffic volumes.||
+| Granite curb| Is used as a curb on most of the roads. Quite rare on roads that have low traffic volumes.||
 | Bitumen rubber asphalt|Is used in patching of roads.||
 | Bitumen rubber asphalt concrete|Is used in some special cases, such as surface of roundabouts.||
 | Fieldstone|A much used surface material. Is used for example on traffic islands and between road- and green areas.||
