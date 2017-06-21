@@ -25,7 +25,7 @@ Surfacematerial kertoo, mistä pintamateriaalista omaisuus on valmistettu.
 | PAB-B|Pehmeä asfalttibetoni. Asfalttipäällyste, jota käytetään huonopohjaisilla kaduilla. Joustavaa.||
 | Reikäle-ruohokivi |400x400mm reiällistä laattaa. Käytetään esim. nurmetettavissa luiskissa.||
 | SIP/SOP| Sirotepintaus/Sorapintaus. Bitomi-liuoksen päälle jyrättävää kiviainesta. Sitoo hyvin pölyä. Joustavaa ainesta, joka sopii hyvin huonostikantaville pinnoille. Käytetään teillä, joissa ei ole rakennekerroksia.||
-| SMA|Mastiksiasfaltti. Erilaisten kiviainesosien seos. Kestävää materiaalia, minkä johdosta sitä käytetään vaativissa kohteissa, runsaliikenteisillä teillä. ||
+| SMA|Mastiksiasfaltti. Erilaisten kiviainesosien seos. Kestävää materiaalia, minkä johdosta sitä käytetään vaativissa kohteissa, runsasliikenteisillä teillä. ||
 | Uraremix|Urapaikkausmenetelmä. Soveltuu huonosti kaupunkiolosuhteisiin, minkä takia sitä ei juuri käytetä.||
 | VA|Valuasfaltti. Käytetään asfaltin tilapäisiin paikkauksiin.||
 | Melua vaimentava asfaltti|SMA:n kaltainen kiviainesosien seos, joka vaimentaa melua. Maksimivaikutus 3 desibeliä. Käytetään erikseen määritellyissä kohteissa, kuten asutuksen lähellä. Harvoin käytetty.||
