@@ -21,7 +21,7 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 | Pysäköintiviiva (lev. 0,1 m) | Yhtenäinen valkoinen viiva, jolla osoitetaan pysäköintialue sekä ajoneuvon sijoitus alueen sisällä. ||
 | Pysäytysviiva | Osoitetaan paikka, jota ennen ajoneuvo on liikennemerkin tai liikennevalon mukaisesti pysäytettävä.||
 | Pyörätie/Jalkakäytävä, valkoinen erotusviiva | Pyöräilijöille ja jalankulkijoille tarkoitetut kadunosat erotetaan yhtenäisellä valkoisella viivalla. ||
-| Pyörätien jatke | Osoittaa tien osaa, joka on tarkoitettu pyöräilyjöiden ajoradan ylittäimiseen. Merkitään kahdella valkoisella katkoviivalla.||
+| Pyörätien jatke | Osoittaa tien osaa, joka on tarkoitettu pyöräilijöiden ajoradan ylittäimiseen. Merkitään kahdella valkoisella katkoviivalla.||
 | Reunaviiva, valkoinen (lev. 0,1 m) | Yhtenäinen viiva, joka osoittaa ajoradan reunan. ||
 | Risteysruudukko, valkoinen (lev. 0,1 m) | Merkintä osoittaa alueen, jolla pysähtynyt ajoneuvo häiritsee risteävän tien liikennettä. ||
 | Ruutumerkintä, (Töyssymerkintä) | Töyssy tai korotettu suojatie merkitään valkoisella ruutumerkinnällä, jotta havaittavuus on parempi. Merkintä tehdään viisteen mittaiseksi ja se voidaan sijoittaa myös välittömästi viisteen eteen. ||
