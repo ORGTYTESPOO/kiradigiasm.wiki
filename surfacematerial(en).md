@@ -20,7 +20,7 @@ Surfacematerial indicates what surface material has been used in the asset.
 | Fieldstone|A much used surface material. Is used for example on traffic islands and between road- and green areas.||
 | Stone dust|A very small material by its grain size, typically grain size is 0,5-0,8 millimeters. Stone dust is used for example on parks, nature trails and as a mounting sand for pavings.||
 | Jointing mass|Jointing mass can be for example semi-dry concrete or stone dust. Jointing mass is used in stone and flagstone mountings.||
-| Noppakivi|100x100x100mm granite natural stone. Is used for example on the sides of roads||
+| Noppakivi|100x100x100mm granite natural stone. Is used for example on the sides of roads.||
 | Sett|150x300x150mm granite natural stone. Is used for example on marketplaces and sides of roads.||
 | PAB-B|Soft asphalt concrete. PAP-B is used in roads that are in bad condition. Flexible.||
 | Reikäle-ruohokivi |400x400mm holey flagstone.||
@@ -30,7 +30,7 @@ Surfacematerial indicates what surface material has been used in the asset.
 | VA|Is used in temporary patching of asphalt. ||
 | Noise-absorbing asphalt|Quite similar to SMA. Mix of different rock types. Muffles the noise level of road, maximum effect 3 decibels. Noise-absorbing asphalt is used in specified places, for example in areas that lie close to settlement. Rarely used. ||
 | Green asphalt|Asphalt that has been produced by low temperature in order to save energy. Composition is similar to asphalt concrete.||
-| Red asphalt|In red asphalt iron oxide (rust) has been added to asphalt mass. Rarely used||
+| Red asphalt|In red asphalt iron oxide (rust) has been added to asphalt mass. Rarely used.||
 ***
 ## Green area
 ***
