@@ -15,7 +15,7 @@ Surfacematerial indicates what surface material has been used in the asset.
 | Concrete curb|Seperates light traffic lane and road. The height of concrete curb is either 6, 8, 12 or 16 centimeters. Can be submersible as well; in this case the height is 300 centimeters.||
 | Granite flagstone|Is used occasionally for example on symbols.||
 | Granite curb| Is used as curb on most of the roads. Quite rare on roads that have low traffic volumes.||
-| Bitumen rubber asphalt|Is used in road patching.||
+| Bitumen rubber asphalt|Is used in patching of roads.||
 | Bitumen rubber asphalt concrete|Is used in some special cases, such as surface of roundabouts.||
 | Kenttäkivi (seulanpää kivestä)|||
 | Kivituhka|||
