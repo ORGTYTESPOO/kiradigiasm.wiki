@@ -10,7 +10,7 @@ Surfacematerial indicates what surface material has been used in the asset.
 | AC |Asphalt concrete. A compact surface mass. AC is a very durable material. It is used either as a surface layer on two-storey asphalt or alone as a road's surface material. ||
 | ABK |"Open" asphalt concrete. Open asphalt concrete is used as a bottom mass on two-storey  asphalt. Its surface is not compact, so water penetrates through the mass. Two-storey asphalt (and therefore ABK as well) is used on roads with high traffic volumes. ||
 | Concrete-stone pavement |Bandage paving or concrete flagstone. Concrete-stone pavement that is aimed for light traffic is 6cm high. On the other hand, on traffic areas the height is 8cm. |
-| Concrete flagstone|Concrete flagstones are used on pedestrian crossings, heightened intersection areas and different types of traffic calming. Concrete flagstones can also be used on the sides of light traffic lanes.||
+| Concrete flagstone|Concrete flagstones are used on pedestrian crossings, heightened intersection areas and traffic calming. Concrete flagstones can also be used on the sides of light traffic lanes.||
 | Betoniliukuvalukivi |Used as curb. The height of betoniliukuvalukivi is usually either 8, 12 or 16 centimeters.||
 | Concrete curb|Seperates light traffic lane and road. The height of concrete curb is either 6, 8, 12 or 16 centimeters. Can be submersible as well; in this case the height is 300 centimeters.||
 | Granite flagstone|Is used occasionally for example on symbols.||
