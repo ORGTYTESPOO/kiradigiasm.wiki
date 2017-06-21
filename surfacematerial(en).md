@@ -26,9 +26,9 @@ Surfacematerial indicates what surface material has been used in the asset.
 | Reikäle-ruohokivi |400x400mm holey flagstone.||
 | SIP/SOP|Gravel/sprinkled surfacing. Rock that is flattened onto bitumen-solution. Ties dust well. Flexible material that suits well to surfaces that bears heavy weights badly. Is used only in the roads that doesn't have composition layers.||
 | SMA|Mastic asphalt. Mix of different types of rock. Very durable material, and is therefore used in roads with high traffic volumes.||
-| Uraremix|Groove-patching method. Rarely used in city circumstances.||
+| Uraremix|Groove-patching method. Rarely used in city-circumstances.||
 | VA|Is used in temporary patching of asphalt. ||
-| Noise-absorbing asphalt|Quite similar to SMA. Mix of different types of rock. Muffles the noise level of road, maximum effect 3 decibel. Noise-absorbing asphalt is used in specified places, for example in areas that lie close to settlement. Rarely used. ||
+| Noise-absorbing asphalt|Quite similar to SMA. Mix of different rock types. Muffles the noise level of road, maximum effect 3 decibels. Noise-absorbing asphalt is used in specified places, for example in areas that lie close to settlement. Rarely used. ||
 | Green asphalt|Asphalt that has been produced by low temperature in order to save energy. Composition is similar to asphalt concrete.||
 | Red asphalt|In red asphalt iron oxide (rust) has been added to asphalt mass. Rarely used||
 ***
