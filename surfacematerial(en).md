@@ -16,7 +16,7 @@ Surfacematerial indicates what surface material has been used in the asset.
 | Granite flagstone|Is used occasionally for example on symbols.||
 | Granite curb| Is used as a curb on most of the roads. Quite rare on roads that have low traffic volumes.||
 | Bitumen rubber asphalt|Is used in patching of roads.||
-| Bitumen rubber asphalt concrete|Is used in some special cases, such as surface of roundabouts.||
+| Bitumen rubber asphalt concrete|Is used in some special cases, for example as a surface of roundabouts.||
 | Fieldstone|A much used surface material. Is used for example on traffic islands and between road- and green areas.||
 | Stone dust|A very small material by its grain size, typically grain size is 0,5-0,8 millimeters. Stone dust is used for example on parks, nature trails and as a mounting sand for pavings.||
 | Jointing mass|Jointing mass can be for example semi-dry concrete or stone dust. Jointing mass is used in stone and flagstone mountings.||
