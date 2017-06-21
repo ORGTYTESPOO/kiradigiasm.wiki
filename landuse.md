@@ -19,7 +19,7 @@ Alueen käyttötyyppi tai toiminnallinen luokka.
 | Jalkakäytävä | Kevyen liikenteen väylä, jossa on sallittua liikkua ainoastaan jalan. ||
 | Puistoraitti | Kulkureitti, joka sijaitsee puistoalueella. ||
 | Pysäköintialue | Ajoneuvon pysäköintiin tarkoitettu alue. Liikennemerkissä on ilmoitettu sallitut pysäköintiajat.|[Pysäköintialue](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kylc3a4vainiontie.jpg?ssl=1&w=450)|
-| Tori / aukio |||
+| Tori / aukio | Rakennetussa ympäristössä oleva avoin torialue, jossa voi harjoittaa torikauppaa. Tori voi olla myös kaupankäyntiin liittymätön aukio. ||
 | Liikenteenjakaja | Liikenteenjakajalla osoitetaan, mistä ajoneuvo saa kyseisen liikennemerkin sivuuttaa. ||
 
 ## Viheralueet
