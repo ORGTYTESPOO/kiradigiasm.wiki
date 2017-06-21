@@ -12,11 +12,11 @@ Surfacematerial indicates what surface material has been used in the asset.
 | Concrete-stone pavement |Bandage paving or concrete flagstone. Concrete-stone pavement that is aimed for light traffic is 6cm high. On the other hand, on traffic areas the height is 8cm. |
 | Concrete flagstone|Concrete flagstones are used on pedestrian crossings, heightened intersection areas and different types of traffic calming. Concrete flagstones can also be used on the sides of light traffic lanes.||
 | Betoniliukuvalukivi |Used as curb. The height of betoniliukuvalukivi is usually either 8, 12 or 16 centimeters.||
-| Betonireunakivi|||
-| Gran. laatta|||
-| Graniittinen reunakivi|||
-| KBVA|||
-| KBAB|||
+| Concrete curb|Seperates light traffic lane and road. The height of concrete curb is either 6, 8, 12 or 16 centimeters. Can be submersible as well; in this case the height is 300 centimeters.||
+| Granite flagstone|Is used occasionally for example on symbols.||
+| Granite curb| Is used as curb on most of the roads. Quite rare on roads that have low traffic volumes.||
+| Bitumen rubber asphalt|Is used in road patching.||
+| Bitumen rubber asphalt concrete|Is used in some special cases, such as surface of roundabouts.||
 | Kenttäkivi (seulanpää kivestä)|||
 | Kivituhka|||
 | Saumausmassa|||
