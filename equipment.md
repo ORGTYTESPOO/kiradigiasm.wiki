@@ -4,9 +4,15 @@ Varusteet
 ## Tyypilliset arvot
 ***
 
-Varusteryhmä
+|Varusteryhmä|Varustelaji|Kuva|
+|---|---|---|
+|Jäte|Roska-astia||
+||Roskasäiliö||
+|Penkit ja pöydät|Kalusteryhmä/Pöytäpenkki||
+||Penkki||
+||Pöytä||
 
-* Jäte
+
 * Penkit ja pöydät
 * Leikkivälineet
 * Liikunta
