@@ -24,7 +24,7 @@ Surfacematerial indicates what surface material has been used in the asset.
 | Sett|150x300x150mm granite natural stone. Is used for example on marketplaces and sides of roads.||
 | PAB-B|Soft asphalt concrete. PAP-B is used in roads that are in bad condition. Flexible.||
 | Reikäle-ruohokivi |400x400mm holey flagstone.||
-| SIP/SOP|Gravel/sprinkled surfacing. Rock that is flattened onto bitumen-solution. Ties dust well. Flexible material that suits well to surfaces that bears heavy weights badly. Is used in only in roads that doesn't composition layers.||
+| SIP/SOP|Gravel/sprinkled surfacing. Rock that is flattened onto bitumen-solution. Ties dust well. Flexible material that suits well to surfaces that bears heavy weights badly. Is used only in the roads that doesn't composition layers.||
 | SMA|Mastic asphalt. Mix of different types of rock. Very durable material, and is therefore used in roads with high traffic volumes.||
 | Uraremix|Groove-patching method. Rarely used in city circumstances.||
 | VA|Is used in temporary patching of asphalt. ||
