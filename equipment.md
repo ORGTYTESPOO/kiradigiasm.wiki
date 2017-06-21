@@ -52,5 +52,5 @@ Varusteet
 ||Viljelylaatikko||
 ||Portaat||
 ||Laatikko||
-* Ympäristötaide
-* Melu
+|Ympäristötaide|Ulkoveistokset||
+|Melu|Meluaita||
