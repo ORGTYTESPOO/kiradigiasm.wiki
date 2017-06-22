@@ -6,51 +6,51 @@ Equipment
 
 |Equipment-group|Equipment-type|Picture|
 |---|---|---|
-|Waste|Roska-astia||
-||Roskasäiliö||
-|Penkit ja pöydät|Kalusteryhmä/Pöytäpenkki||
-||Penkki||
-||Pöytä||
-|Leikkivälineet|Hiekkaleikit||
-||Jousileikit||
-||Karusellit||
-||Keinuleikit||
-||Kiipeilyleikit||
-||Leikkihahmot||
-||Leikkimökit ja -katokset||
-||Liukuleikit||
-||Yhdistelmäleikit||
-|Liikunta|Huoltorakennus||
-||Kuntoilu||
-||Palloilu||
-||Poijut||
-||Portti||
-||Sähkö||
-||Tasapainoilu||
-||Vesi||
-||Vesiaiheet||
-|Rakenteet|Aita||
-||Grilli||
-||Hiekoitushiekkalaatikko||
-||Ilmoitustaulu||
-||Joulukuusen jalka||
-||Kaiteet||
-||Koirankieltomerkki||
-||Kukkalaatikko||
-||Kyltti||
-||Lipputanko||
-||Mattoteline||
-||Opastaulu||
-||Portti||
-||Pumppu||
-||Puutarhakeinu||
-||Pyöräteline||
-||Pyykinkuivausteline||
-||Silta||
-||Tarinataulu||
-||Tomutusteline||
-||Viljelylaatikko||
-||Portaat||
-||Laatikko||
-|Ympäristötaide|Ulkoveistokset||
-|Melu|Meluaita||
+|Waste|Waste bin||
+||Garbage can||
+|Benches and tables|Fitment group/Table-bench||
+||Bench||
+||Table||
+|Toys|Sand plays||
+||Bow plays||
+||Carousels||
+||Swing plays||
+||Climbing plays||
+||Characters||
+||Playhouses and -shelters||
+||Slide plays||
+||Combination plays||
+|Exercise|Maintenance building||
+||Fitness||
+||Ball games||
+||Buoys||
+||Gates||
+||Electricity||
+||Balancing||
+||Water||
+||Water subjects||
+|Structures|Fence||
+||Grill||
+||Sanding-sand box||
+||Notice board||
+||Christmas tree's stand||
+||Railings||
+||Dog prohibition sign||
+||Flower box||
+||Sign||
+||Flagpole||
+||Carpet racks||
+||Guide signs||
+||Gate||
+||Pump||
+||Lawn swing||
+||Bicycle stand||
+||||
+||Bridge||
+||Story sign||
+||Dust rack||
+||Cultivation box||
+||Stairway||
+||Box||
+|Environmental art|Sculptures||
+|Noise|Noise fence||
