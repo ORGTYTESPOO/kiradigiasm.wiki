@@ -45,7 +45,7 @@ Equipment
 ||Pump||
 ||Lawn swing||
 ||Bicycle stand||
-||||
+||Clothes rack||
 ||Bridge||
 ||Story sign||
 ||Dust rack||
