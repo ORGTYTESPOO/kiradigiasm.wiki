@@ -13,3 +13,4 @@
 * [surface material](surfacematerial)
 * [traffic calming](trafficcalming)
 * [Road marking](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Road-marking)
+* [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment)
