@@ -34,7 +34,7 @@ Surfacematerial kertoo kohteen pintamateriaalin.
 ***
 ## Viheralue
 ***
-| Pintamateriaaliryhmä  | Pintamateriaali  | Kuva  |
+| Pintamateriaaliryhmä  | Pintamateriaali  
 |----|-----|------|
 | Kovat pinnat  | Asfaltti, betoni, kallio  ||
 | Kiveykset / Laatoitukset (sidotut pinnat)  | Betonikivi, luonnonkivi, nurmikivi  ||
