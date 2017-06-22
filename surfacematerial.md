@@ -1,5 +1,5 @@
 ### Selite
-Surfacematerial kertoo, mistä pintamateriaalista omaisuus on valmistettu.
+Surfacematerial kertoo kohteen pintamateriaalin.
 ***
 ### Tyypilliset arvot
 ***
