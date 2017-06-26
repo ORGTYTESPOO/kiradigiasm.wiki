@@ -1,7 +1,7 @@
 1. [About](home)
 1. [Tehokkuustestit](tehokkuus)
 1. Attributes
-* [landuse](landuse) 
+* [landuse](Landuse (Maankäyttö))
 * [maintenanceClass](maintenanceClass) 
 * [winterMaintenance](winterMaintenance) 
 * [owner](owner) 
