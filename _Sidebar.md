@@ -4,7 +4,7 @@
 
 * [maintenanceClass](maintenanceClass) 
 * [winterMaintenance](winterMaintenance) 
-* [owner](Owner)
+* [owner](Omistaja/Owner)
 * [possessor](possessor)
 * [assetStatus](assetStatus)
 * [partClass](partClass)
