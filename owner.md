@@ -1,12 +1,12 @@
-### Selite
+### Selite/Description
 ***
 Owner kertoo omaisuuden omistajan.
 
-### Tyypilliset arvot
+### Tyypilliset arvot/Common values
 ***
-* Espoon kaupunki
-* Valtio
-* Muu julkinen taho (srk, Hki, ym.)
-* Yksityinen
-* Tiekunta
-* Muu 
+* Espoon kaupunki/City of Espoo
+* Valtio/State
+* Muu julkinen taho (srk, Hki, ym.)/Other public actor (such as congregation or city of Helsinki)
+* Yksityinen/Private
+* Tiekunta/Road maintenance association
+* Muu/Other
