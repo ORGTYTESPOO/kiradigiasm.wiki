@@ -9,7 +9,7 @@ Alueen käyttötyyppi tai toiminnallinen luokka.
 ### Katualueet
 
 | Luokka/Class | Selite |  Description  | Kuva/Picture  |
-|------- | ------  | ----  |
+|------- | ------  | ----  | ---- |
 | Pääväylä |Palvelevat suuria liikennevirtoja. Kaupunkialueiden ohikulku-, läpikulku- ja sisääntuloväylät. Palvelevat valtakunnallista ja seudullista liikennettä sekä kaupunginosien välistä liikennettä.||||
 | Pääkatu | Palvelee pääasiassa alueen sisäistä yhdysliikennettä. Pääkadulla voi olla myös kauko-, kauttakulku- ja sisääntuloliikennettä. ||||
 | Kokoojakatu | Kokoaa liikenteen pääkaduille tai maantielle. ||||
