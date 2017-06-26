@@ -14,5 +14,5 @@
 # Load SQL
 * Replace [youradmin] with your admin role (i.e postgres)
 * Run [asm.sql](https://github.com/ORGTYTESPOO/kiradigiasm/blob/master/asm.sql)
-# UML
+# UML (click image)
 [![](https://raw.githubusercontent.com/ORGTYTESPOO/kiradigiasm/master/asm-2017-06-15.png)](https://raw.githubusercontent.com/ORGTYTESPOO/kiradigiasm/master/asm-2017-06-15.png)
