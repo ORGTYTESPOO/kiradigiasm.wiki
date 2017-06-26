@@ -1,5 +1,6 @@
 # Install PostgreSQL and PostGIS
-PostgreSQL 9.5, PostGIS 2.2.2
+* PostgreSQL 9.5 
+* PostGIS 2.2.2
 # Create database 
 `CREATE DATABASE "asm-xx-xx"`
   `WITH OWNER = xxxxxxx`
@@ -9,7 +10,7 @@ PostgreSQL 9.5, PostGIS 2.2.2
        `LC_CTYPE = 'en_US.UTF-8'`
        `CONNECTION LIMIT = -1;`
 # Create extension postgis
-CREATE EXTENSION postgis;
+`CREATE EXTENSION postgis;`
 # Load SQL
-Replace [youradmin] with your admin role (i.e postgres)
-Run [asm.sql](https://github.com/ORGTYTESPOO/kiradigiasm/blob/master/asm.sql)
+* Replace [youradmin] with your admin role (i.e postgres)
+* Run [asm.sql](https://github.com/ORGTYTESPOO/kiradigiasm/blob/master/asm.sql)
