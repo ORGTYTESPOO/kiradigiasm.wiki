@@ -15,8 +15,8 @@ MaintenanceClass indicates how asset is maintained. Each road- and green area be
 | Luokka I  |Ajorata|Roadway|
 | Luokka II  |Ajorata|Roadway|
 | Luokka III  |Ajorata|Roadway|
-| Luokka A  |Kevyt liikenne||
-| Luokka B  |Kevyt liikenne||
+| Luokka A  |Kevyt liikenne|Lane for vulnerable road users|
+| Luokka B  |Kevyt liikenne|Lane for vulnerable road users|
 | Ei hoidossa  |||
 ***
 ### Viheralueet/Green areas
