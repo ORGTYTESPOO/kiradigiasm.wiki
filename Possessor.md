@@ -12,7 +12,7 @@ Possessor indícates who is possessing the asset.
 |Espoon kaupunki ()|City of Espoo()|
 |Espoon kaupunki (Varikko)|City of Espoo (Depot)|
 |Espoon kaupunki (Vuokrattu)|City of Espoo (Rent)|
-|HSY|HSY|
+|HSY(Helsingin seudun ympäristöpalvelut)|HSY(Helsinki Region Environmental Services Authority)|
 |Liikennevirasto|Finnish Transport Agency|
 |Muu|Other|
 |Tiekunta|Road maintenance association|
