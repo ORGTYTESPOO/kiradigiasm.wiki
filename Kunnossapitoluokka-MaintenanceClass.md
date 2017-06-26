@@ -12,9 +12,9 @@ MaintenanceClass indicates how asset is maintained. Each road- and green area be
 
 | Kunnossapitoluokka  | Selite  | Description |
 |-----|----|----|
-| Luokka I  |Ajorata||
-| Luokka II  |Ajorata||
-| Luokka III  |Ajorata||
+| Luokka I  |Ajorata|Roadway|
+| Luokka II  |Ajorata|Roadway|
+| Luokka III  |Ajorata|Roadway|
 | Luokka A  |Kevyt liikenne||
 | Luokka B  |Kevyt liikenne||
 | Ei hoidossa  |||
