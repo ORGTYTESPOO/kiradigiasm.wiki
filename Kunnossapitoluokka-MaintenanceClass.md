@@ -3,25 +3,25 @@
 Omaisuuden kunnossapitoluokka kertoo kuinka omaisuutta pidetään kunnossa. Jokainen katu- ja viheralue kuuluu johonkin kunnossapitoluokkaan.
 
 
-MaintenanceClass indicates how asset maintained. Each road- and green area belongs to some maintenance class.
+MaintenanceClass indicates how asset is maintained. Each road- and green area belongs to some maintenance class.
 
 
 ## Tyypilliset arvot/Common values
 ***
 ### Katualueet/Road areas
 
-| Kunnossapitoluokka  | Selite  |
-|-----|----|
-| Luokka I  |Ajorata|
-| Luokka II  |Ajorata|
-| Luokka III  |Ajorata|
-| Luokka A  |Kevyt liikenne|
-| Luokka B  |Kevyt liikenne|
-| Ei hoidossa  ||
+| Kunnossapitoluokka  | Selite  | Description |
+|-----|----|----|
+| Luokka I  |Ajorata||
+| Luokka II  |Ajorata||
+| Luokka III  |Ajorata||
+| Luokka A  |Kevyt liikenne||
+| Luokka B  |Kevyt liikenne||
+| Ei hoidossa  |||
 ***
-### Viheralueet
+### Viheralueet/Green areas
 
-| Arvo  | Hoitoluokka  | Selite  | Kuva  |
+| Arvo/Value  | Hoitoluokka  | Selite  | Kuva  |
 | ----  | -----  | ----  | --  |
 | 0  | Hoidon ulkopuolella oleva alue  | Esim. Haltuunotetut kadut, joita ei vielä ole rakennettu.|
 | A1  | Edustusviheralue  | Sijaitsee keskeisesti kaupunkirakenteessa mm. tärkeiden julkisten rakennusten välittömässä läheisyydessä. Rakennetaan ja ylläpidetään erittäin korkeatasoisesti. Kasvillisuuden, rakenteiden ja laitteiden turvallisuutta ja alueen siisteyttä tarkkaillaan säännöllisesti ja havaitut puutteet korjataan heti. Jatkuvasti edustava ja erittäin hyvässä kunnossa.||
