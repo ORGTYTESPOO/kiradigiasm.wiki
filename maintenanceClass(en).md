@@ -1,6 +1,6 @@
 ### Description
 ***
-MaintenanceClass indicates how asset maintained. Each asset belongs to some maintenance class that shows the level of maintenance. 
+MaintenanceClass indicates how asset maintained. Each road- and green area belongs to some maintenance class that shows the level of maintenance. 
 
 ### Common values
 ***
