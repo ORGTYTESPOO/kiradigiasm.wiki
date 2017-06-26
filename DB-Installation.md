@@ -2,13 +2,13 @@
 * PostgreSQL 9.5 
 * PostGIS 2.2.2
 # Create database 
-`CREATE DATABASE "asm-xx-xx"`
-  `WITH OWNER = xxxxxxx`
-       `ENCODING = 'UTF8'`
-       `TABLESPACE = pg_default`
-       `LC_COLLATE = 'en_US.UTF-8'`
-       `LC_CTYPE = 'en_US.UTF-8'`
-       `CONNECTION LIMIT = -1;`
+    CREATE DATABASE "asm-xx-xx"
+      WITH OWNER = xxxxxxx
+        ENCODING = 'UTF8'
+        TABLESPACE = pg_default
+        LC_COLLATE = 'en_US.UTF-8'
+        LC_CTYPE = 'en_US.UTF-8'
+        CONNECTION LIMIT = -1;
 # Create extension postgis
 `CREATE EXTENSION postgis;`
 # Load SQL
