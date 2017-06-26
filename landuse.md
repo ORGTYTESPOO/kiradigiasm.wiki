@@ -10,17 +10,17 @@ Alueen käyttötyyppi tai toiminnallinen luokka.
 
 | Luokka/Class | Selite |  Description  | Kuva/Picture  |
 |----| ----  | ----  | ---- |
-| Pääväylä/Major road |Palvelevat suuria liikennevirtoja. Kaupunkialueiden ohikulku-, läpikulku- ja sisääntuloväylät. Palvelevat valtakunnallista ja seudullista liikennettä sekä kaupunginosien välistä liikennettä.||||
-| Pääkatu/Main street | Palvelee pääasiassa alueen sisäistä yhdysliikennettä. Pääkadulla voi olla myös kauko-, kauttakulku- ja sisääntuloliikennettä. ||||
-| Kokoojakatu/Collector road | Kokoaa liikenteen pääkaduille tai maantielle. ||||
-| Tontti-,Asunto-,Liityntä-,Pihakatu/Property-,Residence-,Connection-,Yard road | Kadulla on välitön yhteys tontille. Liittää maankäytön kokoojakadulle tai maantielle. ||||
-| Joukkoliikenne;Terminaali/Public transport/Terminal | Joukkoliikenteen päätepisteeksi varattu ja varustettu alue kuten pysäkkialueet, linja-autojen pysäköintialueet sekä terminaalirakennukset. ||||
-| Yhdistetty pyörätie ja jalkakäytävä/Connected cycling road and pavement | Kevyen liikenteen väylä, jossa on sallittua liikkua jalan tai pyörällä, joskus myös mopolla. ||||
-| Jalkakäytävä/Pavement | Kevyen liikenteen väylä, jossa on sallittua liikkua ainoastaan jalan. ||||
+| Pääväylä/Major road |Palvelevat suuria liikennevirtoja. Kaupunkialueiden ohikulku-, läpikulku- ja sisääntuloväylät. Palvelevat valtakunnallista ja seudullista liikennettä sekä kaupunginosien välistä liikennettä.|||
+| Pääkatu/Main street | Palvelee pääasiassa alueen sisäistä yhdysliikennettä. Pääkadulla voi olla myös kauko-, kauttakulku- ja sisääntuloliikennettä. |||
+| Kokoojakatu/Collector road | Kokoaa liikenteen pääkaduille tai maantielle. |||
+| Tontti-,Asunto-,Liityntä-,Pihakatu/Property-,Residence-,Connection-,Yard road | Kadulla on välitön yhteys tontille. Liittää maankäytön kokoojakadulle tai maantielle. |||
+| Joukkoliikenne;Terminaali/Public transport/Terminal | Joukkoliikenteen päätepisteeksi varattu ja varustettu alue kuten pysäkkialueet, linja-autojen pysäköintialueet sekä terminaalirakennukset. |||
+| Yhdistetty pyörätie ja jalkakäytävä/Connected cycling road and pavement | Kevyen liikenteen väylä, jossa on sallittua liikkua jalan tai pyörällä, joskus myös mopolla. |||
+| Jalkakäytävä/Pavement | Kevyen liikenteen väylä, jossa on sallittua liikkua ainoastaan jalan. |||
 | Puistoraitti/Part street | Kulkureitti, joka sijaitsee puistoalueella.||| |[Puistoraitti](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4455.jpg?ssl=1&w=450)|
 | Pysäköintialue/Parking area | Ajoneuvon pysäköintiin tarkoitettu alue. Liikennemerkissä on ilmoitettu sallitut pysäköintiajat.||[Pysäköintialue](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kylc3a4vainiontie.jpg?ssl=1&w=450)|
-| Tori;aukio/Market place/square | Rakennetussa ympäristössä oleva avoin torialue, jossa voi harjoittaa torikauppaa. Tori voi olla myös kaupankäyntiin liittymätön aukio. ||||
-| Liikenteenjakaja/Traffic island | Liikenteenjakajalla osoitetaan, mistä ajoneuvo saa kyseisen liikennemerkin sivuuttaa. ||||
+| Tori;aukio/Market place/square | Rakennetussa ympäristössä oleva avoin torialue, jossa voi harjoittaa torikauppaa. Tori voi olla myös kaupankäyntiin liittymätön aukio. |||
+| Liikenteenjakaja/Traffic island | Liikenteenjakajalla osoitetaan, mistä ajoneuvo saa kyseisen liikennemerkin sivuuttaa. |||
 
 ## Viheralueet
 
