@@ -1,10 +1,10 @@
 1. [About](home)
 1. [Tehokkuustestit](tehokkuus)
 1. Attributes
-
-* [maintenanceClass](maintenanceClass) 
-* [winterMaintenance](winterMaintenance) 
-* [owner](Omistaja/Owner)
+* [landuse](Landuse)
+* [maintenanceClass](MaintenanceClass) 
+* [winterMaintenance](WinterMaintenance) 
+* [owner](Owner)
 * [possessor](possessor)
 * [assetStatus](assetStatus)
 * [partClass](partClass)
