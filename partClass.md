@@ -6,15 +6,15 @@ PartClass tells the class where road- or greenarea belongs to.
 
 ### Tyypilliset arvot/Common values
 ***
-Katuosalaji
-* Ajorata
-  * Moottoriajoneuvo liikenteelle tarkoitettu katuosuus
-* Kevyt liikenne
-  * Kevyelle liikenteelle, kuten kävelylle ja pyöräilylle tarkoitettu katuosuus
+Katuosalaji/Tupe of road area
+* Ajorata/Roadway
+  * Moottoriajoneuvoliikenteelle tarkoitettu katuosuus/Part of road that is meant for motor vehicles
+* Kevyt liikenne/Lane for vulnerable road users
+  * Kevyelle liikenteelle, kuten kävelylle ja pyöräilylle tarkoitettu katuosuus/Part of road that is meant for vulnerable road users, such as walkers and cyclists.
 ***
-Viheralueosalaji
-* Kiinteistön piha
-* Liikennevihreä
-* Puisto
+Viheralueosalaji/Type of green area
+* Kiinteistön piha/Yard of property
+* Liikennevihreä/Traffic green
+* Puisto/Park
 
 ![Puisto](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/marketanpuisto_palvelukartta1_2014-020-1.jpg?ssl=1&w=450)
