@@ -6,6 +6,8 @@ WinterMaintenance-attribute indicates whether or not the asset is under winter m
 
 ### Tyypilliset arvot/Common values
 ***
-* Ei talvikunnossapitoa/No winter maintenance
-* Kokonaan talvikunnossapidossa/Entirely in winter maintenance
-* Osittain talvikunnossapidossa/Partly in winter maintenance
+|Luokka|Class|
+|---|---|
+|Ei talvikunnossapitoa|No winter maintenance|
+|Kokonaan talvikunnossapidossa|Entirely in winter maintenance|
+|Osittain talvikunnossapidossa|Partly in winter maintenance|
