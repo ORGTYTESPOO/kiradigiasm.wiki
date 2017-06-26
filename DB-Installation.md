@@ -12,3 +12,4 @@ PostgreSQL 9.5, PostGIS 2.2.2
 CREATE EXTENSION postgis;
 # Load SQL
 Replace [youradmin] with your admin role (i.e postgres)
+Run [asm.sql](https://github.com/ORGTYTESPOO/kiradigiasm/blob/master/asm.sql)
