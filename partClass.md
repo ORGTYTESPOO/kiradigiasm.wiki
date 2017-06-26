@@ -6,7 +6,7 @@ PartClass tells the class where road- or greenarea belongs to.
 
 ### Tyypilliset arvot/Common values
 ***
-Katuosalaji/Tupe of road area
+Katuosalaji/Type of road area
 * Ajorata/Roadway
   * Moottoriajoneuvoliikenteelle tarkoitettu katuosuus/Part of road that is meant for motor vehicles
 * Kevyt liikenne/Lane for vulnerable road users
