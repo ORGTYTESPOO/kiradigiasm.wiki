@@ -35,7 +35,7 @@ Landuse is an attribute that indicates particular area's functional class or typ
 | Leikkipaikka/Playground | Kaupungin ylläpitämä leikkipaikka lapsille, jossa usein sijaitsee myös leikkivälineitä. ||[Leikkipaikka](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/palttinapuistonleikkipaikka_dsc00394-1.jpg?ssl=1&w=450)|
 | Matonpesupaikka/Carpet-washing area | Kaupungin ylläpitämä matonpesupaikka asukkaiden käyttöön. || [Matonpesupaikka](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/espoonlahdenmatonpesupaikka1.jpg?ssl=1&w=450) |
 | Portaat/Stairway | Kaupungin ylläpitämä rakenne. ||[Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)|
-| Pulkkamäki/Toboggan slide ||||
+| Pulkkamäki/Toboggan slide |||[Pulkkamäki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/pulkkamc3a4ki.jpg?ssl=1&w=450)|
 | Puurekisteri/Wood register ||||
 | Sähkölinja/Power line ||||
 | Uimaranta/Beach | Kaupungin ylläpitämä uimaranta kaupunkilaisten käyttöön. |||
