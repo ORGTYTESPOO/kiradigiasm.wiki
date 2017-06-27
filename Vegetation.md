@@ -17,8 +17,8 @@ Vegetation planted in specific location in the city.
 |Metsitysalue||||
 |Metsä||||
 |Muu nurmi- ja niittyverhous||||
-|Niitty (murkaus)||||
-|Niitty (niitto)||||
+|Niitty (murkaus)|Avoin tai puoli avoin alue, jonka kasvipeite koostuu pääasiassa ruohovartisista luonnonkasveista. Alueella voi kasvaa yksittäisiä puu- tai pensasryhmiä. Tien pientareet, jotka murskataan 1-2 kertaa kasvukaudessa.|||
+|Niitty (niitto)|Tien pientareet, jotka niitetään 1-2 kertaa kasvukaudessa.|||
 |Nurmi||||
 |Pensas||||
 |Perenna|Monivuotiset kasvit, jotka eivät ole nurmea, niittyä, pensasta, köynnöstä tai metsää/metsitysaluetta.|||
