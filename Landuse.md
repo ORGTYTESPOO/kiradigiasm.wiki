@@ -30,7 +30,7 @@ Landuse is an attribute that indicates particular area's functional class or typ
 | --- | --- | --- | --- |
 | Asukaspuisto/Residents' parks | Asuinalueen asukkaiden käyttöön tarkoitettu puistoalue. ||[Asukaspuisto](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/asukaspuisto.jpg?ssl=1&w=450)|
 | Kenttä/Field |||[Kenttä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kenttc3a4.jpg?ssl=1&w=450)|
-| Kuntoilupaikka/Exercise area |||[Kuntoilupaikka](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kirstinkenttc3a4_palvelukartta_2014-040.jpg?ssl=1&w=450)|
+| Kuntoilupaikka/Exercise area |Virkistysalue, joka sisältää kuntoilulaitteita.||[Kuntoilupaikka](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kirstinkenttc3a4_palvelukartta_2014-040.jpg?ssl=1&w=450)|
 | Käytävä/Corridor |||[Käytävä](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kc3a4ytc3a4vc3a4.jpg?ssl=1&w=450)|
 | Leikkipaikka/Playground | Kaupungin ylläpitämä leikkipaikka lapsille, jossa usein sijaitsee myös leikkivälineitä. ||[Leikkipaikka](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/palttinapuistonleikkipaikka_dsc00394-1.jpg?ssl=1&w=450)|
 | Matonpesupaikka/Carpet-washing area | Kaupungin ylläpitämä matonpesupaikka asukkaiden käyttöön. || [Matonpesupaikka](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/espoonlahdenmatonpesupaikka1.jpg?ssl=1&w=450) |
