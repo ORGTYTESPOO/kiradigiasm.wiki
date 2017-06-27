@@ -9,7 +9,7 @@ Possessor indícates who is possessing the asset.
 |---|---|
 |Espoon kaupunki (KAKE)|City of Espoo (Public works department)|
 |Espoon kaupunki (Liikuntatoimi)|City of Espoo (Sports Services)|
-|Espoon kaupunki ()|City of Espoo()|
+|Espoon kaupunki (Tilakeskus-Liikelaitos)|City of Espoo()|
 |Espoon kaupunki (Varikko)|City of Espoo (Depot)|
 |Espoon kaupunki (Vuokrattu)|City of Espoo (Rent)|
 |HSY(Helsingin seudun ympäristöpalvelut)|HSY(Helsinki Region Environmental Services Authority)|
