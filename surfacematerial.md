@@ -18,7 +18,7 @@ Surfacematerial kertoo kohteen pintamateriaalin.
 | KBVA|Kumibitumivaluasfaltti. Käytetään teiden paikkauksissa.||
 | KBAB|Kumibitumiasfalttibetoni. Käytetään erikoiskohteissa, kuten kiertoliittymissä.||
 | Kenttäkivi (seulanpää kivestä)|Käytetään mm. saarekkeissa sekä katu- ja viheralueiden välissä. Paljon käytetty pintamateriaali.||
-| Kivituhka|Raekooltaan pieni kiviaines, tyypillisesti 0,5-0,8mm. Käytetään esim. puistokäytävillä, luontopoluilla ja asennushiekkana kiveyksille.||
+| Kivituhka|Raekooltaan pieni kiviaines, tyypillisesti 0,5-0,8mm. Käytetään esim. puistokäytävillä, luontopoluilla ja asennushiekkana kiveyksille.|[Kivituhka](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kivituhka.jpg?ssl=1&w=450)|
 | Saumausmassa|Saumausmassa voi olla esim. maakosteaabetonia, filleriä tai kivituhkaa. Sitä käytetään kivi- ja laatta-asennuksissa.||
 | Noppakivi|100x100x100mm graniittinen luonnonkivi. Käytetään esim. ajoesteiden luiskissa.||
 | Nupukivi|150x300x150mm graniittinen luonnonkivi. Käytetään esim. toreilla ja ajoesteiden luiskissa.||
