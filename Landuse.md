@@ -37,7 +37,7 @@ Landuse is an attribute that indicates particular area's functional class or typ
 | Portaat/Stairway | Kaupungin ylläpitämä rakenne. ||[Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)|
 | Pulkkamäki/Toboggan slide |||[Pulkkamäki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/pulkkamc3a4ki.jpg?ssl=1&w=450)|
 | Puurekisteri/Wood register ||||
-| Sähkölinja/Power line ||||
+| Sähkölinja/Power line |||[Sähkölinja](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/sc3a4hkc3b6linja.jpg?ssl=1&w=450)|
 | Uimaranta/Beach | Kaupungin ylläpitämä uimaranta kaupunkilaisten käyttöön. |||
 | Ulkoilualue/Outdoor recreation area ||||
 | Ulkoilureitti/Outdoor recreation route |||[Ulkoilureitti](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ulkoilureitti.jpg?ssl=1&w=450)|
