@@ -6,51 +6,51 @@ Varusteet
 
 |Varusteryhmä/Equipment-group|Varustelaji/Equipment-type|Selite|Description|Kuva/Picture|
 |---|---|---|---|---|
-|Jäte|Roska-astia||||
-||Roskasäiliö||||
-|Penkit ja pöydät|Kalusteryhmä/Pöytäpenkki||||
-||Penkki||||
-||Pöytä||||
-|Leikkivälineet|Hiekkaleikit||||
-||Jousileikit||||
-||Karusellit||||
-||Keinuleikit||||
-||Kiipeilyleikit||||
-||Leikkihahmot||||
-||Leikkimökit ja -katokset||||
-||Liukuleikit||||
-||Yhdistelmäleikit||||
-|Liikunta|Huoltorakennus||||
-||Kuntoilu||||
-||Palloilu||||
-||Poijut||||
-||Portti||||
-||Sähkö||||
-||Tasapainoilu||||
-||Vesi||||
-||Vesiaiheet||||
-|Rakenteet|Aita||||
-||Grilli||||
-||Hiekoitushiekkalaatikko||||
-||Ilmoitustaulu||||
-||Joulukuusen jalka||||
-||Kaiteet||||
-||Koirankieltomerkki||||
-||Kukkalaatikko||||
-||Kyltti||||
-||Lipputanko||||
-||Mattoteline||||
-||Opastaulu||||
-||Portti||||
-||Pumppu||||
-||Puutarhakeinu||||
-||Pyöräteline||||
-||Pyykinkuivausteline|||||
-||Silta||||
-||Tarinataulu||||
-||Tomutusteline||||
-||Viljelylaatikko||||
-||Portaat||||
-||Laatikko||||
-|Ympäristötaide|Ulkoveistokset||||
-|Melu|Meluaita||||
+|Jäte/Waste|Roska-astia/Waste bin||||
+||Roskasäiliö/Garbage can||||
+|Penkit ja pöydät/Benches and tables|Kalusteryhmä/Pöytäpenkki**/**Fitment group/Table-bench||||
+||Penkki/Bench||||
+||Pöytä/Table||||
+|Leikkivälineet/Toys|Hiekkaleikit/Sand plays||||
+||Jousileikit/Bow plays||||
+||Karusellit/Carousels||||
+||Keinuleikit/Swing plays||||
+||Kiipeilyleikit/Climbing plays||||
+||Leikkihahmot/Characters||||
+||Leikkimökit ja -katokset/Playhouses and -shelters||||
+||Liukuleikit/	Slide plays||||
+||Yhdistelmäleikit/Combination plays||||
+|Liikunta/Exercise|Huoltorakennus/Maintenance building||||
+||Kuntoilu/Fitness||||
+||Palloilu/Ball games||||
+||Poijut/Buoys||||
+||Portti/Gates||||
+||Sähkö/Electricity||||
+||Tasapainoilu/Balancing||||
+||Vesi/Water||||
+||Vesiaiheet/Water statues||||
+|Rakenteet/Structures|Aita/Fence||||
+||Grilli/Grill||||
+||Hiekoitushiekkalaatikko/Sanding-sand box||||
+||Ilmoitustaulu/Notice board||||
+||Joulukuusen jalka/Christmas tree's stand||||
+||Kaiteet/Railings||||
+||Koirankieltomerkki/Dog prohibition sign||||
+||Kukkalaatikko/Flower box||||
+||Kyltti/Sign||||
+||Lipputanko/Flagpole||||
+||Mattoteline/Carpet rack||||
+||Opastaulu/Guide sign||||
+||Portti/Gate||||
+||Pumppu/Pump||||
+||Puutarhakeinu/Lawn swing||||
+||Pyöräteline/Bicycle stand||||
+||Pyykinkuivausteline/Clothes rack|||||
+||Silta/Bridge||||
+||Tarinataulu/Story sign||||
+||Tomutusteline/Dust rack||||
+||Viljelylaatikko/Cultivation box||||
+||Portaat/Stairway||||
+||Laatikko/Box||||
+|Ympäristötaide/Environmental art|Ulkoveistokset/Sculptures||||
+|Melu/Noise|Meluaita/Noise fence||||
