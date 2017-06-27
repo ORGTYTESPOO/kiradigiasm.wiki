@@ -11,7 +11,7 @@ Vegetation planted in specific location in the city.
 |---|---|---|---|
 |Kasvillisuus||||
 |Kesäkukka||||
-|Kosteikko||||
+|Kosteikko|Luontotyyppi, joka sijoittuu kovanmaan ja avoveden välille. Märät ja vettyneet maa-alueet, matalat järvet ja merialueet, suot, tulvametsät ja virtaavat vedet.|||
 |Köynnös||||
 |Leikattu aita/aidanne||||
 |Metsitysalue||||
