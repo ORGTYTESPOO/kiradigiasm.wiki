@@ -9,16 +9,16 @@ Vegetation planted in specific location in the city.
 
 |Column|Selite|Description|Kuva|
 |---|---|---|---|
-|Kasvillisuus|---|---|---|
-|Kesäkukka|---|---|---|
-|Kosteikko|---|---|---|
-|Köynnös|---|---|---|
-|Leikattu aita/aidanne|---|---|---|
-|Metsitysalue|---|---|---|
-|Metsä|---|---|---|
-|Muu nurmi- ja niittyverhous|---|---|---|
-|Niitty (murkaus)|---|---|---|
-|Niitty (niitto)|---|---|---|
-|Nurmi|---|---|---|
-|Pensas|---|---|---|
-|Perenna|---|---|---|
+|Kasvillisuus||||
+|Kesäkukka||||
+|Kosteikko||||
+|Köynnös||||
+|Leikattu aita/aidanne||||
+|Metsitysalue||||
+|Metsä||||
+|Muu nurmi- ja niittyverhous||||
+|Niitty (murkaus)||||
+|Niitty (niitto)||||
+|Nurmi||||
+|Pensas||||
+|Perenna||||
