@@ -21,4 +21,4 @@ Vegetation planted in specific location in the city.
 |Niitty (niitto)||||
 |Nurmi||||
 |Pensas||||
-|Perenna||||
+|Perenna|Monivuotiset kasvit, jotka eivät ole nurmea, niittyä, pensasta, köynnöstä tai metsää/metsitysaluetta.|||
