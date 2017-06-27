@@ -28,7 +28,7 @@ Landuse is an attribute that indicates particular area's functional class or typ
 
 | Luokka/Class | Selite |Description| Kuva/Picture |
 | --- | --- | --- | --- |
-| Asukaspuisto/Residents' parks | Asuinalueen asukkaiden käyttöön tarkoitettu puistoalue. |||
+| Asukaspuisto/Residents' parks | Asuinalueen asukkaiden käyttöön tarkoitettu puistoalue. ||[Asukaspuisto](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/asukaspuisto.jpg?ssl=1&w=450)|
 | Kenttä/Field |||[Kenttä](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kirkkojc3a4rvenrannankuntoilupaikka.jpg?ssl=1&w=450)|
 | Koira-aitaus/Dog fence | Alue koira ulkoilutukseen, jossa koiraa saa pitää vapaana.||[Koira-aitaus](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/lasipuistonkoira-aitaus_palvelukartta2014-009-1.jpg?ssl=1&w=450)|
 | Kuntoilupaikka/Exercise area |||[Kuntoilupaikka](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kirstinkenttc3a4_palvelukartta_2014-040.jpg?ssl=1&w=450)|
