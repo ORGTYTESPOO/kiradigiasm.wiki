@@ -2,7 +2,7 @@
 1. [DB Installation](DB-Installation)
 1. [Tehokkuustestit](tehokkuus)
 1. Attributes
-* [landuse](Landuse)
+* [Landuse](Landuse)
 * [maintenanceClass](MaintenanceClass) 
 * [winterMaintenance](WinterMaintenance) 
 * [owner](Owner)
