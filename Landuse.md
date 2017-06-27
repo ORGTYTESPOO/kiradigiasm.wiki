@@ -14,7 +14,7 @@ Landuse is an attribute that indicates particular area's functional class or typ
 |----| ----  | ----  | ---- |
 | Pääväylä/Major road |Palvelevat suuria liikennevirtoja. Kaupunkialueiden ohikulku-, läpikulku- ja sisääntuloväylät. Palvelevat valtakunnallista ja seudullista liikennettä sekä kaupunginosien välistä liikennettä.||[Pääväylä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/pc3a4c3a4vc3a4ylc3a4.jpg?ssl=1&w=450)|
 | Pääkatu/Main street | Palvelee pääasiassa alueen sisäistä yhdysliikennettä. Pääkadulla voi olla myös kauko-, kauttakulku- ja sisääntuloliikennettä. ||[Pääkatu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/pc3a4c3a4katu.jpg?ssl=1&w=450)|
-| Kokoojakatu/Collector road | Kokoaa liikenteen pääkaduille tai maantielle. |||
+| Kokoojakatu/Collector road | Kokoaa liikenteen pääkaduille tai maantielle. ||[Kokoojakatu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kokoojakatu.jpg?ssl=1&w=450)|
 | Tontti-,Asunto-,Liityntä-,Pihakatu/Property-,Residence-,Connection-,Yard road | Kadulla on välitön yhteys tontille. Liittää maankäytön kokoojakadulle tai maantielle. |||
 | Joukkoliikenne;Terminaali/Public transport/Terminal | Joukkoliikenteen päätepisteeksi varattu ja varustettu alue kuten pysäkkialueet, linja-autojen pysäköintialueet sekä terminaalirakennukset. |||
 | Yhdistetty pyörätie ja jalkakäytävä/Connected cycling road and pavement | Kevyen liikenteen väylä, jossa on sallittua liikkua jalan tai pyörällä, joskus myös mopolla. |||
