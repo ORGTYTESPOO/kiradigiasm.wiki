@@ -34,13 +34,13 @@ Surfacematerial indicates what surface material has been used in the asset.
 | Vihreä asfaltti/Green asphalt|Matalalämpöasfalttia. Valmistusprosessissa säästetään energiaa tekemällä se matalalla lämmöllä. Vastaa koostumukseltaan normaalia asfalttibetonia.|Asphalt that has been produced by low temperature in order to save energy. Composition is similar to asphalt concrete.||
 | Punainen asfaltti/Red asphalt|Punaisessa asfaltissa asfalttimassaan lisätään rautaoksidia (ruostetta). Harvoin käytetty.|In red asphalt iron oxide (rust) has been added to asphalt mass. Rarely used.||
 ***
-## Viheralue
+## Viheralue/Green area
 ***
-| Pintamateriaaliryhmä  | Pintamateriaali |
-|----|-----|
-| Kovat pinnat  | Asfaltti, betoni, kallio  |
-| Kiveykset / Laatoitukset (sidotut pinnat)  | Betonikivi, luonnonkivi, nurmikivi  |
-| Kivituhka (sitomattomat pinnat)  | Hiekka, kivituhka, leikkihiekka, sepeli / sora, turvasora  |
-| Kasvillisuus | Kasvillisuus, kesäkukka, kosteikko, köynnös, leikattu aita / aidanne, metsitysalue, metsä, muu nurmi- ja niittyverhous, niitty (murskaus), niitty (niitto), nurmi, pensas, perenna.  |
-| Muu päällyste  | Hiekkatekonurmi, kumimatot, kuorikate / hake, metalli, puu, tartan, valetut turva-alustat. |
-| Vesi  | Vesi  |
+| Pintamateriaaliryhmä  | Pintamateriaali | Surface material |
+|----|-----|-----|
+| Kovat pinnat/Hard surface materials  | Asfaltti, betoni, kallio  | Asphalt, concrete, rock |
+| Kiveykset / Laatoitukset (sidotut pinnat) **/** Pavings / Tilings (combined surfaces)  | Betonikivi, luonnonkivi, nurmikivi  |Concrete stone, natural stone, grass stone|
+| Kivituhka (sitomattomat pinnat)/Stone dust (uncombined surfaces) | Hiekka, kivituhka, leikkihiekka, sepeli / sora, turvasora  |Sand, stone dust, playing sand, crushed stone / gravel, security gravel|
+| Kasvillisuus/Vegetation | Kasvillisuus, kesäkukka, kosteikko, köynnös, leikattu aita / aidanne, metsitysalue, metsä, muu nurmi- ja niittyverhous, niitty (murskaus), niitty (niitto), nurmi, pensas, perenna.  |Vegetation, flower (on summer), wetland, garland, fence (cut), afforestation zone, forest, other grass- and meadow area, meadow (crushed), meadow (mowed), grass, bush, perennial plant.|
+| Muu päällyste/Other paving | Hiekkatekonurmi, kumimatot, kuorikate / hake, metalli, puu, tartan, valetut turva-alustat. |Grass-artificial turf, rubber mating, metal, wood, tartan, valetut turva-alustat.|
+| Vesi/water  | Vesi  |Water|
