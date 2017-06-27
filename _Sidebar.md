@@ -11,7 +11,7 @@
 * [partClass](partClass)
 * [planNumber](planNumber)
 * [condition](condition)
-  
-  [traffic calming](Traffic calming)
+* 
+* [trafficcalming](Traffic calming)
 * [Road marking](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Road-marking)
 * [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment)
