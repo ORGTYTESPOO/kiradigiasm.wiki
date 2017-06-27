@@ -1,5 +1,6 @@
 ## Selite
 Varusteet
+Equipments
 ***
 ## Tyypilliset arvot
 ***
