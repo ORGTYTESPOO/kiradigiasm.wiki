@@ -10,15 +10,15 @@ Vegetation planted in specific location in the city.
 |Column|Selite|Description|Kuva|
 |---|---|---|---|
 |Kasvillisuus||||
-|Kesäkukka||||
+|Kesäkukka|Yksivuotisena kasvatettavat kesäkukat. Hoitoluokka A1-A2.|||
 |Kosteikko|Luontotyyppi, joka sijoittuu kovanmaan ja avoveden välille. Märät ja vettyneet maa-alueet, matalat järvet ja merialueet, suot, tulvametsät ja virtaavat vedet.|||
-|Köynnös||||
+|Köynnös|Hoitoluokka A1-A3|||
 |Leikattu aita/aidanne||||
-|Metsitysalue||||
-|Metsä||||
+|Metsitysalue|Kolme ensimmäistä vuotta A3, jonka jälkeen siirretään luokkaan C.|||
+|Metsä|Hoitoluokka C1,C2,C3,C5|||
 |Muu nurmi- ja niittyverhous||||
 |Niitty (murkaus)|Avoin tai puoli avoin alue, jonka kasvipeite koostuu pääasiassa ruohovartisista luonnonkasveista. Alueella voi kasvaa yksittäisiä puu- tai pensasryhmiä. Tien pientareet, jotka murskataan 1-2 kertaa kasvukaudessa.|||
 |Niitty (niitto)|Tien pientareet, jotka niitetään 1-2 kertaa kasvukaudessa.|||
-|Nurmi||||
-|Pensas||||
+|Nurmi|Hoitoluokka A1-A3|||
+|Pensas|Hoitoluokka A1-A3|||
 |Perenna|Monivuotiset kasvit, jotka eivät ole nurmea, niittyä, pensasta, köynnöstä tai metsää/metsitysaluetta.|||
