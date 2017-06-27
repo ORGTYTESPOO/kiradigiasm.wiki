@@ -43,4 +43,4 @@ Surfacematerial indicates what surface material has been used in the asset.
 | Kivituhka (sitomattomat pinnat)/Stone dust (uncombined surfaces) | Hiekka, kivituhka, leikkihiekka, sepeli / sora, turvasora  |Sand, stone dust, playing sand, crushed stone / gravel, security gravel|
 | Kasvillisuus/Vegetation | Kasvillisuus, kesäkukka, kosteikko, köynnös, leikattu aita / aidanne, metsitysalue, metsä, muu nurmi- ja niittyverhous, niitty (murskaus), niitty (niitto), nurmi, pensas, perenna.  |Vegetation, flower (on summer), wetland, garland, fence (cut), afforestation zone, forest, other grass- and meadow area, meadow (crushed), meadow (mowed), grass, bush, perennial plant.|
 | Muu päällyste/Other paving | Hiekkatekonurmi, kumimatot, kuorikate / hake, metalli, puu, tartan, valetut turva-alustat. |Grass-artificial turf, rubber mating, metal, wood, tartan, valetut turva-alustat.|
-| Vesi/water  | Vesi  |Water|
+| Vesi/Water  | Vesi  |Water|
