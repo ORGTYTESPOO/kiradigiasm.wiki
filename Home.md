@@ -10,4 +10,7 @@ Infra – short for infrastructure
 # Why are we building KiradigiASM?
 Massive data sets are really (really!) hard to keep up to date, which leads to inconsistencies and errors. Flaws are harder to fix later on and data input needs plenty of human resources skilled in both infra and GIS. Data quality must not be overlooked because it is the key to knowledge management and business intelligence.    
 
-1. We want to build a documented, flexible and open infra asset management database to use with other open source tools like QGIS and Geoserver. The model can be used all over the world.  
+We want to build a documented, flexible and open infra asset management database to use with other open source tools like QGIS and Geoserver. The model can be used all over the world.  
+
+# Is it ready?
+The data model is still under construction. We're aiming to make the model as efficient as possible. We'll publish all the results in December 2017! In the meantime fork it and make it your own! :)
