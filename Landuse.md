@@ -40,10 +40,10 @@ Landuse is an attribute that indicates particular area's functional class or typ
 | Sähkölinja/Power line ||||
 | Uimaranta/Beach | Kaupungin ylläpitämä uimaranta kaupunkilaisten käyttöön. |||
 | Ulkoilualue/Outdoor recreation area ||||
-| Ulkoilureitti/Outdoor recreation route ||||
+| Ulkoilureitti/Outdoor recreation route |||[Ulkoilureitti](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ulkoilureitti.jpg?ssl=1&w=450)|
 | Ulkoilusaari/Outdoor recreation island ||||
-| Venesatama/Marina ||||
+| Venesatama/Marina |||[Venesatama](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/venesatama.jpg?ssl=1&w=450)|
 | Vesiaihe/Water statue |||[Vesiaihe](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/soukantorinpuisto_palvelukartta_leikkipaikat_puistot_2014-114-2.jpg?ssl=1&w=450)|
-| Viheralue/Green area ||||
+| Viheralue/Green area |||[Viheralue](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/viheralue.jpg?ssl=1&w=450)|
 | Viljelypalsta/Allotment garden ||| [Viljelypalsta](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/bondaksen-palsta-e1497948738104.jpg?ssl=1&w=450) |
 | Haitalliset kasvilajit/Harmful plant species ||||
