@@ -6,7 +6,7 @@ Part of the park.
 
 |Pintamateriaaliryhmä|Pintamateriaali/Surface material|Selite|Description|
 |----|----|---|---|
-|Kovat pinnat/Hard surface materials| Asfaltti, betoni, kallio / Asphalt, concrete, rock|||
+|Kovat pinnat/Hard surface materials| Asfaltti, betoni, kallio / Asphalt, concrete, rock|Asfalttia käytetään pintamateriallina leikkipaikoissa, asukaspuistoissa sekä kuntoilupaikoissa. Betonia on puistojen betonirakenteissa.||
 |Kiveykset / Laatoitukset (sidotut pinnat) **/** Pavings / Tilings (combined surfaces)|Betonikivi, luonnonkivi, nurmikivi / Concrete stone, natural stone, grass stone|||
 | Kivituhka (sitomattomat pinnat)/Stone dust (uncombined surfaces)|Hiekka, kivituhka, leikkihiekka, sepeli / sora, turvasora / Sand, stone dust, playing sand, crushed stone / gravel, security gravel|||
 |Kasvillisuus/Vegetation|Kasvillisuus, kesäkukka, kosteikko, köynnös, leikattu aita / aidanne, metsitysalue, metsä, muu nurmi- ja niittyverhous, niitty (murskaus), niitty (niitto), nurmi, pensas, perenna. / Vegetation, flower (on summer), wetland, garland, fence (cut), afforestation zone, forest, other grass- and meadow area, meadow (crushed), meadow (mowed), grass, bush, perennial plant.|||
