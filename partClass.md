@@ -14,7 +14,7 @@ Katuosalaji/Type of road area
 ***
 Viheralueosalaji/Type of green area
 * Kiinteistön piha/Yard of property
-  * Viheralue on osa kiinteistöä ja se kuuluu kiinteistölle.
+  * Viheralue on osa kiinteistöä ja se kuuluu kiinteistölle. Kiinteistön muodostavat rakennus sekä tontti, jolla rakennus sijaitsee.
 * Liikennevihreä/Traffic green
 * Puisto/Park
 
