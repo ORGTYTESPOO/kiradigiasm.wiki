@@ -9,7 +9,7 @@ Equipments
 |---|---|---|---|---|
 |Jäte/Waste|Roska-astia/Waste bin||||
 ||Roskasäiliö/Garbage can||||
-|Penkit ja pöydät/Benches and tables|Kalusteryhmä/Pöytäpenkki**/**Fitment group/Table-bench||||
+|Penkit ja pöydät/Benches and tables|Kalusteryhmä/Pöytäpenkki **/** Fitment group/Table-bench||||
 ||Penkki/Bench||||
 ||Pöytä/Table||||
 |Leikkivälineet/Toys|Hiekkaleikit/Sand plays||||
