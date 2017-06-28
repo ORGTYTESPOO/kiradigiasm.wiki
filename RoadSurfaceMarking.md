@@ -8,7 +8,7 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 ***
 | Arvo/Value | Selite | Description | Kuva |
 | --- | --- | --- | --- |
-| Ajokaistanuoli 1-kärkinen (h=5,0m)/One headed lane arrow | Osoitetaan ryhmittymistä varten, mihin suuntaan ajokaistaa käyttävä ajoneuvo saa risteyksestä poistua.|Points out how to get into the correct lane. The arrow shows where the vehicle is allowed to drive from the lane.||
+| Ajokaistanuoli 1-kärkinen (h=5,0m)/One headed lane arrow | Osoitetaan ryhmittymistä varten, mihin suuntaan ajokaistaa käyttävä ajoneuvo saa risteyksestä poistua.|Points out how to get into the correct lane. The arrow shows where the vehicle is allowed to drive from particular lane.||
 | Ajokaistanuoli 2-kärkinen (h=5,0m)/Two headed lane arrow | Ajokaistaa käyttävä saa poistua risteyksestä kahteen eri suuntaan.|The vehicle is allowed to drive to two different directions from the lane.||
 | Ajokaistanuoli 3-kärkinen (h=5,0m)/Three headed lane arrow | Ajokaistaa käyttävä saa poistua risteyksestä kolmeen eri suuntaan. |The vehicle is allowed to drive to three different directions from the lane.||
 | Herätejyrsintä/Rumble strip | Keski- ja reunaviivoja voidaan tehostaa tärinää ja ääntä synnyttävillä jyrsinnöillä. |Center- and edge lines can be intensified by rumble strips that alert drivers from driving out of road by noise and tremor. ||
