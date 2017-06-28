@@ -16,11 +16,11 @@ Equipments
 ||Jousileikit/Bow plays||||
 ||Karusellit/Carousels||||
 ||Keinuleikit/Swing plays||||
-||Kiipeilyleikit/Climbing plays||||
+||Kiipeilyleikit/Climbing plays|Kiipeilytelineet ja muut kiipeilyyn tarkoitetut leikkivälineet|||
 ||Leikkihahmot/Characters||||
 ||Leikkimökit ja -katokset/Playhouses and -shelters||||
-||Liukuleikit/	Slide plays||||
-||Yhdistelmäleikit/Combination plays||||
+||Liukuleikit/	Slide plays|Liukumäet|||
+||Yhdistelmäleikit/Combination plays|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki|||
 |Liikunta/Exercise|Huoltorakennus/Maintenance building||||
 ||Kuntoilu/Fitness||||
 ||Palloilu/Ball games||||
