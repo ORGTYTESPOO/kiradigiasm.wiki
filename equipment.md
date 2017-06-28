@@ -13,14 +13,14 @@ Equipments
 ||Penkki/Bench||||
 ||Pöytä/Table||||
 |Leikkivälineet/Toys|Hiekkaleikit/Sand plays|||[Hiekkaleikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekkaleikit.jpg?ssl=1&w=450)|
-||Jousileikit/Bow plays||||
-||Karusellit/Carousels||||
-||Keinuleikit/Swing plays||||
-||Kiipeilyleikit/Climbing plays|Kiipeilytelineet ja muut kiipeilyyn tarkoitetut leikkivälineet|||
-||Leikkihahmot/Characters||||
-||Leikkimökit ja -katokset/Playhouses and -shelters||||
-||Liukuleikit/Slide plays|Liukumäet|||
-||Yhdistelmäleikit/Combination plays|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki|||
+||Jousileikit/Bow plays|||[Jousileikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/jousileikit.jpg?ssl=1&w=450)|
+||Karusellit/Carousels|||[Karusellit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/karusellit.jpg?ssl=1&w=450)|
+||Keinuleikit/Swing plays|||[Keinuleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/keinuleikit.jpg?ssl=1&w=450)|
+||Kiipeilyleikit/Climbing plays|Kiipeilytelineet ja muut kiipeilyyn tarkoitetut leikkivälineet||[Kiipeilyleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kiipeilyleikit.jpg?ssl=1&w=450)|
+||Leikkihahmot/Characters|||[Leikkihahmot](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/leikkihahmot.jpg?ssl=1&w=450)|
+||Leikkimökit ja -katokset/Playhouses and -shelters|||[Leikkimökit ja -katokset](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkimc3b6kit-ja-katokset.jpg?ssl=1&w=450)|
+||Liukuleikit/Slide plays|Liukumäet|||[Liukuleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/liukuleikit.jpg?ssl=1&w=450)|
+||Yhdistelmäleikit/Combination plays|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki|||[Yhdistelmäleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/yhdistelmc3a4leikit.jpg?ssl=1&w=450)|
 |Liikunta/Exercise|Huoltorakennus/Maintenance building||||
 ||Kuntoilu/Fitness||||
 ||Palloilu/Ball games||||
