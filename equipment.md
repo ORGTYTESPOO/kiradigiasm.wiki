@@ -12,7 +12,7 @@ Equipments
 |Penkit ja pöydät/Benches and tables|Kalusteryhmä/Pöytäpenkki **/** Fitment group/Table-bench||||
 ||Penkki/Bench||||
 ||Pöytä/Table||||
-|Leikkivälineet/Toys|Hiekkaleikit/Sand plays|||![Hiekkaleikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekkaleikit.jpg?ssl=1&w=450)|
+|Leikkivälineet/Toys|Hiekkaleikit/Sand plays|||[Hiekkaleikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekkaleikit.jpg?ssl=1&w=450)|
 ||Jousileikit/Bow plays||||
 ||Karusellit/Carousels||||
 ||Keinuleikit/Swing plays||||
