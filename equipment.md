@@ -51,7 +51,7 @@ Equipments
 ||Tarinataulu/Story sign||||
 ||Tomutusteline/Dust rack||||
 ||Viljelylaatikko/Cultivation box||||
-||Portaat/Stairway||||
+||Portaat/Stairway|||[Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)|
 ||Laatikko/Box||||
 |Ympäristötaide/Environmental art|Ulkoveistokset/Sculptures||||
 |Melu/Noise|Meluaita/Noise fence||||
