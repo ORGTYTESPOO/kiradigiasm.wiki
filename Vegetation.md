@@ -4,7 +4,7 @@ Kasvillisuus, jota on istutettu eri puolille kaupunkia.
 
 _Vegetation planted in specific locations in the city._
 
-## Tyypilliset arvot/Common values
+## Tyypilliset arvot/_Common values_
 ***
 
 |Column|Selite|Description|Kuva|
