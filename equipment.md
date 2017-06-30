@@ -9,7 +9,7 @@ Equipments
 |---|---|---|---|---|
 |Jäte/Waste|Roska-astia/Waste bin||||
 ||Roskasäiliö/Garbage can||||
-|Penkit ja pöydät/Benches and tables|Kalusteryhmä/Pöytäpenkki **/** Fitment group/Table-bench||||
+|Penkit ja pöydät/Benches and tables|Kalusteryhmä/Pöytäpenkki **/** Fitment group/Table-bench|||[Kalusteryhmä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kalusteryhmc3a4.jpg?ssl=1&w=450)|
 ||Penkki/Bench||||
 ||Pöytä/Table||||
 |Leikkivälineet/Toys|Hiekkaleikit/Sand plays|||[Hiekkaleikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekkaleikit.jpg?ssl=1&w=450)|
@@ -39,8 +39,8 @@ Equipments
 ||Koirankieltomerkki/Dog prohibition sign||||
 ||Kukkalaatikko/Flower box||||
 ||Kyltti/Sign||||
-||Lipputanko/Flagpole||||
-||Mattoteline/Carpet rack||||
+||Lipputanko/Flagpole|||[Lipputanko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/lipputanko.jpg?ssl=1&w=450)|
+||Mattoteline/Carpet rack|||[Mattoteline](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/mattoteline.jpg?ssl=1&w=450)|
 ||Opastaulu/Guide sign||||
 ||Portti/Gate||||
 ||Pumppu/Pump||||
