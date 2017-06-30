@@ -21,7 +21,7 @@ Landuse is an attribute that indicates particular area's functional class or typ
 | Jalkakäytävä/Pavement | Kevyen liikenteen väylä, jossa on sallittua liikkua ainoastaan jalan. ||[Jalkakäytävä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/jalkakc3a4ytc3a4vc3a4.jpg?ssl=1&w=450)|
 | Puistoraitti/Part street | Kulkureitti, joka sijaitsee puistoalueella.||[Puistoraitti](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4455.jpg?ssl=1&w=450)|
 | Pysäköintialue/Parking area | Ajoneuvon pysäköintiin tarkoitettu alue. Liikennemerkissä on ilmoitettu sallitut pysäköintiajat.||[Pysäköintialue](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kylc3a4vainiontie.jpg?ssl=1&w=450)|
-| Tori;aukio/Market place/square | Rakennetussa ympäristössä oleva avoin torialue, jossa voi harjoittaa torikauppaa. Tori voi olla myös kaupankäyntiin liittymätön aukio. |||
+| Tori/aukio / Market place/square | Rakennetussa ympäristössä oleva avoin torialue, jossa voi harjoittaa torikauppaa. Tori voi olla myös kaupankäyntiin liittymätön aukio. ||[Tori](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/tori.jpg?ssl=1&w=450)|
 | Liikenteenjakaja/Traffic island | Liikenteenjakajalla osoitetaan, mistä ajoneuvo saa kyseisen liikennemerkin sivuuttaa. ||[Liikenteenjakaja](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/liikenteenjakaja.jpg?ssl=1&w=450)|
 
 ## Viheralueet/Green areas
