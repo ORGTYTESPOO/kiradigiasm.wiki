@@ -22,13 +22,13 @@ Katuosalaji/_Type of road area_
 
 ***
 Viheralueosalaji/_Type of green area_
-* Kiinteistön piha/Yard of property
+* Kiinteistön piha/_Yard of property_
   * Viheralue on osa kiinteistöä ja se kuuluu kiinteistölle. Kiinteistön muodostavat rakennus sekä tontti, jolla rakennus sijaitsee.
   *_Green area is part of property and it belongs to property. The property consists of building and plot where the building stands._
 ![Kiinteistönpiha](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kiinteistc3b6npiha.jpg?ssl=1&w=450)
 
 
-* Liikennevihreä/Traffic green
+* Liikennevihreä/_Traffic green_
   * Liikennealueilla sijaitseva kasvillisuus.
   * _Vegetation that is located on traffic area._
 ![Liikennevihreä](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/liikennevihrec3a4.jpg?ssl=1&w=450)
