@@ -1,57 +1,56 @@
-## Selite
-Varusteet
-Equipments
+## Selite/_Description_
+Varusteet **/** Equipments
 ***
-## Tyypilliset arvot
+## Tyypilliset arvot/_Common values_
 ***
 
-|Varusteryhmä/Equipment-group|Varustelaji/Equipment-type|Selite|Description|Kuva/Picture|
+|Varusteryhmä/_Equipment-group_|Varustelaji/_Equipment-type_|Selite|Description|Kuva/_Picture_|
 |---|---|---|---|---|
-|Jäte/Waste|Roska-astia/Waste bin|||[Roska-astia](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/roska-astia.jpg?ssl=1&w=450)|
-||Roskasäiliö/Garbage can|||[Roskasäiliö](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/roskasc3a4ilic3b6.jpg?ssl=1&w=450)|
-|Penkit ja pöydät/Benches and tables|Kalusteryhmä/Pöytäpenkki **/** Fitment group/Table-bench|||[Kalusteryhmä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kalusteryhmc3a4.jpg?ssl=1&w=450)|
-||Penkki/Bench|||[Penkki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/penkki.jpg?ssl=1&w=450)|
-||Pöytä/Table|||[Pöytä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/pc3b6ytc3a4.jpg?ssl=1&w=450)|
-|Leikkivälineet/Toys|Hiekkaleikit/Sand plays|||[Hiekkaleikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekkaleikit.jpg?ssl=1&w=450)|
-||Jousileikit/Bow plays|||[Jousileikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/jousileikit.jpg?ssl=1&w=450)|
-||Karusellit/Carousels|||[Karusellit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/karusellit.jpg?ssl=1&w=450)|
-||Keinuleikit/Swing plays|||[Keinuleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/keinuleikit.jpg?ssl=1&w=450)|
-||Kiipeilyleikit/Climbing plays|Kiipeilytelineet ja muut kiipeilyyn tarkoitetut leikkivälineet||[Kiipeilyleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kiipeilyleikit.jpg?ssl=1&w=450)|
-||Leikkihahmot/Characters|||[Leikkihahmo](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkihahmo.jpg?ssl=1&w=450)|
+|Jäte/_Waste_|Roska-astia/_Waste bin_|||[Roska-astia](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/roska-astia.jpg?ssl=1&w=450)|
+||Roskasäiliö/_Garbage can_|||[Roskasäiliö](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/roskasc3a4ilic3b6.jpg?ssl=1&w=450)|
+|Penkit ja pöydät/_Benches and tables_|Kalusteryhmä/Pöytäpenkki **/** Fitment group/Table-bench|||[Kalusteryhmä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kalusteryhmc3a4.jpg?ssl=1&w=450)|
+||Penkki/_Bench_|||[Penkki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/penkki.jpg?ssl=1&w=450)|
+||Pöytä/_Table_|||[Pöytä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/pc3b6ytc3a4.jpg?ssl=1&w=450)|
+|Leikkivälineet/_Toys_|Hiekkaleikit/Sand plays|||[Hiekkaleikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekkaleikit.jpg?ssl=1&w=450)|
+||Jousileikit/_Bow plays_|||[Jousileikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/jousileikit.jpg?ssl=1&w=450)|
+||Karusellit/_Carousels_|||[Karusellit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/karusellit.jpg?ssl=1&w=450)|
+||Keinuleikit/_Swing plays_|||[Keinuleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/keinuleikit.jpg?ssl=1&w=450)|
+||Kiipeilyleikit/_Climbing plays_|Kiipeilytelineet ja muut kiipeilyyn tarkoitetut leikkivälineet||[Kiipeilyleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kiipeilyleikit.jpg?ssl=1&w=450)|
+||Leikkihahmot/_Characters_|||[Leikkihahmo](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkihahmo.jpg?ssl=1&w=450)|
 ||Leikkimökit-ja katokset|||[Leikkimökki](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkimc3b6kit-ja-katokset.jpg?ssl=1&w=450)|
-||Liukuleikit/Slide plays|Liukumäet|||[Liukuleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/liukuleikit1.jpg?ssl=1&w=450)|
-||Yhdistelmäleikit/Combination plays|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki|||[Yhdistelmäleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/yhdistelmc3a4leikit1.jpg?ssl=1&w=450)|
-|Liikunta/Exercise|Huoltorakennus/Maintenance building||||
-||Kuntoilu/Fitness|||[Kuntoilu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/fallc3a5kerinkuntoilupaikka_palvelukartta_leikkipaikat_puistot_2014-089.jpg?ssl=1&w=450)|
-||Palloilu/Ball games|Palloilulajeihin tarkoitetut kuntoiluvälineet.||[Palloilu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/palloilu.jpg?ssl=1&w=450)|
-||Poijut/Buoys||||
-||Portti/Gates||||
-||Sähkö/Electricity||||
-||Tasapainoilu/Balancing||||
-||Vesi/Water||||
-||Vesiaiheet/Water statues||||
-|Rakenteet/Structures|Aita/Fence|||[Aita](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/aita.jpg?ssl=1&w=450)|
-||Grilli/Grill||||
-||Hiekoitushiekkalaatikko/Sanding-sand box|||[Hiekoitushiekkalaatikko](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekoituslaatikko.jpg?ssl=1&w=450)|
-||Ilmoitustaulu/Notice board|||[Ilmoitustaulu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/ilmoitustaulu.jpg?ssl=1&w=450)|
-||Joulukuusen jalka/Christmas tree's stand||||
-||Kaiteet/Railings||||
-||Koirankieltomerkki/Dog prohibition sign|||[Koirankieltomerkki](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/koirankieltomerkki.jpg?ssl=1&w=450)|
-||Kukkalaatikko/Flower box|||[Kukkalaatikko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kukkalaatikko.jpg?ssl=1&w=450)|
-||Kyltti/Sign||||
-||Lipputanko/Flagpole|||[Lipputanko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/lipputanko.jpg?ssl=1&w=450)|
-||Mattoteline/Carpet rack|||[Mattoteline](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/mattoteline.jpg?ssl=1&w=450)|
-||Opastaulu/Guide sign|||[Opastaulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/opastaulu.jpg?ssl=1&w=450)|
-||Portti/Gate||||
-||Pumppu/Pump||||
-||Puutarhakeinu/Lawn swing||||
-||Pyöräteline/Bicycle stand|||[Pyöräteline](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/pyc3b6rc3a4teline.jpg?ssl=1&w=450)|
-||Pyykinkuivausteline/Clothes rack|||||
-||Silta/Bridge||||
-||Tarinataulu/Story sign|||[Tarinataulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tarinataulu1.png?ssl=1&w=450)|
-||Tomutusteline/Dust rack||||
-||Viljelylaatikko/Cultivation box||||
-||Portaat/Stairway|||[Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)|
-||Laatikko/Box||||
-|Ympäristötaide/Environmental art|Ulkoveistokset/Sculptures|||[Ulkoveistos](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ulkoveistos.jpg?ssl=1&w=450)|
-|Melu/Noise|Meluaita/Noise fence||||
+||Liukuleikit/_Slide plays_|Liukumäet|||[Liukuleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/liukuleikit1.jpg?ssl=1&w=450)|
+||Yhdistelmäleikit/_Combination plays_|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki|||[Yhdistelmäleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/yhdistelmc3a4leikit1.jpg?ssl=1&w=450)|
+|Liikunta/_Exercise_|Huoltorakennus/Maintenance building||||
+||Kuntoilu/_Fitness_|||[Kuntoilu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/fallc3a5kerinkuntoilupaikka_palvelukartta_leikkipaikat_puistot_2014-089.jpg?ssl=1&w=450)|
+||Palloilu/_Ball games_|Palloilulajeihin tarkoitetut kuntoiluvälineet.||[Palloilu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/palloilu.jpg?ssl=1&w=450)|
+||Poijut/_Buoys_||||
+||Portti/_Gates_||||
+||Sähkö/_Electricity_||||
+||Tasapainoilu/_Balancing_||||
+||Vesi/_Water_||||
+||Vesiaiheet/_Water statues_||||
+|Rakenteet/_Structures_|Aita/_Fence_|||[Aita](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/aita.jpg?ssl=1&w=450)|
+||Grilli/_Grill_||||
+||Hiekoitushiekkalaatikko/_Sanding-sand box_|||[Hiekoitushiekkalaatikko](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekoituslaatikko.jpg?ssl=1&w=450)|
+||Ilmoitustaulu/_Notice board_|||[Ilmoitustaulu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/ilmoitustaulu.jpg?ssl=1&w=450)|
+||Joulukuusen jalka/_Christmas tree's stand_||||
+||Kaiteet/_Railings_||||
+||Koirankieltomerkki/_Dog prohibition sign_|||[Koirankieltomerkki](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/koirankieltomerkki.jpg?ssl=1&w=450)|
+||Kukkalaatikko/_Flower box_|||[Kukkalaatikko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kukkalaatikko.jpg?ssl=1&w=450)|
+||Kyltti/_Sign_||||
+||Lipputanko/_Flagpole_|||[Lipputanko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/lipputanko.jpg?ssl=1&w=450)|
+||Mattoteline/_Carpet rack_|||[Mattoteline](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/mattoteline.jpg?ssl=1&w=450)|
+||Opastaulu/_Guide sign_|||[Opastaulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/opastaulu.jpg?ssl=1&w=450)|
+||Portti/_Gate_||||
+||Pumppu/_Pump_||||
+||Puutarhakeinu/_Lawn swing_||||
+||Pyöräteline/_Bicycle stand_|||[Pyöräteline](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/pyc3b6rc3a4teline.jpg?ssl=1&w=450)|
+||Pyykinkuivausteline/_Clothes rack_|||||
+||Silta/_Bridge_||||
+||Tarinataulu/_Story sign_|||[Tarinataulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tarinataulu1.png?ssl=1&w=450)|
+||Tomutusteline/_Dust rack_||||
+||Viljelylaatikko/_Cultivation box_||||
+||Portaat/_Stairway_|||[Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)|
+||Laatikko/_Box_||||
+|Ympäristötaide/_Environmental art_|Ulkoveistokset/_Sculptures_|||[Ulkoveistos](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ulkoveistos.jpg?ssl=1&w=450)|
+|Melu/_Noise_|_Meluaita/Noise fence_||||
