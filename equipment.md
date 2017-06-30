@@ -8,7 +8,7 @@ Varusteet **/** Equipments
 |---|---|---|---|---|
 |Jäte/_Waste_|Roska-astia/_Waste bin_|||[Roska-astia](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/roska-astia.jpg?ssl=1&w=450)|
 ||Roskasäiliö/_Garbage can_|||[Roskasäiliö](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/roskasc3a4ilic3b6.jpg?ssl=1&w=450)|
-|Penkit ja pöydät/_Benches and tables_|Kalusteryhmä/Pöytäpenkki **/** Fitment group/Table-bench|||[Kalusteryhmä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kalusteryhmc3a4.jpg?ssl=1&w=450)|
+|Penkit ja pöydät/_Benches and tables_|Kalusteryhmä/Pöytäpenkki **/** Fitment group/Table-bench|Kalusteryhmä, joka sisältää pöydän ja penkin||[Kalusteryhmä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kalusteryhmc3a4.jpg?ssl=1&w=450)|
 ||Penkki/_Bench_|Penkki|Bench|[Penkki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/penkki.jpg?ssl=1&w=450)|
 ||Pöytä/_Table_|Pöytä|Table|[Pöytä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/pc3b6ytc3a4.jpg?ssl=1&w=450)|
 |Leikkivälineet/_Toys_|Hiekkaleikit/Sand plays|Hiekkalaatikot|Sandpit|[Hiekkaleikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekkaleikit.jpg?ssl=1&w=450)|
