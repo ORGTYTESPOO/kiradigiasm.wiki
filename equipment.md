@@ -19,7 +19,7 @@ Varusteet **/** Equipments
 ||Leikkihahmot/_Characters_|||[Leikkihahmo](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkihahmo.jpg?ssl=1&w=450)|
 ||Leikkimökit-ja katokset|||[Leikkimökki](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkimc3b6kit-ja-katokset.jpg?ssl=1&w=450)|
 ||Liukuleikit/_Slide plays_|Liukumäet|||[Liukuleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/liukuleikit1.jpg?ssl=1&w=450)|
-||Yhdistelmäleikit/_Combination plays_|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki|||[Yhdistelmäleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/yhdistelmc3a4leikit1.jpg?ssl=1&w=450)|
+||Yhdistelmäleikit/_Combination plays_|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki||| [Yhdistelmäleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/yhdistelmc3a4leikit1.jpg?ssl=1&w=450)|
 |Liikunta/_Exercise_|Huoltorakennus/Maintenance building||||
 ||Kuntoilu/_Fitness_|||[Kuntoilu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/fallc3a5kerinkuntoilupaikka_palvelukartta_leikkipaikat_puistot_2014-089.jpg?ssl=1&w=450)|
 ||Palloilu/_Ball games_|Palloilulajeihin tarkoitetut kuntoiluvälineet.||[Palloilu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/palloilu.jpg?ssl=1&w=450)|
