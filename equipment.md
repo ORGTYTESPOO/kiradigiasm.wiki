@@ -18,7 +18,7 @@ Equipments
 ||Keinuleikit/Swing plays|||[Keinuleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/keinuleikit.jpg?ssl=1&w=450)|
 ||Kiipeilyleikit/Climbing plays|Kiipeilytelineet ja muut kiipeilyyn tarkoitetut leikkivälineet||[Kiipeilyleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kiipeilyleikit.jpg?ssl=1&w=450)|
 ||Leikkihahmot/Characters|||[Leikkihahmo](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkihahmo.jpg?ssl=1&w=450)|
-||Leikkimökit-ja katokset||||
+||Leikkimökit-ja katokset|||[Leikkimökki](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkimc3b6kit-ja-katokset.jpg?ssl=1&w=450)|
 ||Liukuleikit/Slide plays|Liukumäet|||[Liukuleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/liukuleikit.jpg?ssl=1&w=450)|
 ||Yhdistelmäleikit/Combination plays|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki|||[Yhdistelmäleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/yhdistelmc3a4leikit.jpg?ssl=1&w=450)|
 |Liikunta/Exercise|Huoltorakennus/Maintenance building||||
