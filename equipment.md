@@ -48,7 +48,7 @@ Equipments
 ||Pyöräteline/Bicycle stand|||[Pyöräteline](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/pyc3b6rc3a4teline.jpg?ssl=1&w=450)|
 ||Pyykinkuivausteline/Clothes rack|||||
 ||Silta/Bridge||||
-||Tarinataulu/Story sign||||
+||Tarinataulu/Story sign|||[Tarinataulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tarinataulu1.png?ssl=1&w=450)|
 ||Tomutusteline/Dust rack||||
 ||Viljelylaatikko/Cultivation box||||
 ||Portaat/Stairway|||[Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)|
