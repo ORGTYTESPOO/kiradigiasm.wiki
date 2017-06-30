@@ -37,7 +37,7 @@ Equipments
 ||Joulukuusen jalka/Christmas tree's stand||||
 ||Kaiteet/Railings||||
 ||Koirankieltomerkki/Dog prohibition sign|||[Koirankieltomerkki](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/koirankieltomerkki.jpg?ssl=1&w=450)|
-||Kukkalaatikko/Flower box||||
+||Kukkalaatikko/Flower box|||[Kukkalaatikko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kukkalaatikko.jpg?ssl=1&w=450)|
 ||Kyltti/Sign||||
 ||Lipputanko/Flagpole|||[Lipputanko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/lipputanko.jpg?ssl=1&w=450)|
 ||Mattoteline/Carpet rack|||[Mattoteline](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/mattoteline.jpg?ssl=1&w=450)|
