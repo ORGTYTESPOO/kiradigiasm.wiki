@@ -7,11 +7,11 @@ Equipments
 
 |Varusteryhmä/Equipment-group|Varustelaji/Equipment-type|Selite|Description|Kuva/Picture|
 |---|---|---|---|---|
-|Jäte/Waste|Roska-astia/Waste bin||||
-||Roskasäiliö/Garbage can||||
+|Jäte/Waste|Roska-astia/Waste bin|||[Roska-astia](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/roska-astia.jpg?ssl=1&w=450)|
+||Roskasäiliö/Garbage can|||[Roskasäiliö](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/roskasc3a4ilic3b6.jpg?ssl=1&w=450)|
 |Penkit ja pöydät/Benches and tables|Kalusteryhmä/Pöytäpenkki **/** Fitment group/Table-bench|||[Kalusteryhmä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kalusteryhmc3a4.jpg?ssl=1&w=450)|
-||Penkki/Bench||||
-||Pöytä/Table||||
+||Penkki/Bench|||[Penkki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/penkki.jpg?ssl=1&w=450)|
+||Pöytä/Table|||[Pöytä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/pc3b6ytc3a4.jpg?ssl=1&w=450)|
 |Leikkivälineet/Toys|Hiekkaleikit/Sand plays|||[Hiekkaleikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekkaleikit.jpg?ssl=1&w=450)|
 ||Jousileikit/Bow plays|||[Jousileikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/jousileikit.jpg?ssl=1&w=450)|
 ||Karusellit/Carousels|||[Karusellit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/karusellit.jpg?ssl=1&w=450)|
@@ -23,7 +23,7 @@ Equipments
 ||Yhdistelmäleikit/Combination plays|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki|||[Yhdistelmäleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/yhdistelmc3a4leikit.jpg?ssl=1&w=450)|
 |Liikunta/Exercise|Huoltorakennus/Maintenance building||||
 ||Kuntoilu/Fitness|||[Kuntoilu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/fallc3a5kerinkuntoilupaikka_palvelukartta_leikkipaikat_puistot_2014-089.jpg?ssl=1&w=450)|
-||Palloilu/Ball games||||
+||Palloilu/Ball games|||[Palloilu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/palloilu.jpg?ssl=1&w=450)|
 ||Poijut/Buoys||||
 ||Portti/Gates||||
 ||Sähkö/Electricity||||
