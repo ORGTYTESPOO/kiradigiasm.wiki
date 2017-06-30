@@ -9,7 +9,7 @@ _PartClass tells the class where road- or greenarea belongs to._
 Katuosalaji/_Type of road area_
 * Ajorata/_Roadway_
   * Moottoriajoneuvoliikenteelle tarkoitettu katuosuus
-  * _Part of road that is meant for motor vehicles. _
+  * _Part of road that is meant for motor vehicles._
 
 ![Ajorata](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ajorata.jpg?ssl=1&w=450)
 
