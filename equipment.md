@@ -30,9 +30,9 @@ Equipments
 ||Tasapainoilu/Balancing||||
 ||Vesi/Water||||
 ||Vesiaiheet/Water statues||||
-|Rakenteet/Structures|Aita/Fence||||
+|Rakenteet/Structures|Aita/Fence|||[Aita](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/aita.jpg?ssl=1&w=450)|
 ||Grilli/Grill||||
-||Hiekoitushiekkalaatikko/Sanding-sand box||||
+||Hiekoitushiekkalaatikko/Sanding-sand box|||[Hiekoitushiekkalaatikko](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekoituslaatikko.jpg?ssl=1&w=450)|
 ||Ilmoitustaulu/Notice board||||
 ||Joulukuusen jalka/Christmas tree's stand||||
 ||Kaiteet/Railings||||
