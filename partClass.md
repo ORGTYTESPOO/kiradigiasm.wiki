@@ -1,40 +1,40 @@
-### Selite/Description
+### Selite/_Description_
 ***
 PartClass kertoo mihin luokkaan puisto- tai katualue kuuluu.
 
-PartClass tells the class where road- or greenarea belongs to.
+_PartClass tells the class where road- or greenarea belongs to._
 
-### Tyypilliset arvot/Common values
+### Tyypilliset arvot/_Common values_
 ***
-Katuosalaji/Type of road area
-* Ajorata/Roadway
+Katuosalaji/_Type of road area_
+* Ajorata/_Roadway_
   * Moottoriajoneuvoliikenteelle tarkoitettu katuosuus
-  * Part of road that is meant for motor vehicles. 
+  * _Part of road that is meant for motor vehicles. _
 
 ![Ajorata](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ajorata.jpg?ssl=1&w=450)
 
-* Kevyt liikenne/Lane for vulnerable road users
+* Kevyt liikenne/_Lane for vulnerable road users_
   * Kevyelle liikenteelle, kuten kävelylle ja pyöräilylle tarkoitettu katuosuus
-  * Part of road that is meant for vulnerable road users, such as walkers and cyclists.
+  * _Part of road that is meant for vulnerable road users, such as walkers and cyclists._
 
 ![Kevytliikenne](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kevytliikenne1.jpg?ssl=1&w=450)
 
 
 ***
-Viheralueosalaji/Type of green area
+Viheralueosalaji/_Type of green area_
 * Kiinteistön piha/Yard of property
   * Viheralue on osa kiinteistöä ja se kuuluu kiinteistölle. Kiinteistön muodostavat rakennus sekä tontti, jolla rakennus sijaitsee.
-  * Green area is part of property and it belongs to property. The property consists of building and plot where the building stands.
+  *_ Green area is part of property and it belongs to property. The property consists of building and plot where the building stands._
 ![Kiinteistönpiha](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kiinteistc3b6npiha.jpg?ssl=1&w=450)
 
 
 * Liikennevihreä/Traffic green
   * Liikennealueilla sijaitseva kasvillisuus.
-  * Vegetation that is located on traffic area.
+  * _Vegetation that is located on traffic area._
 ![Liikennevihreä](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/liikennevihrec3a4.jpg?ssl=1&w=450)
 
 
-* Puisto/Park
+* Puisto/_Park_
   * Kaupunkialueella sijaitseva hoidettu avoin tai puoliavoin viheralue.
-  * Open or half-open green area that is located on city area.
+  * _Open or half-open green area that is located on city area._
 ![Puisto](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/marketanpuisto_palvelukartta1_2014-020-1.jpg?ssl=1&w=450)
