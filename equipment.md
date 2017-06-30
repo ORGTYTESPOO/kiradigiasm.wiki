@@ -23,7 +23,7 @@ Equipments
 ||Yhdistelmäleikit/Combination plays|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki|||[Yhdistelmäleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/yhdistelmc3a4leikit.jpg?ssl=1&w=450)|
 |Liikunta/Exercise|Huoltorakennus/Maintenance building||||
 ||Kuntoilu/Fitness|||[Kuntoilu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/fallc3a5kerinkuntoilupaikka_palvelukartta_leikkipaikat_puistot_2014-089.jpg?ssl=1&w=450)|
-||Palloilu/Ball games|||[Palloilu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/palloilu.jpg?ssl=1&w=450)|
+||Palloilu/Ball games|Palloilulajeihin tarkoitetut kuntoiluvälineet.||[Palloilu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/palloilu.jpg?ssl=1&w=450)|
 ||Poijut/Buoys||||
 ||Portti/Gates||||
 ||Sähkö/Electricity||||
