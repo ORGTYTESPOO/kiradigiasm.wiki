@@ -21,12 +21,12 @@ Varusteet **/** Equipments
 ||Liukuleikit/_Slide plays_|Liukumäet||[Liukuleikki](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/liukuleikit.jpg?ssl=1&w=450)|
 ||Yhdistelmäleikit/_Combination plays_|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki||[Yhdistelmäleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/yhdistelmc3a4leikit1.jpg?ssl=1&w=450)|
 |Liikunta/_Exercise_|Huoltorakennus/Maintenance building||||
-||Kuntoilu/_Fitness_|||[Kuntoilu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/fallc3a5kerinkuntoilupaikka_palvelukartta_leikkipaikat_puistot_2014-089.jpg?ssl=1&w=450)|
+||Kuntoilu/_Fitness_|Kuntoiluun tarkoitettu väline||[Kuntoilu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/fallc3a5kerinkuntoilupaikka_palvelukartta_leikkipaikat_puistot_2014-089.jpg?ssl=1&w=450)|
 ||Palloilu/_Ball games_|Palloilulajeihin tarkoitetut kuntoiluvälineet.||[Palloilu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/palloilu.jpg?ssl=1&w=450)|
 ||Poijut/_Buoys_||||
 ||Portti/_Gates_||||
 ||Sähkö/_Electricity_||||
-||Tasapainoilu/_Balancing_||||
+||Tasapainoilu/_Balancing_|Tasapainoa kehittävä liikuntaväline|||
 ||Vesi/_Water_||||
 ||Vesiaiheet/_Water statues_||||
 |Rakenteet/_Structures_|Aita/_Fence_|||[Aita](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/aita.jpg?ssl=1&w=450)|
