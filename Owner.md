@@ -1,10 +1,10 @@
-### Selite/Description
+### Selite/_Description_
 ***
 Omistaja(owner)-attribuutti kertoo omaisuuden omistajan.
 
-Owner-attribute indicates who owns the asset.
+_Owner-attribute indicates who owns the asset._
 
-### Tyypilliset arvot/Common values
+### Tyypilliset arvot/_Common values_
 ***
 |Omistaja|Owner|
 |---|---|
