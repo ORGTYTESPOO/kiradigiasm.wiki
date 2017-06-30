@@ -9,13 +9,13 @@ _PartClass tells the class where road- or greenarea belongs to._
 Katuosalaji/_Type of road area_
 * Ajorata/_Roadway_
   * Moottoriajoneuvoliikenteelle tarkoitettu katuosuus
-  * _Part of road that is meant for motor vehicles._
+  * _Part of the road that is meant for motor vehicles._
 
 ![Ajorata](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ajorata.jpg?ssl=1&w=450)
 
 * Kevyt liikenne/_Lane for vulnerable road users_
   * Kevyelle liikenteelle, kuten kävelylle ja pyöräilylle tarkoitettu katuosuus
-  * _Part of road that is meant for vulnerable road users, such as walkers and cyclists._
+  * _Part of the road that is meant for vulnerable road users, such as walkers and cyclists._
 
 ![Kevytliikenne](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kevytliikenne1.jpg?ssl=1&w=450)
 
