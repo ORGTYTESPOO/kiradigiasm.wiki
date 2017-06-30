@@ -1,14 +1,15 @@
 ## Selite
 ***
 Puiston osa. Osat erotetaan toisistaan pintamateriaalien mukaan.
-Part of the park.
+
+_Part of the park. Parts are separated from each other by surface materials._
 ## Tyypilliset arvot
 
-|Pintamateriaaliryhmä|Pintamateriaali/Surface material|Selite|Description|
+|Pintamateriaaliryhmä/_Surface material group_|Pintamateriaali/_Surface material_|Selite|Description|
 |----|----|---|---|
-|Kovat pinnat/Hard surface materials| Asfaltti, betoni, kallio / Asphalt, concrete, rock|Asfalttia käytetään pintamateriaalina leikkipaikoissa, asukaspuistoissa sekä kuntoilupaikoissa. Betonia on puistojen betonirakenteissa.||
-|Kiveykset / Laatoitukset (sidotut pinnat) **/** Pavings / Tilings (combined surfaces)|Betonikivi, luonnonkivi, nurmikivi / Concrete stone, natural stone, grass stone|||
-| Kivituhka (sitomattomat pinnat)/Stone dust (uncombined surfaces)|Hiekka, kivituhka, leikkihiekka, sepeli / sora, turvasora / Sand, stone dust, playing sand, crushed stone / gravel, security gravel|||
-|Kasvillisuus/Vegetation|Kasvillisuus, kesäkukka, kosteikko, köynnös, leikattu aita / aidanne, metsitysalue, metsä, muu nurmi- ja niittyverhous, niitty (murskaus), niitty (niitto), nurmi, pensas, perenna. / Vegetation, flower (on summer), wetland, garland, fence (cut), afforestation zone, forest, other grass- and meadow area, meadow (crushed), meadow (mowed), grass, bush, perennial plant.|||
-|Muu päällyste/Other paving|Hiekkatekonurmi, kumimatot, kuorikate / hake, metalli, puu, tartan, valetut turva-alustat. / Grass-artificial turf, rubber mating, metal, wood, tartan, valetut turva-alustat.|||
-|Vesi/Water|Vesi / Water|Rakennetut vesiaiheet||
+|Kovat pinnat/_Hard surface materials_| Asfaltti, betoni, kallio / _Asphalt, concrete, rock_|Asfalttia käytetään pintamateriaalina leikkipaikoissa, asukaspuistoissa sekä kuntoilupaikoissa. Betonia on puistojen betonirakenteissa.||
+|Kiveykset / Laatoitukset (sidotut pinnat) **/** Pavings / Tilings (combined surfaces)|Betonikivi, luonnonkivi, nurmikivi / _Concrete stone, natural stone, grass stone_|||
+| Kivituhka (sitomattomat pinnat)/_Stone dust (uncombined surfaces)_|Hiekka, kivituhka, leikkihiekka, sepeli / sora, turvasora / _Sand, stone dust, playing sand, crushed stone / gravel, security gravel_|||
+|Kasvillisuus/Vegetation|Kasvillisuus, kesäkukka, kosteikko, köynnös, leikattu aita / aidanne, metsitysalue, metsä, muu nurmi- ja niittyverhous, niitty (murskaus), niitty (niitto), nurmi, pensas, perenna. / _Vegetation, flower (on summer), wetland, garland, fence (cut), afforestation zone, forest, other grass- and meadow area, meadow (crushed), meadow (mowed), grass, bush, perennial plant._|||
+|Muu päällyste/_Other paving_|Hiekkatekonurmi, kumimatot, kuorikate / hake, metalli, puu, tartan, valetut turva-alustat. / _Grass-artificial turf, rubber mating, metal, wood, tartan, valetut turva-alustat._|||
+|Vesi/_Water_|Vesi / _Water_|Rakennetut vesiaiheet||
