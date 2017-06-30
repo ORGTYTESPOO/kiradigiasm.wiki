@@ -8,5 +8,5 @@ _Condition indicates the condition of an asset._
 
 * Vika/Puute **/** _Fault/Shortage_
 * Vika/Puute korjattu **/** _Fault/Shortage_
-* Roska-astian tyhjennys / _Evacuation of trash bin_
-* Roska-astian jätelaji / _Trash bin's type of trash_
+* Roska-astian tyhjennys **/** _Evacuation of trash bin_
+* Roska-astian jätelaji **/** _Trash bin's type of trash_
