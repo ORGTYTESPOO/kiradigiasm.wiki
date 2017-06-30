@@ -20,5 +20,5 @@ Vegetation planted in specific location in the city.
 |Niitty (murkaus)|Avoin tai puoli avoin alue, jonka kasvipeite koostuu pääasiassa ruohovartisista luonnonkasveista. Alueella voi kasvaa yksittäisiä puu- tai pensasryhmiä. Tien pientareet, jotka murskataan 1-2 kertaa kasvukaudessa.|||
 |Niitty (niitto)|Tien pientareet, jotka niitetään 1-2 kertaa kasvukaudessa.|||
 |Nurmi|Hoitoluokka A1-A3|||
-|Pensas|Hoitoluokka A1-A3|||
+|Pensas|Hoitoluokka A1-A3||[Pensas](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/pensas.jpg?ssl=1&w=450)|
 |Perenna|Monivuotiset kasvit, jotka eivät ole nurmea, niittyä, pensasta, köynnöstä tai metsää/metsitysaluetta.|||
