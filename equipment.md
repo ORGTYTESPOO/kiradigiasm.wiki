@@ -9,17 +9,17 @@ Varusteet **/** Equipments
 |Jäte/_Waste_|Roska-astia/_Waste bin_|||[Roska-astia](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/roska-astia.jpg?ssl=1&w=450)|
 ||Roskasäiliö/_Garbage can_|||[Roskasäiliö](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/roskasc3a4ilic3b6.jpg?ssl=1&w=450)|
 |Penkit ja pöydät/_Benches and tables_|Kalusteryhmä/Pöytäpenkki **/** Fitment group/Table-bench|||[Kalusteryhmä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kalusteryhmc3a4.jpg?ssl=1&w=450)|
-||Penkki/_Bench_|||[Penkki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/penkki.jpg?ssl=1&w=450)|
-||Pöytä/_Table_|||[Pöytä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/pc3b6ytc3a4.jpg?ssl=1&w=450)|
-|Leikkivälineet/_Toys_|Hiekkaleikit/Sand plays|||[Hiekkaleikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekkaleikit.jpg?ssl=1&w=450)|
+||Penkki/_Bench_|Penkki|Bench|[Penkki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/penkki.jpg?ssl=1&w=450)|
+||Pöytä/_Table_|Pöytä|Table|[Pöytä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/pc3b6ytc3a4.jpg?ssl=1&w=450)|
+|Leikkivälineet/_Toys_|Hiekkaleikit/Sand plays|Hiekkalaatikot|Sandpit|[Hiekkaleikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekkaleikit.jpg?ssl=1&w=450)|
 ||Jousileikit/_Bow plays_|||[Jousileikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/jousileikit.jpg?ssl=1&w=450)|
 ||Karusellit/_Carousels_|||[Karusellit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/karusellit.jpg?ssl=1&w=450)|
-||Keinuleikit/_Swing plays_|||[Keinuleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/keinuleikit.jpg?ssl=1&w=450)|
+||Keinuleikit/_Swing plays_|Keinu|Swing|[Keinuleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/keinuleikit.jpg?ssl=1&w=450)|
 ||Kiipeilyleikit/_Climbing plays_|Kiipeilytelineet ja muut kiipeilyyn tarkoitetut leikkivälineet||[Kiipeilyleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kiipeilyleikit.jpg?ssl=1&w=450)|
 ||Leikkihahmot/_Characters_|||[Leikkihahmo](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkihahmo.jpg?ssl=1&w=450)|
 ||Leikkimökit-ja katokset|||[Leikkimökki](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkimc3b6kit-ja-katokset.jpg?ssl=1&w=450)|
-||Liukuleikit/_Slide plays_|Liukumäet|||[Liukuleikki](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/liukuleikit.jpg?ssl=1&w=450)|
-||Yhdistelmäleikit/_Combination plays_|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki||| [Yhdistelmäleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/yhdistelmc3a4leikit1.jpg?ssl=1&w=450)|
+||Liukuleikit/_Slide plays_|Liukumäet||[Liukuleikki](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/liukuleikit.jpg?ssl=1&w=450)|
+||Yhdistelmäleikit/_Combination plays_|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki||[Yhdistelmäleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/yhdistelmc3a4leikit1.jpg?ssl=1&w=450)|
 |Liikunta/_Exercise_|Huoltorakennus/Maintenance building||||
 ||Kuntoilu/_Fitness_|||[Kuntoilu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/fallc3a5kerinkuntoilupaikka_palvelukartta_leikkipaikat_puistot_2014-089.jpg?ssl=1&w=450)|
 ||Palloilu/_Ball games_|Palloilulajeihin tarkoitetut kuntoiluvälineet.||[Palloilu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/palloilu.jpg?ssl=1&w=450)|
