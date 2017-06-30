@@ -1,12 +1,12 @@
-### Selite/Description
+### Selite/_Description_
 Kunto(Condition) kertoo, missä kunnossa omaisuus on.
 
-Condition indicates the condition of an asset.
+_Condition indicates the condition of an asset._
 ***
-## Tyypilliset arvot/Common values
+## Tyypilliset arvot/_Common values_
 
 
-* Vika/Puute **/** Fault/Shortage
-* Vika/Puute korjattu **/** Fault/Shortage
-* Roska-astian tyhjennys / Evacuation of trash bin
-* Roska-astian jätelaji / Trash bin's type of trash
+* Vika/Puute **/** _Fault/Shortage_
+* Vika/Puute korjattu **/** _Fault/Shortage_
+* Roska-astian tyhjennys / _Evacuation of trash bin_
+* Roska-astian jätelaji / _Trash bin's type of trash_
