@@ -31,7 +31,7 @@ Varusteet **/** Equipments
 ||Vesiaiheet/_Water statues_||||
 |Rakenteet/_Structures_|Aita/_Fence_|||[Aita](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/aita.jpg?ssl=1&w=450)|
 ||Grilli/_Grill_||||
-||Hiekoitushiekkalaatikko/_Sanding-sand box_|||[Hiekoitushiekkalaatikko](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekoituslaatikko.jpg?ssl=1&w=450)|
+||Hiekoitushiekkalaatikko/_Sanding-sand box_|Laatikko, joka sisältää hiekoitushiekkaa||[Hiekoitushiekkalaatikko](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekoituslaatikko.jpg?ssl=1&w=450)|
 ||Ilmoitustaulu/_Notice board_|||[Ilmoitustaulu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/ilmoitustaulu.jpg?ssl=1&w=450)|
 ||Joulukuusen jalka/_Christmas tree's stand_||||
 ||Kaiteet/_Railings_||||
