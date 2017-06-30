@@ -38,7 +38,7 @@ Varusteet **/** Equipments
 ||Koirankieltomerkki/_Dog prohibition sign_|||[Koirankieltomerkki](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/koirankieltomerkki.jpg?ssl=1&w=450)|
 ||Kukkalaatikko/_Flower box_|||[Kukkalaatikko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kukkalaatikko.jpg?ssl=1&w=450)|
 ||Kyltti/_Sign_||||
-||Lipputanko/_Flagpole_|||[Lipputanko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/lipputanko.jpg?ssl=1&w=450)|
+||Lipputanko/_Flagpole_|Lipputanko|Flagpole|[Lipputanko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/lipputanko.jpg?ssl=1&w=450)|
 ||Mattoteline/_Carpet rack_|||[Mattoteline](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/mattoteline.jpg?ssl=1&w=450)|
 ||Opastaulu/_Guide sign_|||[Opastaulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/opastaulu.jpg?ssl=1&w=450)|
 ||Portti/_Gate_||||
