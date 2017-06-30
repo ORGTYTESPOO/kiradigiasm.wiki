@@ -1,8 +1,8 @@
-### Selite/Description
+### Selite/_Description_
 ***
 Hallitsija (possessor) kertoo omaisuuden hallitsijan.
 
-Possessor indícates who is possessing the asset.
+_Possessor indícates who is possessing the asset._
 ### Tyypilliset arvot/Common values
 ***
 |Hallitsija|Possessor|
