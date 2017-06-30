@@ -6,5 +6,5 @@ _AssetStatus indicates the current stage of an asset. It tells whether the asset
 ### Tyypilliset arvot/_Common values_
 ***
 
-* Kesken/_Unfinished_
-* Valmis/_Finished_
+* Kesken **/** _Unfinished_
+* Valmis **/** _Finished_
