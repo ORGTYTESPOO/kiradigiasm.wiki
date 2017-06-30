@@ -45,7 +45,7 @@ Equipments
 ||Portti/Gate||||
 ||Pumppu/Pump||||
 ||Puutarhakeinu/Lawn swing||||
-||Pyöräteline/Bicycle stand||||
+||Pyöräteline/Bicycle stand|||[Pyöräteline](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/pyc3b6rc3a4teline.jpg?ssl=1&w=450)|
 ||Pyykinkuivausteline/Clothes rack|||||
 ||Silta/Bridge||||
 ||Tarinataulu/Story sign||||
@@ -53,5 +53,5 @@ Equipments
 ||Viljelylaatikko/Cultivation box||||
 ||Portaat/Stairway|||[Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)|
 ||Laatikko/Box||||
-|Ympäristötaide/Environmental art|Ulkoveistokset/Sculptures||||
+|Ympäristötaide/Environmental art|Ulkoveistokset/Sculptures|||[Ulkoveistos](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ulkoveistos.jpg?ssl=1&w=450)|
 |Melu/Noise|Meluaita/Noise fence||||
