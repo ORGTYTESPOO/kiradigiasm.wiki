@@ -33,7 +33,7 @@ Equipments
 |Rakenteet/Structures|Aita/Fence|||[Aita](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/aita.jpg?ssl=1&w=450)|
 ||Grilli/Grill||||
 ||Hiekoitushiekkalaatikko/Sanding-sand box|||[Hiekoitushiekkalaatikko](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekoituslaatikko.jpg?ssl=1&w=450)|
-||Ilmoitustaulu/Notice board||||
+||Ilmoitustaulu/Notice board|||[Ilmoitustaulu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/ilmoitustaulu.jpg?ssl=1&w=450)|
 ||Joulukuusen jalka/Christmas tree's stand||||
 ||Kaiteet/Railings||||
 ||Koirankieltomerkki/Dog prohibition sign|||[Koirankieltomerkki](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/koirankieltomerkki.jpg?ssl=1&w=450)|
@@ -41,7 +41,7 @@ Equipments
 ||Kyltti/Sign||||
 ||Lipputanko/Flagpole|||[Lipputanko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/lipputanko.jpg?ssl=1&w=450)|
 ||Mattoteline/Carpet rack|||[Mattoteline](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/mattoteline.jpg?ssl=1&w=450)|
-||Opastaulu/Guide sign||||
+||Opastaulu/Guide sign|||[Opastaulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/opastaulu.jpg?ssl=1&w=450)|
 ||Portti/Gate||||
 ||Pumppu/Pump||||
 ||Puutarhakeinu/Lawn swing||||
