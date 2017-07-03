@@ -1,12 +1,9 @@
-
-
-# Yleisimmät käyttötapaukset 
-<ul>
-<li>Pinta-alaraportti (ajantasaisuus kerran yössä)</li>
-<li>Varusteiden operatiivinen päivittäminen (max. 500 kpl update) </li>
-<li>Varusteiden operatiivinen lisääminen (max. 10 kpl insert) </li>
-<li>Varusteiden operatiivinen poistaminen (max. 10 kpl update) </li>
-<li>Pituudet. Ajoradat ja kevyen liikenteen väylät pintamateriaaleittain. km.</li>
+# Most common use cases (or user stories)
+|Square metres of areas|reporting|once a night|
+|Updating equipment|operative|continuous - max. 500 assets/day|
+<li>|Inserting equipment|operative|continuous - max. 10 assets/day| </li>
+<li>|Deleting equipment|operative|continuous - max. 10 assets/day| </li>
+<li>| Calculating length of streets and pavements grouped by the surface material|reporting|once a night|</li>
 <li>Varustelistat. Kaikkien varusteiden sijainti, osoite, merkki ja malli. </li>
 <li>Puiden hoitotoimenpiteet. </li>
 </ul>
