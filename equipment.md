@@ -28,7 +28,7 @@ Varusteet **/** Equipments
 ||Sähkö/_Electricity_||||
 ||Tasapainoilu/_Balancing_|Tasapainoa kehittävä liikuntaväline|||
 ||Vesi/_Water_||||
-||Vesiaiheet/_Water statues_||||
+||Vesiaiheet/_Water statues_|||[Vesiaihe](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/vesiaihe.jpg?ssl=1&w=450)|
 |Rakenteet/_Structures_|Aita/_Fence_|||[Aita](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/aita.jpg?ssl=1&w=450)|
 ||Grilli/_Grill_||||
 ||Hiekoitushiekkalaatikko/_Sanding-sand box_|Laatikko, joka sisältää hiekoitushiekkaa||[Hiekoitushiekkalaatikko](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekoituslaatikko.jpg?ssl=1&w=450)|
@@ -42,11 +42,11 @@ Varusteet **/** Equipments
 ||Mattoteline/_Carpet rack_|||[Mattoteline](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/mattoteline.jpg?ssl=1&w=450)|
 ||Opastaulu/_Guide sign_|||[Opastaulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/opastaulu.jpg?ssl=1&w=450)|
 ||Portti/_Gate_||||
-||Pumppu/_Pump_||||
+||Pumppu/_Pump_|||[Pumppu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/pumppu.jpg?ssl=1&w=450)|
 ||Puutarhakeinu/_Lawn swing_||||
 ||Pyöräteline/_Bicycle stand_|||[Pyöräteline](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/pyc3b6rc3a4teline.jpg?ssl=1&w=450)|
 ||Pyykinkuivausteline/_Clothes rack_|||||
-||Silta/_Bridge_||||
+||Silta/_Bridge_|||[Silta](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/silta.jpg?ssl=1&w=450)|
 ||Tarinataulu/_Story sign_|||[Tarinataulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tarinataulu1.png?ssl=1&w=450)|
 ||Tomutusteline/_Dust rack_||||
 ||Viljelylaatikko/_Cultivation box_||||
