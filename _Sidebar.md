@@ -1,6 +1,6 @@
 1. [About](home)
 1. [DB Installation](DB-Installation)
-1. [Tehokkuustestit](tehokkuus)
+1. [DB Performance](database-performance)
 1. Attributes
 * [Landuse](Landuse)
 * [MaintenanceClass](MaintenanceClass) 
