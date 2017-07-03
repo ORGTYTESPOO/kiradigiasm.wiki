@@ -30,7 +30,7 @@ Varusteet **/** Equipments
 ||Vesi/_Water_||||
 ||Vesiaiheet/_Water statues_|||[Vesiaihe](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/vesiaihe.jpg?ssl=1&w=450)|
 |Rakenteet/_Structures_|Aita/_Fence_|||[Aita](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/aita.jpg?ssl=1&w=450)|
-||Grilli/_Grill_||||
+||Grilli/_Grill_|||[Grilli](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/grilli.jpg?ssl=1&w=450)|
 ||Hiekoitushiekkalaatikko/_Sanding-sand box_|Laatikko, joka sisältää hiekoitushiekkaa||[Hiekoitushiekkalaatikko](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekoituslaatikko.jpg?ssl=1&w=450)|
 ||Ilmoitustaulu/_Notice board_|||[Ilmoitustaulu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/ilmoitustaulu.jpg?ssl=1&w=450)|
 ||Joulukuusen jalka/_Christmas tree's stand_||||
@@ -43,7 +43,7 @@ Varusteet **/** Equipments
 ||Opastaulu/_Guide sign_|||[Opastaulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/opastaulu.jpg?ssl=1&w=450)|
 ||Portti/_Gate_||||
 ||Pumppu/_Pump_|||[Pumppu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/pumppu.jpg?ssl=1&w=450)|
-||Puutarhakeinu/_Lawn swing_||||
+||Puutarhakeinu/_Lawn swing_|||[Puutarhakeinu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/img_4647.jpg?ssl=1&w=450)|
 ||Pyöräteline/_Bicycle stand_|||[Pyöräteline](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/pyc3b6rc3a4teline.jpg?ssl=1&w=450)|
 ||Pyykinkuivausteline/_Clothes rack_|||||
 ||Silta/_Bridge_|||[Silta](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/silta.jpg?ssl=1&w=450)|
