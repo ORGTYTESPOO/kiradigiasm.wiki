@@ -35,7 +35,7 @@ Varusteet **/** Equipments
 ||Ilmoitustaulu/_Notice board_|||[Ilmoitustaulu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/ilmoitustaulu.jpg?ssl=1&w=450)|
 ||Joulukuusen jalka/_Christmas tree's stand_||||
 ||Kaiteet/_Railings_|||[Kaiteet](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/kaiteet.jpg?ssl=1&w=450)|
-||Koirankieltomerkki/_Dog prohibition sign_|||[Koirankieltomerkki](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/koirankieltomerkki.jpg?ssl=1&w=450)|
+||Koirankieltomerkki/_Dog prohibition sign_|||[Koirankieltomerkki](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/20170703_112153.png?ssl=1&w=450)|
 ||Kukkalaatikko/_Flower box_|||[Kukkalaatikko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kukkalaatikko.jpg?ssl=1&w=450)|
 ||Kyltti/_Sign_||||
 ||Lipputanko/_Flagpole_|Lipputanko|Flagpole|[Lipputanko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/lipputanko.jpg?ssl=1&w=450)|
