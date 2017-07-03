@@ -39,7 +39,7 @@ _Landuse is an attribute that indicates particular area's functional class or ty
 | Puurekisteri/_Wood register_ ||||
 | Sähkölinja/_Power line_ |Sähköenergian siirto- ja jakeluverkko.||[Sähkölinja](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/sc3a4hkc3b6linja.jpg?ssl=1&w=450)|
 | Uimaranta/_Beach_ | Kaupungin ylläpitämä uimaranta kaupunkilaisten käyttöön. ||[Uimaranta](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/uimaranta1.jpg?ssl=1&w=450)|
-| Ulkoilualue/_Outdoor recreation area_ ||||
+| Ulkoilualue/_Outdoor recreation area_ |Ulkoiluun tarkoitettu alue|||
 | Ulkoilureitti/_Outdoor recreation route_ |Ulkoiluun tarkoitettu polku tai käytävä.||[Ulkoilureitti](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ulkoilureitti.jpg?ssl=1&w=450)|
 | Ulkoilusaari/_Outdoor recreation island_ ||||
 | Venesatama/_Marina_ |||[Venesatama](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/venesatama.jpg?ssl=1&w=450)|
