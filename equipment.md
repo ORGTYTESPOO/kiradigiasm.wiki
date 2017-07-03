@@ -6,20 +6,20 @@ Varusteet **/** Equipments
 
 |Varusteryhmä/_Equipment-group_|Varustelaji/_Equipment-type_|Selite|Description|Kuva/_Picture_|
 |---|---|---|---|---|
-|Jäte/_Waste_|Roska-astia/_Waste bin_|||[Roska-astia](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/roska-astia.jpg?ssl=1&w=450)|
-||Roskasäiliö/_Garbage can_|||[Roskasäiliö](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/roskasc3a4ilic3b6.jpg?ssl=1&w=450)|
-|Penkit ja pöydät/_Benches and tables_|Kalusteryhmä/Pöytäpenkki **/** Fitment group/Table-bench|Kalusteryhmä, joka sisältää pöydän ja penkin||[Kalusteryhmä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kalusteryhmc3a4.jpg?ssl=1&w=450)|
+|Jäte/_Waste_|Roska-astia/_Waste bin_|Roska-astia|Waste bin|[Roska-astia](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/roska-astia.jpg?ssl=1&w=450)|
+||Roskasäiliö/_Garbage can_|Tyypillisesti roska-astiaa isompi, maahanupotettu kiinteä säiliö.|Typically bigger than regular waste bin. Embedded to the ground.|[Roskasäiliö](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/roskasc3a4ilic3b6.jpg?ssl=1&w=450)|
+|Penkit ja pöydät/_Benches and tables_|Kalusteryhmä/Pöytäpenkki **/** Fitment group/Table-bench|Kalusteryhmä, joka sisältää pöydän ja penkin|Fitment group that includes table and bench|[Kalusteryhmä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kalusteryhmc3a4.jpg?ssl=1&w=450)|
 ||Penkki/_Bench_|Penkki|Bench|[Penkki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/penkki.jpg?ssl=1&w=450)|
 ||Pöytä/_Table_|Pöytä|Table|[Pöytä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/pc3b6ytc3a4.jpg?ssl=1&w=450)|
 |Leikkivälineet/_Toys_|Hiekkaleikit/Sand plays|Hiekkalaatikot|Sandpit|[Hiekkaleikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekkaleikit.jpg?ssl=1&w=450)|
-||Jousileikit/_Bow plays_|Leikkiväline, jonka liike perustuu siinä olevaan jouseen.||[Jousileikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/jousileikit.jpg?ssl=1&w=450)|
+||Jousileikit/_Bow plays_|Leikkiväline, jonka liike perustuu siinä olevaan jouseen.|A toy, which movement is based on a bow.|[Jousileikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/jousileikit.jpg?ssl=1&w=450)|
 ||Karusellit/_Carousels_|Karuselli|Carousel|[Karusellit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/karusellit.jpg?ssl=1&w=450)|
 ||Keinuleikit/_Swing plays_|Keinu|Swing|[Keinuleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/keinuleikit.jpg?ssl=1&w=450)|
-||Kiipeilyleikit/_Climbing plays_|Kiipeilytelineet ja muut kiipeilyyn tarkoitetut leikkivälineet||[Kiipeilyleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kiipeilyleikit.jpg?ssl=1&w=450)|
+||Kiipeilyleikit/_Climbing plays_|Kiipeilytelineet ja muut kiipeilyyn tarkoitetut leikkivälineet|Climbing frames and other toys that are made for climbing|[Kiipeilyleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kiipeilyleikit.jpg?ssl=1&w=450)|
 ||Leikkihahmot/_Characters_|||[Leikkihahmo](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkihahmo.jpg?ssl=1&w=450)|
-||Leikkimökit-ja katokset|Leikkimökki tai leikkipuistossa sijaitseva katos||[Leikkimökki](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkimc3b6kit-ja-katokset.jpg?ssl=1&w=450)|
-||Liukuleikit/_Slide plays_|Liukumäet||[Liukuleikki](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/liukuleikit.jpg?ssl=1&w=450)|
-||Yhdistelmäleikit/_Combination plays_|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki||[Yhdistelmäleikki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/yhdistelmc3a4leikki.jpg?ssl=1&w=450)|
+||Leikkimökit-ja katokset|Leikkimökki tai leikkipuistossa sijaitseva katos|Playhouse or other shelter in playground|[Leikkimökki](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkimc3b6kit-ja-katokset.jpg?ssl=1&w=450)|
+||Liukuleikit/_Slide plays_|Liukumäki|Slide|[Liukuleikki](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/liukuleikit.jpg?ssl=1&w=450)|
+||Yhdistelmäleikit/_Combination plays_|Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki|A toy, which combines multiple ways of playing, for example climbing and sliding.|[Yhdistelmäleikki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/yhdistelmc3a4leikki.jpg?ssl=1&w=450)|
 |Liikunta/_Exercise_|Huoltorakennus/Maintenance building||||
 ||Kuntoilu/_Fitness_|Kuntoiluun tarkoitettu väline||[Kuntoilu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/fallc3a5kerinkuntoilupaikka_palvelukartta_leikkipaikat_puistot_2014-089.jpg?ssl=1&w=450)|
 ||Palloilu/_Ball games_|Palloilulajeihin tarkoitetut liikuntavälineet.||[Palloilu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/palloilu.jpg?ssl=1&w=450)|
@@ -50,7 +50,7 @@ Varusteet **/** Equipments
 ||Tarinataulu/_Story sign_|Taulu, jossa on kerrottu alueeseen liittyvä (satu)tarina.||[Tarinataulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tarinataulu1.png?ssl=1&w=450)|
 ||Tomutusteline/_Dust rack_|Mattojen ja muiden tekstiilien tomutukseen ja tuuletukseen tarkoitettu teline.||[Tomutusteline](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/tomutusteline.jpg?ssl=1&w=450)|
 ||Viljelylaatikko/_Cultivation box_|Kasvien ym. kasvattamiseen tarkoitettu laatikko.|||
-||Portaat/_Stairway_|Portaat|Stairaway|[Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)|
+||Portaat/_Stairway_|Portaat|Stairway|[Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)|
 ||Laatikko/_Box_||||
 |Ympäristötaide/_Environmental art_|Ulkoveistokset/_Sculptures_|Ulkoveistos|Sculpture|[Ulkoveistos](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ulkoveistos.jpg?ssl=1&w=450)|
 |Melu/_Noise_|_Meluaita/Noise fence_|Tyypillisesti asutuksen läheisyydessä sijatiseva aita, joka vaimentaa ajoradalta tulevaa melua.|||
