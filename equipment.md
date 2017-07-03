@@ -23,7 +23,7 @@ Varusteet **/** Equipments
 |Liikunta/_Exercise_|Huoltorakennus/Maintenance building||||
 ||Kuntoilu/_Fitness_|Kuntoiluun tarkoitettu väline||[Kuntoilu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/fallc3a5kerinkuntoilupaikka_palvelukartta_leikkipaikat_puistot_2014-089.jpg?ssl=1&w=450)|
 ||Palloilu/_Ball games_|Palloilulajeihin tarkoitetut kuntoiluvälineet.||[Palloilu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/palloilu.jpg?ssl=1&w=450)|
-||Poijut/_Buoys_||||
+||Poijut/_Buoys_|Vettä imemättömästä materiaalista tehty, kelluva varuste, jossa on vähintään yksi kiinnityspiste. Voidaan käyttää esim. vesikulkuneuvojen kiinnittämiseen tai merkintätarkoituksiin.|||
 ||Portti/_Gates_||||
 ||Sähkö/_Electricity_||||
 ||Tasapainoilu/_Balancing_|Tasapainoa kehittävä liikuntaväline|||
