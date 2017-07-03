@@ -34,7 +34,7 @@ Varusteet **/** Equipments
 ||Hiekoitushiekkalaatikko/_Sanding-sand box_|Laatikko, joka sisältää hiekoitushiekkaa||[Hiekoitushiekkalaatikko](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekoituslaatikko.jpg?ssl=1&w=450)|
 ||Ilmoitustaulu/_Notice board_|||[Ilmoitustaulu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/ilmoitustaulu.jpg?ssl=1&w=450)|
 ||Joulukuusen jalka/_Christmas tree's stand_||||
-||Kaiteet/_Railings_||||
+||Kaiteet/_Railings_|||[Kaiteet](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/kaiteet.jpg?ssl=1&w=450)|
 ||Koirankieltomerkki/_Dog prohibition sign_|||[Koirankieltomerkki](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/koirankieltomerkki.jpg?ssl=1&w=450)|
 ||Kukkalaatikko/_Flower box_|||[Kukkalaatikko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kukkalaatikko.jpg?ssl=1&w=450)|
 ||Kyltti/_Sign_||||
@@ -48,7 +48,7 @@ Varusteet **/** Equipments
 ||Pyykinkuivausteline/_Clothes rack_|||||
 ||Silta/_Bridge_|||[Silta](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/silta.jpg?ssl=1&w=450)|
 ||Tarinataulu/_Story sign_|||[Tarinataulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tarinataulu1.png?ssl=1&w=450)|
-||Tomutusteline/_Dust rack_||||
+||Tomutusteline/_Dust rack_|||[Tomutusteline](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/tomutusteline.jpg?ssl=1&w=450)|
 ||Viljelylaatikko/_Cultivation box_||||
 ||Portaat/_Stairway_|||[Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)|
 ||Laatikko/_Box_||||
