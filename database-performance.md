@@ -1,12 +1,14 @@
-# Most common use cases (or user stories)
+# Most common use cases (or user stories)  
+
+|----| ----  | ----  |
 |Square metres of areas|reporting|once a night|
 |Updating equipment|operative|continuous - max. 500 assets/day|
-<li>|Inserting equipment|operative|continuous - max. 10 assets/day| </li>
-<li>|Deleting equipment|operative|continuous - max. 10 assets/day| </li>
-<li>| Calculating length of streets and pavements grouped by the surface material|reporting|once a night|</li>
-<li>Varustelistat. Kaikkien varusteiden sijainti, osoite, merkki ja malli. </li>
-<li>Puiden hoitotoimenpiteet. </li>
-</ul>
+|Inserting equipment|operative|continuous - max. 10 assets/day| 
+|Deleting equipment|operative|continuous - max. 10 assets/day| 
+| Calculating length of streets and pavements grouped by the surface material|reporting|once a night|
+|Varustelistat. Kaikkien varusteiden sijainti, osoite, merkki ja malli.|||
+|Puiden hoitotoimenpiteet.|||
+
   
 ## 1. Pinta-alaraportti 
 ### 1.1 Erilliset aluetaulut kaduille ja viheralueille
