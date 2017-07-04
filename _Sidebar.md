@@ -16,4 +16,4 @@
 * [RoadSurfaceMarking](RoadSurfaceMarking)
 * [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment)
 * [Vegetation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Vegetation)
-* [ParkPart](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ParkPart)
+* [InfraPart](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InfraPart)
