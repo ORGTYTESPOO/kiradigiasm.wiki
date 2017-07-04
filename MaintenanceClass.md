@@ -10,14 +10,14 @@ _MaintenanceClass indicates how asset is maintained. Each road- and green area b
 ***
 ### Katualueet/_Road areas_
 
-| Kunnossapitoluokka/_Maintenance class_ | Selite  | Description |
-|-----|----|----|
-| Luokka I/_Class I_ |Ajorata|Roadway|
-| Luokka II/_Class II_ |Ajorata|Roadway|
-| Luokka III/_Class III_ |Ajorata|Roadway|
-| Luokka A/_Class A_ |Kevyt liikenne|Lane for vulnerable road users|
-| Luokka B/_Class B_ |Kevyt liikenne|Lane for vulnerable road users|
-| Ei hoidossa/_Not in maintenance_ |||
+|Kunnossapitoluokka|Maintenance class|Selite|Description|
+|-----|----|----|---|
+|Luokka I|Class I|Ajorata|Roadway|
+|Luokka II|Class II|Ajorata|Roadway|
+|Luokka III|Class III|Ajorata|Roadway|
+|Luokka A|Class A|Kevyt liikenne|Lane for vulnerable road users|
+|Luokka B|Class B|Kevyt liikenne|Lane for vulnerable road users|
+|Ei hoidossa|Not in maintenance_ |||
 ***
 ### Viheralueet/_Green areas_
 
