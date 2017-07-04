@@ -6,6 +6,7 @@
 |Inserting equipment|operative|instantly | max. 10 assets/day| 
 |Deleting equipment|operative|instantly | max. 10 assets/day| 
 |Calculating length of streets and pavements grouped by the surface material|reporting|once a night|2000-60 000 assets|
+|Playground Equipment lists grouped by location, address, model | reporting | once a night | max. 50 assets|
 |Equipment lists grouped by location, address, model | reporting | once a night | ca. 10 000 - 30 000 assets|
 |Inserting surface layers|operative|instantly|?|
 |Inserting collected data mass of traffic signs | once | ? assets|
