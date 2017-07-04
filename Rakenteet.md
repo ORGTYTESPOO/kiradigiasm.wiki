@@ -2,6 +2,8 @@
 
 * Aita / _Fence_
   * Rakenne, jota käytetään alueiden rajaukseen
+![Aita](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/aita.jpg?ssl=1&w=450)
+
 
 * Grilli /_Grill_
 
