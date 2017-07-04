@@ -1,0 +1,5 @@
+Liikennealue
+
+Viheralue
+
+Erityisalue
