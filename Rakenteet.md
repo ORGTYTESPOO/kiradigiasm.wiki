@@ -69,9 +69,12 @@
 
 * Pyöräteline / _Bicycle stand_
   * Teline, johon voi jättää polkupyörät parkkiin. Useimmiten telin on tehty siten, että polkupyörät on helppo lukita kiinni siihen.
+![Pyöräteline](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/pyc3b6rc3a4teline.jpg?ssl=1&w=450)
+
 
 * Pyykinkuivausteline / _Clothes rack_
   * Pyykkien kuivaamiseen tarkoitettu teline.
+
 
 * Silta / _Bridge_
   * Kaupunkirakenteessa oleva silta.
