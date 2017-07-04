@@ -38,7 +38,7 @@
 
 
 * Kyltti / _Sign_
-  * Kyltti
+  * Kyltissä esitetään huomioita esimerkiksi alueesta.
 ![Kyltti](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/20170703_113114.png?ssl=1&w=450)
 
 
