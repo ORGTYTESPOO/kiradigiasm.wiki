@@ -12,4 +12,4 @@ Varusteet **/** Equipments
 |[Liikunta](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liikunta)|Exercise|[Liikunta](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/fallc3a5kerinkuntoilupaikka_palvelukartta_leikkipaikat_puistot_2014-089.jpg?ssl=1&w=450)|
 |[Rakenteet](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Rakenteet)|Structures|[Rakenne](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)|
 |[Ympäristötaide](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ymp%C3%A4rist%C3%B6taide)|Environmental art|[Ympäristötaide](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ulkoveistos.jpg?ssl=1&w=450)|
-|Melu|Noise||
+|[Melu](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Melu)|Noise||
