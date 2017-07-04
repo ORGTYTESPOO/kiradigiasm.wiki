@@ -20,6 +20,7 @@
   * [Leikkivälineet](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkiv%C3%A4lineet)
   * [Liikunta](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liikunta)
   * [Rakenteet](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Rakenteet)
-  * [Ympäristötaide](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ymp%C3%A4rist%C3%B6taide) 
+  * [Ympäristötaide](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ymp%C3%A4rist%C3%B6taide)
+  * [Melu](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Melu) 
 * [Vegetation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Vegetation)
 * [InfraPart](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InfraPart)
