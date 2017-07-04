@@ -1,0 +1,2 @@
+* Osoitetaan paikka, jota ennen ajoneuvo on liikennemerkin tai liikennevalon mukaisesti pysäytettävä.
+* Indicates the spot where vehicle needs to stop. The stop lines are located before traffic lights or stop signs.
