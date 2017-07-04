@@ -15,7 +15,7 @@
 * [Trafficcalming](Trafficcalming)
 * [RoadSurfaceMarking](RoadSurfaceMarking)
 * [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment)
-  * [Jäte]()
+  * [Jäte](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te)
   * [Jäte]()
   * [Jäte]()
   * [Jäte]()
