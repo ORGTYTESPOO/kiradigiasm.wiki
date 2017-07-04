@@ -59,7 +59,7 @@
 * Portti / _Gate_
 
 * Pumppu / _Pump_
-  * Pumppu
+  * Esimerkiksi vesipumppu
 ![Pumppu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/pumppu.jpg?ssl=1&w=450)
 
 *Puutarhakeinu / _Lawn swing_
