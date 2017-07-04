@@ -5,7 +5,6 @@
 * Kuntoilu / _Fitness_ 
   * Kuntoiluun tarkoitettu väline.
   * _An equipment for fitness training._
-
 ![Kuntoilu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/fallc3a5kerinkuntoilupaikka_palvelukartta_leikkipaikat_puistot_2014-089.jpg?ssl=1&w=450)
 
 * Palloilu / _Ball Games_
