@@ -74,13 +74,20 @@
 
 * Tarinataulu / _Story sign_
   * Taulu, jossa on kerrottu alueeseen liittyvä (satu)tarina.
+![Tarinataulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tarinataulu1.png?ssl=1&w=450)
+
 
 * Tomutusteline / _Dust rack_
   * Mattojen ja muiden tekstiilien tomutukseen ja tuuletukseen tarkoitettu teline.
+![Tomutusteline](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/tomutusteline.jpg?ssl=1&w=450)
+
 
 * Viljelylaatikko / _Cultivation box_
   * Kasvien ym. kasvattamiseen tarkoitettu laatikko.
 
 * Portaat / _Stairway_
+  * Kaupunkirakenteessa oleva porrasrakenne.
+![Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)
+
 
 * Laatikko / _Box_
