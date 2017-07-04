@@ -1,5 +1,5 @@
-Liikennealue
+* Liikennealue
 
-Viheralue
+* Viheralue
 
-Erityisalue
+* Erityisalue
