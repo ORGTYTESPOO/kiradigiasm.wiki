@@ -1,4 +1,4 @@
-##Varustelaji
+## Varustelaji
 
 Kalusteryhmä / _Fitmentgroup_
 * Kalusteryhmä, joka sisältää pöydän ja penkin.
