@@ -17,7 +17,7 @@
 * [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment)
   * [Jäte](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te)
   * [Penkit ja pöydät](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t)
-  * [Leikkivälineet]
+  * [Leikkivälineet](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkiv%C3%A4lineet)
   * [Liikunta](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liikunta)
   * [Rakenteet](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Rakenteet)
   * [Jäte]() 
