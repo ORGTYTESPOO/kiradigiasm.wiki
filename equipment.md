@@ -8,7 +8,7 @@ Varusteet **/** Equipments
 |---|---|---|
 |Jäte|Waste|[Roska-astia](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/roska-astia.jpg?ssl=1&w=450)|
 |Penkit ja pöydät|Benches and tables|[Kalusteryhmä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kalusteryhmc3a4.jpg?ssl=1&w=450)|
-|Leikkivälineet|Toys||[Leikkiväline](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/yhdistelmc3a4leikki.jpg?ssl=1&w=450)|
+|Leikkivälineet|Toys|[Leikkiväline](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/yhdistelmc3a4leikki.jpg?ssl=1&w=450)|
 |Liikunta|Exercise|[Liikunta](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/fallc3a5kerinkuntoilupaikka_palvelukartta_leikkipaikat_puistot_2014-089.jpg?ssl=1&w=450)|
 |Rakenteet|Structures|[Rakenne](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)|
 |Ympäristötaide|Environmental art|[Ympäristötaide](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ulkoveistos.jpg?ssl=1&w=450)|
