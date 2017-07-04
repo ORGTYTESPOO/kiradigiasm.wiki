@@ -22,26 +22,45 @@
 * Joulukuusen jalka / _Christmas tree's stand_
 
 * Kaiteet / _Railings_
+  * Kaide
+![Kaiteet](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/kaiteet.jpg?ssl=1&w=450)
+
 
 * Koirankieltomerkki / Dog prohibition sign_
   * Kieltää koirien ulkoiluttamisen alueella.
   * Prohibits to take dags for walk in the area.
+![Koirankieltomerkki](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/20170703_112153.png?ssl=1&w=450)
+
 
 * Kukkalaatikko / _Flower box_
+  * Kukkaistutuksiin tarkoitettu ruukku tai laatikko
+![Kukkalaatikko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kukkalaatikko.jpg?ssl=1&w=450)
+
 
 * Kyltti / _Sign_
+  * Kyltti
+![Kyltti](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/20170703_113114.png?ssl=1&w=450)
+
 
 * Lipputanko / _Flagpole_
+  * Lipputanko
+![Lipputanko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/lipputanko.jpg?ssl=1&w=450)
+
 
 * Mattoteline / _Carpet rack_
   * Mattoteline mattojen tamppaukseen.
   * _A carpet rack for beating of carpets._
+![Mattoteline](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/mattoteline.jpg?ssl=1&w=450)
 
 * Opastaulu / _Guide sign_
+  * Opastetaulu
+![Opastaulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/opastaulu.jpg?ssl=1&w=450)
 
 * Portti / _Gate_
 
 * Pumppu / _Pump_
+  * Pumppu
+![Pumppu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/pumppu.jpg?ssl=1&w=450)
 
 *Puutarhakeinu / _Lawn swing_
 
