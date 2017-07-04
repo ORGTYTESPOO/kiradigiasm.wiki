@@ -2,7 +2,7 @@
 1. [DB Installation](DB-Installation)
 1. [DB Performance](database-performance)
 1. Attributes
-* [Landuse](landuse new)
+* [Landuse](landuse(new))
 * [MaintenanceClass](MaintenanceClass) 
 * [WinterMaintenance](WinterMaintenance) 
 * [Owner](Owner)
