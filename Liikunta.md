@@ -11,6 +11,7 @@
 * Palloilu / _Ball Games_
   * Palloilulajeihin tarkoitettu liikuntaväline. Esimerkiksi koripallo tai jalkapallo.
   * _An equipment for ball games._
+![Palloilu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/palloilu.jpg?ssl=1&w=450)
 
 * Poijut / _Buoys_
   * Vettä imemättömästä materiaalista tehty, kelluva varuste, jossa on vähintään yksi kiinnityspiste. Voidaan käyttää esim. vesikulkuneuvojen kiinnittämiseen tai merkintätarkoituksiin.
