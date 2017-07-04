@@ -1,4 +1,4 @@
-* Osoitetaan ryhmittymistä varten, mihin suuntaan ajokaistaa käyttävä ajoneuvo saa risteyksestä poistua.
+* Ajokaistanuolella osoitetaan ryhmittymistä varten, mihin suuntaan ajokaistaa käyttävä ajoneuvo saa risteyksestä poistua. 1-kärkinen ajokaistanuoli osoittaa, että kaistalla saa jatkaa vain nuolen osoittamaan suuntaan.
 
 * Points out how to get into the correct lane. The arrow shows where the vehicle is allowed to drive from particular lane.
 
