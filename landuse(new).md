@@ -1,0 +1,10 @@
+_Landuse is an attribute that indicates particular area's functional class or type of usage._
+
+## Tyypilliset arvot/_Common Values_
+
+***
+### Katualueet/_Road areas_
+
+| Luokka | Class |  Kuva/Picture  |
+| ---- | ---- | ---- |
+| [Pääväylä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/P%C3%A4%C3%A4v%C3%A4yl%C3%A4) | [Major road](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/P%C3%A4%C3%A4v%C3%A4yl%C3%A4) | [Pääväylä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/pc3a4c3a4vc3a4ylc3a4.jpg?ssl=1&w=450) |
