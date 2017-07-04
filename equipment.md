@@ -7,7 +7,7 @@ Varusteet **/** Equipments
 |Varusteryhmä|Equipment-group|Kuva/_Picture_|
 |---|---|---|
 |[Jäte](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te)|Waste|[Roska-astia](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/roska-astia.jpg?ssl=1&w=450)|
-|Penkit ja pöydät|Benches and tables|[Kalusteryhmä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kalusteryhmc3a4.jpg?ssl=1&w=450)|
+|[Penkit ja pöydät](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t)|Benches and tables|[Kalusteryhmä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kalusteryhmc3a4.jpg?ssl=1&w=450)|
 |Leikkivälineet|Toys|[Leikkiväline](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/yhdistelmc3a4leikki.jpg?ssl=1&w=450)|
 |Liikunta|Exercise|[Liikunta](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/fallc3a5kerinkuntoilupaikka_palvelukartta_leikkipaikat_puistot_2014-089.jpg?ssl=1&w=450)|
 |Rakenteet|Structures|[Rakenne](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)|
