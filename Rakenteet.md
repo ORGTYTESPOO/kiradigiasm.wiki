@@ -71,9 +71,11 @@
   * Pyykkien kuivaamiseen tarkoitettu teline.
 
 * Silta / _Bridge_
+  * Kaupunkirakenteessa oleva silta.
+![Silta](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/silta.jpg?ssl=1&w=450)
 
 * Tarinataulu / _Story sign_
-  * Taulu, jossa on kerrottu alueeseen liittyvä (satu)tarina.
+  * Taulu, jossa on kerrottu leikkipuistoon liittyvä (satu)tarina.
 ![Tarinataulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tarinataulu1.png?ssl=1&w=450)
 
 
