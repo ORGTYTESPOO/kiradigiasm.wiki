@@ -1,6 +1,6 @@
 ## Varustelaji
 
-*Roska-astia / _Wastebin_
+* Roska-astia / _Wastebin_
   * Roska-astia
   * _Wastebin_
 
