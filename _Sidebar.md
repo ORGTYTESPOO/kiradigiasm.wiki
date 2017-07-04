@@ -18,7 +18,7 @@
   * [Jäte](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te)
   * [Penkit ja pöydät](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t)
   * [Jäte]()
-  * [Jäte]()
+  * [Liikunta](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liikunta)
   * [Jäte]()
   * [Jäte]() 
 * [Vegetation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Vegetation)
