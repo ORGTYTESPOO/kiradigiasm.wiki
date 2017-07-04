@@ -63,7 +63,9 @@
 
 ![Pumppu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/pumppu.jpg?ssl=1&w=450)
 
-*Puutarhakeinu / _Lawn swing_
+* Puutarhakeinu / _Lawn swing_
+  * Puutarhakeinuja sijaitsee esimerkiksi puistoissa tai asukaspuistoissa.
+![Puutarhakeinu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/img_4647.jpg?ssl=1&w=450)
 
 * Pyöräteline / _Bicycle stand_
   * Teline, johon voi jättää polkupyörät parkkiin. Useimmiten telin on tehty siten, että polkupyörät on helppo lukita kiinni siihen.
