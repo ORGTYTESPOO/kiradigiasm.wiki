@@ -6,10 +6,14 @@
 
 
 * Grilli /_Grill_
+  * Asukkaiden käytössä oleva grilli.
+![Grilli](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/20170703_122856.png?ssl=1&w=450)
+
 
 * Hiekoitushiekkalaatikko / _Sanding-sand box_
   * Laatikko, joka sisältää hiekoitushiekkaa.
   * _A box that contains sanding-sand._
+![Hiekoitushiekkalaatikko](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekoituslaatikko.jpg?ssl=1&w=450)
 
 * Ilmoitustaulu / _Notice board_
 
