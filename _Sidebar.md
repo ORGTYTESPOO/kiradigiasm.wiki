@@ -26,6 +26,7 @@
   * [PP-/JK symboli](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PP--JK-symboli)
   * [Pysäköintiviiva](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pys%C3%A4k%C3%B6intiviiva)
   * [Pysäytysviiva](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pys%C3%A4ytysviiva)
+  * [Pyörätie/Jalkakäytävä erotusviiva](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Py%C3%B6r%C3%A4tie---Jalkak%C3%A4yt%C3%A4v%C3%A4-erotusviiva)
   * [Reunaviiva](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Reunaviiva)
   * [Risteysruudukko](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Risteysruudukko)
   * [Ruutumerkintä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ruutumerkint%C3%A4)
