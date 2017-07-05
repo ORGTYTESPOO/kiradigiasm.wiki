@@ -1,4 +1,4 @@
-## Selite/_Description_
+## Yhdistetty pyörätie ja jalkakäytävä / Connected cycling road and sidewalk
 
 Yhdistetty pyörätie ja jalkakäytävä on kevyen liikenteen väylä, jossa on sallittua liikkua jalan tai pyörällä, joskus myös mopolla.
 
