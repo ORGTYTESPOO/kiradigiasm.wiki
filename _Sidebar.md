@@ -3,6 +3,7 @@
 1. [DB Performance](database-performance)
 1. Attributes
 * [Landuse](landuse)
+  * [Pääväylä](Pääväylä)
 * [MaintenanceClass](MaintenanceClass)
 * [WinterMaintenance](WinterMaintenance) 
 * [Owner](Owner)
