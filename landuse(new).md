@@ -28,13 +28,13 @@ _Landuse is an attribute that indicates particular area's functional class or ty
 | Luokka | Class |  Kuva/Picture  |
 | ---- | ---- | ---- |
 | [Asukaspuisto](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Asukaspuisto) | [Residents' park](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Asukaspuisto) | ![Asukaspuisto](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/asukaspuisto.jpg?ssl=1&w=450) | 
-||||
-||||
-||||
-||||
-||||
-||||
-||||
+| [Kenttä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kentt%C3%A4) | [Field](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kentt%C3%A4) | ![Kenttä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kenttc3a4.jpg?ssl=1&w=450) |
+| [Kuntoilupaikka](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kuntoilupaikka) | [Exercise area](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kuntoilupaikka) | ![Kuntoilupaikka](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kirstinkenttc3a4_palvelukartta_2014-040.jpg?ssl=1&w=450) |
+| [Käytävä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%A4yt%C3%A4v%C3%A4) | [Corridor](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%A4yt%C3%A4v%C3%A4) | ![Käytävä](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kc3a4ytc3a4vc3a4.jpg?ssl=1&w=450) |
+| [Leikkipaikka](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkipaikka) | [Playground](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkipaikka) | ![Leikkipaikka](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/palttinapuistonleikkipaikka_dsc00394-1.jpg?ssl=1&w=450) |
+| [Matonpesupaikka](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Matonpesupaikka) | [Carpet-washing area](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Matonpesupaikka) | ![Matonpesupaikka](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/espoonlahdenmatonpesupaikka1.jpg?ssl=1&w=450) |
+| [Portaat](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/espoonlahdenmatonpesupaikka1.jpg?ssl=1&w=450) | [Stairway](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/espoonlahdenmatonpesupaikka1.jpg?ssl=1&w=450) | ![Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450) |
+| [Pulkkamäki](Pulkkamäki) |||
 ||||
 ||||
 ||||
