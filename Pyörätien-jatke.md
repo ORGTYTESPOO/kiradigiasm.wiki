@@ -1,0 +1,2 @@
+* Osoittaa tien osaa, joka on tarkoitettu pyöräilijöiden ajoradan ylittämiseen. Merkitään kahdella valkoisella katkoviivalla.
+* Points out the part of the road that bicyclist can use when they are crossing the road. It is marked be two dashed white lines.
