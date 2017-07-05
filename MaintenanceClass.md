@@ -8,7 +8,7 @@ _MaintenanceClass indicates how asset is maintained. Each road- and green area b
 
 ## Tyypilliset arvot/_Common values_
 ***
-### Katualueet/_Road areas_
+### Katualueiden kunnossapitoluokat /_Road areas_
 
 |Kunnossapitoluokka|Maintenance class|Selite|Description|
 |-----|----|----|---|
@@ -19,7 +19,7 @@ _MaintenanceClass indicates how asset is maintained. Each road- and green area b
 |Luokka B|Class B|Kevyt liikenne|Lane for vulnerable road users|
 |Ei hoidossa|Not in maintenance_ |||
 ***
-### Viheralueet/_Green areas_
+### Viheralueiden kunnossapitoluokat /_Green areas_
 
 |Hoitoluokka|Maintenance class|Kuva|
 | ----  | ----  | -- |
