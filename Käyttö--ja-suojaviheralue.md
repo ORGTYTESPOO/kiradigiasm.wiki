@@ -1,0 +1,2 @@
+## Käyttö- ja suojaviheralue
+* Usein asutuksen läheisyydessä, liittää rakennetun alueen rakentamattomaan ympäristöön. Kasvillisuus pääosin luonnonkasvillisuutta, jota on täydennetty istutuksilla ja niittymäisillä nurmialueilla. Rakenteita on niukasti. Aluetta käytetään ulkoiluun, oleskeluun ja liikuntaan. Alueella on puistomainen ilme.
