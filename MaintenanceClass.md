@@ -24,17 +24,16 @@ _MaintenanceClass indicates how asset is maintained. Each road- and green area b
 |Hoitoluokka|Maintenance class|Kuva|
 | ----  | ----  | -- |
 |Hoidon ulkopuolella oleva alue|||
-|Edustusviheralue|||
-|Käyttöviheralue||![Käyttöviheralue](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/alberganesplanadinpuisto_palvelukartta_leikkipaikat_puistot_2014-039.jpg?ssl=1&w=450)|
-|Käyttö- ja suojaviheralue|||
-|Maisemapelto|||
-|Maisemaniitty- ja laidunalue|||
-|Maisema-aukea ja näkymä|||
-|Arvoniitty||![Arvoniitty](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4662.jpg?ssl=1&w=450)|
-|Lähimetsä||![Lähimetsä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kurkijoenpuisto_palvelukartta1_2014-003.jpg?ssl=1&w=450)|
-|Ulkoilu- ja virkistysmetsä||![Ulkoilu-ja virkistysmetsä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/espoonkeskuspuisto_palvelukartta-4.jpg?ssl=1&w=450)|
-|Suojametsä|||
-|Arvometsä|||
-|Erityisalue|||
+|[Edustusviheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Edustusviheralue)|||
+|[Käyttöviheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%A4ytt%C3%B6viheralue)||![Käyttöviheralue](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/alberganesplanadinpuisto_palvelukartta_leikkipaikat_puistot_2014-039.jpg?ssl=1&w=450)|
+|[Käyttö- ja suojaviheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%A4ytt%C3%B6--ja-suojaviheralue)|||
+|[Maisemaniitty- ja laidunalue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Maisemaniitty--ja-laidunalue)|||
+|[Maisema-aukea ja näkymä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Maisema-aukea-ja-n%C3%A4kym%C3%A4)|||
+|[Arvoniitty](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Arvoniitty)||![Arvoniitty](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4662.jpg?ssl=1&w=450)|
+|[Lähimetsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/L%C3%A4himets%C3%A4)||![Lähimetsä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kurkijoenpuisto_palvelukartta1_2014-003.jpg?ssl=1&w=450)|
+|[Ulkoilu- ja virkistysmetsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilu--ja-virkistysmets%C3%A4)||![Ulkoilu-ja virkistysmetsä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/espoonkeskuspuisto_palvelukartta-4.jpg?ssl=1&w=450)|
+|[Suojametsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Suojamets%C3%A4)|||
+|[Arvometsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Arvomets%C3%A4)|||
+|[Erityisalue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Erityisalue)|||
 |Ei kunnossapidossa|||
 |Vuokrattu|||
