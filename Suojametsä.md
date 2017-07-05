@@ -1,0 +1,2 @@
+## Suojametsä
+* Sijaitsevat pääväylien, teollisuusalueiden ja vesistöjen reuna-alueilla. Alueet toimivat suojavyöhykkeenä lieventäen melu-, pöly-, tuuli- ja saastehaittoja. Virkistyskäyttö on vähäistä ja alueella ei ole ulkoiluun tarkoitettuja rakenteita tai varusteita. Alueen halki voi johtaa polku tai kevyen liikenteen väylä. Hoidon tavoitteena on kasvillisuuden monikerroksisuuden, peittävyyden ja suojavaikutusten ylläpitäminen.	
