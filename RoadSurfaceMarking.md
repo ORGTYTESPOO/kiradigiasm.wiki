@@ -6,8 +6,8 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 ### Tyypilliset arvot/Common values
 
 ***
-|Arvo|Value|Kuva|
-| ---| ---| --- |
+|Arvo|Value|---|Kuva|
+| ---| ---| ---|---|
 |Ajokaistanuoli 1-kärkinen (h=5,0m)|One headed lane arrow|![Ajokaistanuoli 1-kärkinen](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/1kc3a4rknuoli.jpg?ssl=1&w=450)|
 |Ajokaistanuoli 2-kärkinen (h=5,0m)|Two headed lane arrow|Ajokaistaa käyttävä saa poistua risteyksestä kahteen eri suuntaan.|The vehicle is allowed to drive to two different directions from the lane.|![Ajokaistanuoli 2-kärkinen](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/2kc3a4rknuoli.jpg?ssl=1&w=450)|
 |Ajokaistanuoli 3-kärkinen (h=5,0m)|Three headed lane arrow|Ajokaistaa käyttävä saa poistua risteyksestä kolmeen eri suuntaan. |The vehicle is allowed to drive to three different directions from the lane.||
