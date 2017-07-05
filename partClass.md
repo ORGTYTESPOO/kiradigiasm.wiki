@@ -14,6 +14,6 @@ _PartClass tells the class where road- or greenarea belongs to._
 ***
 |Viheralue|Green area|Kuva|
 |---|---|---|
-|Kiinteistön piha|Yard of property|![Kiinteistönpiha](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kiinteistc3b6npiha.jpg?ssl=1&w=450)|
+|[Kiinteistönpiha](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kiinteist%C3%B6n-piha)|[Yard of property](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kiinteist%C3%B6n-piha)|![Kiinteistönpiha](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kiinteistc3b6npiha.jpg?ssl=1&w=450)|
 |Liikennevihreä|Traffic green|![Liikennevihreä](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/liikennevihrec3a4.jpg?ssl=1&w=450)|
 |Puisto|Park|![Puisto](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/marketanpuisto_palvelukartta1_2014-020-1.jpg?ssl=1&w=450)|
