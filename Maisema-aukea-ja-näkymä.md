@@ -1,0 +1,2 @@
+## Maisema-aukea ja näkymä
+* Avoimia tai puoliavoimia viheralueita esim. Taajaman tuloväylien, teiden ja muiden väylien varrella. Luokkaan kuuluvat myös luonnonniityt, rantaniityt ja ruovikoit, joiden hoito on pelkkää ajoittaista vesakon poistoa.
