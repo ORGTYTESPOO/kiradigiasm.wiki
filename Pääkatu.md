@@ -1,4 +1,4 @@
-## Selite/Description
+## Pääkatu / Main street
 
 Pääkatu palvelee pääasiassa alueen sisäistä yhdysliikennettä. Pääkadulla voi olla myös kauko-, kauttakulku- ja sisääntuloliikennettä.
 
