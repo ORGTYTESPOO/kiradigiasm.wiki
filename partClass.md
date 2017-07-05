@@ -1,6 +1,7 @@
 ### Selite/_Description_
 ***
 PartClass kertoo mihin luokkaan puisto- tai katualue kuuluu.
+
 PartClass tells the class where road- or greenarea belongs to.
 
 ### Tyypilliset arvot / Common values
