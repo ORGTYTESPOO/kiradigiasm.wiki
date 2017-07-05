@@ -8,8 +8,8 @@ _PartClass tells the class where road- or greenarea belongs to._
 ***
 |Katualue|Road area|Kuva|
 |---|---|---|
-|Ajorata|Roadway|![Ajorata](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ajorata.jpg?ssl=1&w=450)|
-|Kevyt liikenne|Lane for vulnerable road users|![Kevytliikenne](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kevytliikenne1.jpg?ssl=1&w=450)|
+|[Ajorata](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ajorata)|[Roadway](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ajorata)|![Ajorata](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ajorata.jpg?ssl=1&w=450)|
+|[Kevyt liikenne](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kevyt-liikenne)|[Lane for vulnerable road users](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kevyt-liikenne)|![Kevytliikenne](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kevytliikenne1.jpg?ssl=1&w=450)|
 
 ***
 |Viheralue|Green area|Kuva|
