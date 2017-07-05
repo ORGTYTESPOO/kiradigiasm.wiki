@@ -6,29 +6,29 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 ### Tyypilliset arvot/Common values
 
 ***
-|Arvo|Value|---|Kuva|
-| ---| ---| ---|---|
+|Merkintä|Value|Kuva|
+| ---| ---|---|
 |Ajokaistanuoli 1-kärkinen (h=5,0m)|One headed lane arrow|![Ajokaistanuoli 1-kärkinen](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/1kc3a4rknuoli.jpg?ssl=1&w=450)|
-|Ajokaistanuoli 2-kärkinen (h=5,0m)|Two headed lane arrow|Ajokaistaa käyttävä saa poistua risteyksestä kahteen eri suuntaan.|The vehicle is allowed to drive to two different directions from the lane.|![Ajokaistanuoli 2-kärkinen](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/2kc3a4rknuoli.jpg?ssl=1&w=450)|
-|Ajokaistanuoli 3-kärkinen (h=5,0m)|Three headed lane arrow|Ajokaistaa käyttävä saa poistua risteyksestä kolmeen eri suuntaan. |The vehicle is allowed to drive to three different directions from the lane.||
-|Herätejyrsintä|Rumble strip|Keski- ja reunaviivoja voidaan tehostaa tärinää ja ääntä synnyttävillä jyrsinnöillä. |Center- and edge lines can be intensified by rumble strips which alert drivers from driving out of road by noise and tremor. ||
-|Heräteraita, valkoinen|Rumble strip line, white|Kapeat viivat poikittain ajosuuntaan nähden ilmoittavat kohdista, joissa tulee noudattaa erityistä varovaisuutta. Raidat sijoitetaan sopivan etäisyyden päähän toisistaan.|Narrow lines that are painted crosswise to driving direction. Points out the spots where driver needs to be extra-careful.||
-|INVA -merkintä (h=1,0 m)|Disabled parking marking|Invalidin ajoneuvolle tarkoitetun pysäköintipaikan merkintä. Tehostetaan paikan havaittavuutta, merkintä sijoitetaan niin, että se on ajosuunnasta luettavissa. |Points out the parking lot for disabled persons. The marking is located on the spot where it is easily noticed from travelling direction.||
-|Keski-, kaista- ja sulkuviiva, valkoinen (10-20cm)|Center-, lane- and barrier line, white (10-20cm)|Keskiviiva on valkoinen katkoviiva, joka erottaa samalla ajoradalla vastakkaiset liikennesuunnat toisistaan. Kaistaviiva on katkoviiva, joka erottaa samansuuntaiselle liikenteelle tarkoitetut ajokaistat toisistaan. Sulkuviiva on yhtenäinen ajokaistojen välissä oleva viiva. Ajoneuvo ei saa ylittää ajosuunnalleen tarkoitettua sulkuviivaa eikä ajaa sen päällä.|Center line is dashed white line that separates opposite driving directions from each other. Barrier line is a solid line between the lanes. Vehicles are not allowed to cross the barrier line nor drive on it.|[Keskiviiva](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4452.jpg?ssl=1&w=450)|
-|Nopeusrajoitus (h=1,6 m)|Speed limit|Voidaan tehostaa liikennemerkillä osoitettua nopeusrajoitusta. Merkintä tehdään ajokaistan keskelle ja sitä ei käytetä yli 60 km/h nopeuksissa.|Speed limit road markings can be used to enhance the effect of speed limit traffic signs. The marking is painted in the middle of road and it is not used when the speed limit is more than 60 km/h.|![Nopeusrajoitus](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/nopeusrajoitus.jpg?ssl=1&w=450)|
-|Pieni nuoli (Bussikaista)|Small arrow (Bus lane)|Linja-autolle sallittua ajosuuntaa osoittava merkintä. |The marking that points out the lane for buses.||
-|PP-/JK symboli|Bicycle- and walking road symbol|Polkupyörä- / jalankulkuliikenteelle tarkoitettua tienosaa osoittavat merkinnät.|The markings that indicates the road parts for vulnerable road users (bicyclists and walkers)||
-|Pysäköintiviiva (lev. 0,1 m)|Parking line (width 0,1m)|Yhtenäinen valkoinen viiva, jolla osoitetaan pysäköintialue sekä ajoneuvon sijoitus alueen sisällä.|Solid white line that points out the parking area and where the car should be parked inside it.||
-|Pysäytysviiva|Stop line|Osoitetaan paikka, jota ennen ajoneuvo on liikennemerkin tai liikennevalon mukaisesti pysäytettävä.|Indicates the spot where vehicle needs to stop. The stop lines are located before traffic lights or stop signs.||
-|Pyörätie/Jalkakäytävä, valkoinen erotusviiva|Bicycle lane/Sidewalk, white separation line|Pyöräilijöille ja jalankulkijoille tarkoitetut kadunosat erotetaan yhtenäisellä valkoisella viivalla.|The solid white line that separates road parts for walkers and bicyclists from each other. ||
-|Pyörätien jatke|Bicycle lane's extension|Osoittaa tien osaa, joka on tarkoitettu pyöräilijöiden ajoradan ylittämiseen. Merkitään kahdella valkoisella katkoviivalla.|Points out the part of the road that bicyclist can use when they are crossing the road. It is marked be two dashed white lines. |[Pyörätien jatke](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4450.jpg?ssl=1&w=450)|
-|Reunaviiva, valkoinen (lev. 0,1 m)|Edge line, white (width 0,1m)|Yhtenäinen viiva, joka osoittaa ajoradan reunan. |Solid line that indicates the edge or roadway||
-|Risteysruudukko, valkoinen (lev. 0,1 m)|Box junction, white (width 0,1m)|Merkintä osoittaa alueen, jolla pysähtynyt ajoneuvo häiritsee risteävän tien liikennettä. |Box junction indicates the area where parked vehicle disturbs traffic.||
-|Ruutumerkintä, (Töyssymerkintä)|Square marking, (Bump marking)|Töyssy tai korotettu suojatie merkitään valkoisella ruutumerkinnällä, jotta havaittavuus on parempi. Merkintä tehdään viisteen mittaiseksi ja se voidaan sijoittaa myös välittömästi viisteen eteen. |Bump or heightened pedestrian crossing is marked by white square marking, so it is more visible. The marking is as long as bump's or heightened area's bevel and it can also be located just in front of the bevel.||
-| Sulku- ja varoitusviiva, keltainen/Barrier- and warning line, yellow | Sulkuviiva on keltainen silloin, kun se erottaa vastakkaiset liikennesuunnat toisistaan. Ajoneuvot eivät saa ylittää sitä tai ajaa sen päällä |Barrier line is yellow in cases where it separates the opposite driving directions from each other. The vehicles are not allowed to cross it or drive on it.||
-| Sulkualue, keltainen/Block area, yellow | Sulkualue on keltainen, kun se erottaa vastakkaiset liikennesuunnat toisistaan, muulloin valkoinen.|Block area is yellow in cases where it separates opposite driving drirections from each other. Otherwise it is white.||
-|Sulkualue, valkoinen|Block area, white|Sulkualuetta käytetään liikennetilan jäsennöintiin. Käytetään liikennevirtojen ohjaamiseen sekä osoittamaan alueita, joilla ajoneuvon kuljettaminen ja pysäköinti ovat kiellettyjä. |Block areas are used in order to indicate the areas where driving and parking of vehicle are disallowed.||
-|Suojatie|Pedestrian crossing|Osoitetaan valkoisella ajoradan suuntaisella ja levyisellä juovituksella. |Pedestrian crossing is indicated by white banding that is parallel to road. It is also as wide as the road.||
-|Symboli (TAXI, BUS, STOP)|Symbol (TAXI, BUS, STOP)|Taxiasemaa tai - ruutua, linja-autokaistaa, linja-autolle tarkoitettua pysäköintipaikkaa tai pysäkkiä osoittava, pakollista pysäyttämistä osoittava merkintä. |Symbol that points out some of following things: taxi-station, taxi pot, bus station, bus stop, stop.||
-|Väistämisvelvollisuutta osoittava enn, kolmio (h=5,0m)|Obligation to give way, triangle| Väistämisvelvollisuutta osoittava merkintä sijoitetaan keskelle ajorataa, enintään 25 metriä ennen risteystä tai väistämisvelvollisuutta. |Marking that indicates obligation to give way is painted in the middle of roadway, maximum 25 meters before intersection or spot of obligation to give way.||
-|Väistämisviivan kolmio  (h= 0,6 m)|Triangle of give way line | Väistämisviiva on pienistä valkoisista kolmioista muodostuva tien poikittaissuuntainen viiva. |Give way line is a line apparel to road, consisted of small white triangles.||
+|Ajokaistanuoli 2-kärkinen (h=5,0m)|Two headed lane arrow|![Ajokaistanuoli 2-kärkinen](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/2kc3a4rknuoli.jpg?ssl=1&w=450)|
+|Ajokaistanuoli 3-kärkinen (h=5,0m)|Three headed lane arrow||
+|Herätejyrsintä|Rumble strip||
+|Heräteraita, valkoinen|Rumble strip line, white||
+|INVA -merkintä (h=1,0 m)|Disabled parking marking||
+|Keski-, kaista- ja sulkuviiva, valkoinen (10-20cm)|Center-, lane- and barrier line, white (10-20cm)|[Keskiviiva](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4452.jpg?ssl=1&w=450)|
+|Nopeusrajoitus (h=1,6 m)|Speed limit|![Nopeusrajoitus](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/nopeusrajoitus.jpg?ssl=1&w=450)|
+|Pieni nuoli (Bussikaista)|Small arrow (Bus lane)||
+|PP-/JK symboli|Bicycle- and walking road symbol||
+|Pysäköintiviiva (lev. 0,1 m)|Parking line (width 0,1m)||
+|Pysäytysviiva|Stop line||
+|Pyörätie/Jalkakäytävä, valkoinen erotusviiva|Bicycle lane/Sidewalk, white separation line||
+|Pyörätien jatke|Bicycle lane's extension|[Pyörätien jatke](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4450.jpg?ssl=1&w=450)|
+|Reunaviiva, valkoinen (lev. 0,1 m)|Edge line, white (width 0,1m)||
+|Risteysruudukko, valkoinen (lev. 0,1 m)|Box junction, white (width 0,1m)||
+|Ruutumerkintä, (Töyssymerkintä)|Square marking, (Bump marking)||
+|Sulku- ja varoitusviiva, keltainen|Barrier- and warning line, yellow||
+|Sulkualue, keltainen|Block area, yellow||
+|Sulkualue, valkoinen|Block area, white||
+|Suojatie|Pedestrian crossing||
+|Symboli (TAXI, BUS, STOP)|Symbol (TAXI, BUS, STOP)||
+|Väistämisvelvollisuutta osoittava enn, kolmio (h=5,0m)|Obligation to give way, triangle||
+|Väistämisviivan kolmio  (h= 0,6 m)|Triangle of give way line||
