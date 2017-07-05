@@ -12,7 +12,7 @@
   * [Jalkakäytävä](Jalkakäytävä)
   * [Puistoraitti](Puistoraitti)
   * [Pysäköintialue](Pysäköintialue)
-  * [Tori/aukio](Tori/aukio)
+  * [Tori/aukio](Tori Aukio)
   * [Liikenteenjakaja](Liikenteenjakaja)
 * [MaintenanceClass](MaintenanceClass)
 * [WinterMaintenance](WinterMaintenance) 
