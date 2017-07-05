@@ -1,4 +1,4 @@
-## Joukkoliikenne/terminaali / Joukkoliikenne/terminal
+## Joukkoliikenne/terminaali / Public transport/terminal
 
 Joukkoliikenne-/terminaalialue on joukkoliikenteen päätepisteeksi varattu ja varustettu alue kuten pysäkkialue, linja-autojen pysäköintialue tai terminaalirakennus.
 
