@@ -14,7 +14,7 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 |Herätejyrsintä|Rumble strip||
 |Heräteraita, valkoinen|Rumble strip line, white||
 |INVA -merkintä (h=1,0 m)|Disabled parking marking||
-|Keski-, kaista- ja sulkuviiva, valkoinen (10-20cm)|Center-, lane- and barrier line, white (10-20cm)|[Keskiviiva](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4452.jpg?ssl=1&w=450)|
+|Keski-, kaista- ja sulkuviiva, valkoinen (10-20cm)|Center-, lane- and barrier line, white (10-20cm)|![Keskiviiva](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4452.jpg?ssl=1&w=450)|
 |Nopeusrajoitus (h=1,6 m)|Speed limit|![Nopeusrajoitus](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/nopeusrajoitus.jpg?ssl=1&w=450)|
 |Pieni nuoli (Bussikaista)|Small arrow (Bus lane)||
 |PP-/JK symboli|Bicycle- and walking road symbol||
