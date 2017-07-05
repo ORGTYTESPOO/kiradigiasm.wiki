@@ -1,4 +1,4 @@
-## Pääväylä/Main road
+## Pääväylä / Main road
 
 Pääväylät palvelevat suuria liikennevirtoja. Niitä ovat kaupunkialueiden ohikulku-, läpikulku- ja sisääntuloväylät. Pääväylät palvelevat valtakunnallista ja seudullista liikennettä sekä kaupunginosien välistä liikennettä.
 
