@@ -1,4 +1,4 @@
-## Puisto/_Park_
+## Puisto / Park
 * Kaupunkialueella sijaitseva hoidettu avoin tai puoliavoin viheralue.
 * Open or half-open green area that is located on city area.
 
