@@ -1,4 +1,4 @@
-## Selite/_Description_
+## Tontti-, Asunto-, Liityntä- tai Pihakatu / Property-,Residence-,Connection- or Yard road
 
 Tontti-, asunto-, liityntä-, tai pihakadulla on välitön yhteys tontille. Se liittää maankäytön kokoojakadulle tai maantielle.
 
