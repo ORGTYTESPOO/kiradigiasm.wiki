@@ -1,4 +1,4 @@
-## Selite/_Description_
+## Puistoraitti / Park street
 
 Puistoraitti on kulkureitti, joka sijaitsee puistoalueella.
 
