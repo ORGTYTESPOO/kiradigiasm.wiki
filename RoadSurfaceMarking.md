@@ -8,7 +8,7 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 ***
 |Merkintä|Value|Kuva|
 | ---| ---|---|
-|Ajokaistanuoli 1-kärkinen (h=5,0m)|One headed lane arrow|![Ajokaistanuoli 1-kärkinen](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/1kc3a4rknuoli.jpg?ssl=1&w=450)|
+|[Ajokaistanuoli 1-kärkinen (h=5,0m)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/1-k%C3%A4rkinen-ajokaistanuoli)|One headed lane arrow|![Ajokaistanuoli 1-kärkinen](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/1kc3a4rknuoli.jpg?ssl=1&w=450)|
 |Ajokaistanuoli 2-kärkinen (h=5,0m)|Two headed lane arrow|![Ajokaistanuoli 2-kärkinen](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/2kc3a4rknuoli.jpg?ssl=1&w=450)|
 |Ajokaistanuoli 3-kärkinen (h=5,0m)|Three headed lane arrow||
 |Herätejyrsintä|Rumble strip||
