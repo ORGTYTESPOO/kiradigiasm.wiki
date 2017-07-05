@@ -1,4 +1,4 @@
-## Selite/_Description_
+## Joukkoliikenne/terminaali / Joukkoliikenne/terminal
 
 Joukkoliikenne-/terminaalialue on joukkoliikenteen päätepisteeksi varattu ja varustettu alue kuten pysäkkialue, linja-autojen pysäköintialue tai terminaalirakennus.
 
