@@ -1,0 +1,2 @@
+## Käyttöviheralue
+* Sijaitsee keskeisesti rakennetussa ympäristössä (mm. Puistot ja leikkipaikat). Yleensä runsaasti istutuksia, puita ja nurmialueita sekä paikoittain korkeatasoisia rakenteita. Viheralueelle kohdistuu kovaa kulutusta.
