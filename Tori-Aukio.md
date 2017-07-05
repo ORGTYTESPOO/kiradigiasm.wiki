@@ -1,4 +1,4 @@
-## Selite/Description
+## Tori/aukio / Market place/square
 
 Rakennetussa ympäristössä oleva avoin torialue, jossa voi harjoittaa torikauppaa. Tori voi olla myös kaupankäyntiin liittymätön aukio.
 
