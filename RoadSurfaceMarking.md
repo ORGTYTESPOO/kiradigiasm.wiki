@@ -9,21 +9,21 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 |Merkintä|Value|Kuva|
 | ---| ---|---|
 |[Ajokaistanuoli 1-kärkinen (h=5,0m)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/1-k%C3%A4rkinen-ajokaistanuoli)|One headed lane arrow|![Ajokaistanuoli 1-kärkinen](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/1kc3a4rknuoli.jpg?ssl=1&w=450)|
-|Ajokaistanuoli 2-kärkinen (h=5,0m)|Two headed lane arrow|![Ajokaistanuoli 2-kärkinen](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/2kc3a4rknuoli.jpg?ssl=1&w=450)|
-|Ajokaistanuoli 3-kärkinen (h=5,0m)|Three headed lane arrow||
-|Herätejyrsintä|Rumble strip||
-|Heräteraita, valkoinen|Rumble strip line, white||
-|INVA -merkintä (h=1,0 m)|Disabled parking marking||
-|Keski-, kaista- ja sulkuviiva, valkoinen (10-20cm)|Center-, lane- and barrier line, white (10-20cm)|![Keskiviiva](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4452.jpg?ssl=1&w=450)|
-|Nopeusrajoitus (h=1,6 m)|Speed limit|![Nopeusrajoitus](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/nopeusrajoitus.jpg?ssl=1&w=450)|
-|Pieni nuoli (Bussikaista)|Small arrow (Bus lane)|![Pieni nuoli](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/pieninuoli.jpg?ssl=1&w=450)|
-|PP-/JK symboli|Bicycle- and walking road symbol|![PP/JK symboli](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/pp-jk.jpg?ssl=1&w=450)|
-|Pysäköintiviiva (lev. 0,1 m)|Parking line (width 0,1m)||
-|Pysäytysviiva|Stop line|![Pysäytysviiva](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/pysc3a4ytysviiva.jpg?ssl=1&w=450)|
-|Pyörätie/Jalkakäytävä, valkoinen erotusviiva|Bicycle lane/Sidewalk, white separation line|![Erotusviiva](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/erotusviiva.jpg?ssl=1&w=450)|
-|Pyörätien jatke|Bicycle lane's extension|![Pyörätienjatke](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4450.jpg?ssl=1&w=450)|
-|Reunaviiva, valkoinen (lev. 0,1 m)|Edge line, white (width 0,1m)||
-|Risteysruudukko, valkoinen (lev. 0,1 m)|Box junction, white (width 0,1m)||
+|[Ajokaistanuoli 2-kärkinen (h=5,0m)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/2-k%C3%A4rkinen-ajokaistanuoli)|Two headed lane arrow|![Ajokaistanuoli 2-kärkinen](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/2kc3a4rknuoli.jpg?ssl=1&w=450)|
+|[Ajokaistanuoli 3-kärkinen (h=5,0m)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/3-k%C3%A4rkinen-ajokaistanuoli)|Three headed lane arrow||
+|[Herätejyrsintä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Her%C3%A4tejyrsint%C3%A4)|Rumble strip||
+|[Heräteraita, valkoinen](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Her%C3%A4teraita)|Rumble strip line, white||
+|[INVA -merkintä (h=1,0 m)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/INVA-merkint%C3%A4)|Disabled parking marking||
+|[Keski-, kaista- ja sulkuviiva, valkoinen (10-20cm)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Keski-,-kaista--ja-sulkuviiva)|Center-, lane- and barrier line, white (10-20cm)|![Keskiviiva](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4452.jpg?ssl=1&w=450)|
+|[Nopeusrajoitus (h=1,6 m)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Nopeusrajoitus)|Speed limit|![Nopeusrajoitus](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/nopeusrajoitus.jpg?ssl=1&w=450)|
+|[Pieni nuoli (Bussikaista)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pieni-nuoli-(Bussikaista))|Small arrow (Bus lane)|![Pieni nuoli](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/pieninuoli.jpg?ssl=1&w=450)|
+|[PP-/JK symboli](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PP--JK-symboli)|Bicycle- and walking road symbol|![PP/JK symboli](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/pp-jk.jpg?ssl=1&w=450)|
+|[Pysäköintiviiva (lev. 0,1 m)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pys%C3%A4k%C3%B6intiviiva)|Parking line (width 0,1m)||
+|[Pysäytysviiva](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pys%C3%A4ytysviiva)|Stop line|![Pysäytysviiva](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/pysc3a4ytysviiva.jpg?ssl=1&w=450)|
+|[Pyörätie/Jalkakäytävä, valkoinen erotusviiva](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Py%C3%B6r%C3%A4tie---Jalkak%C3%A4yt%C3%A4v%C3%A4-erotusviiva)|Bicycle lane/Sidewalk, white separation line|![Erotusviiva](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/erotusviiva.jpg?ssl=1&w=450)|
+|[Pyörätien jatke](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Py%C3%B6r%C3%A4tien-jatke)|Bicycle lane's extension|![Pyörätienjatke](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4450.jpg?ssl=1&w=450)|
+|[Reunaviiva](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Reunaviiva)|[Edge line, white (width 0,1m)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Reunaviiva)||
+|[Risteysruudukko, valkoinen (lev. 0,1m)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Risteysruudukko)|[Box junction, white (width 0,1m)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Risteysruudukko)||
 |Ruutumerkintä, (Töyssymerkintä)|Square marking, (Bump marking)||
 |Sulku- ja varoitusviiva, keltainen|Barrier- and warning line, yellow|![Sulku- ja varoitusviiva](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/sulkuviiva.jpg?ssl=1&w=450)|
 |Sulkualue, keltainen|Block area, yellow|![Sulkualue](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/kelt-sulkualue.jpg?ssl=1&w=450)|
