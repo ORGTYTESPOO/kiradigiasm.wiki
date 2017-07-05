@@ -1,4 +1,4 @@
-## Selite/_Description_
+## Pysäköintialue / Parking area
 
 Pysäköintialue onjoneuvojen pysäköintiin tarkoitettu alue. Pysäköintialueella sijatisevassa liikennemerkissä on tyypillisesti ilmoitettu sallitut pysäköintiajat.
 
