@@ -16,10 +16,10 @@ Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja mass
 |INVA -merkintä (h=1,0 m)|Disabled parking marking||
 |Keski-, kaista- ja sulkuviiva, valkoinen (10-20cm)|Center-, lane- and barrier line, white (10-20cm)|![Keskiviiva](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4452.jpg?ssl=1&w=450)|
 |Nopeusrajoitus (h=1,6 m)|Speed limit|![Nopeusrajoitus](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/nopeusrajoitus.jpg?ssl=1&w=450)|
-|Pieni nuoli (Bussikaista)|Small arrow (Bus lane)||
-|PP-/JK symboli|Bicycle- and walking road symbol||
+|Pieni nuoli (Bussikaista)|Small arrow (Bus lane)|![Pieni nuoli](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/pieninuoli.jpg?ssl=1&w=450)|
+|PP-/JK symboli|Bicycle- and walking road symbol|![PP/JK symboli](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/pp-jk.jpg?ssl=1&w=450)|
 |Pysäköintiviiva (lev. 0,1 m)|Parking line (width 0,1m)||
-|Pysäytysviiva|Stop line||
+|Pysäytysviiva|Stop line|![Pysäytysviiva](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/pysc3a4ytysviiva.jpg?ssl=1&w=450)|
 |Pyörätie/Jalkakäytävä, valkoinen erotusviiva|Bicycle lane/Sidewalk, white separation line||
 |Pyörätien jatke|Bicycle lane's extension|[Pyörätien jatke](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4450.jpg?ssl=1&w=450)|
 |Reunaviiva, valkoinen (lev. 0,1 m)|Edge line, white (width 0,1m)||
