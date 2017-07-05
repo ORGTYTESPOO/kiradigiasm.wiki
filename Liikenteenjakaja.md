@@ -1,4 +1,4 @@
-## Selite/Description
+## Liikenteenjakaja / Traffic island
 
 Liikenteenjakajalla osoitetaan, mistä ajoneuvo saa kulkea.
 
