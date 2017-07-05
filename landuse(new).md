@@ -30,3 +30,15 @@ _Landuse is an attribute that indicates particular area's functional class or ty
 | [Asukaspuisto](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Asukaspuisto) | [Residents' park](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Asukaspuisto) | ![Asukaspuisto](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/asukaspuisto.jpg?ssl=1&w=450) | 
 ||||
 ||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
