@@ -1,3 +1,4 @@
+## Ajokaistanuoli 2-kärkinen / Two headed lane arrow
 * 2-kärkinen ajokaista nuoli osoittaa, että ajokaistaa käyttävä saa poistua risteyksestä kahteen eri suuntaan.
 * The vehicle is allowed to drive to two different directions from the lane.
 
