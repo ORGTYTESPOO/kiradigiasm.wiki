@@ -22,3 +22,9 @@ _Landuse is an attribute that indicates particular area's functional class or ty
 | [Pysäköintialue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pys%C3%A4k%C3%B6intialue) | [Parking area](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pys%C3%A4k%C3%B6intialue) | ![Pysäköintialue](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kylc3a4vainiontie.jpg?ssl=1&w=450) |
 | [Tori/aukio](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tori-Aukio) | [Market place/square](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tori-Aukio) |![Tori/aukio](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/tori.jpg?ssl=1&w=450)|
 | [Liikenteenjakaja](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liikenteenjakaja) | [Traffic island](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liikenteenjakaja) | ![Liikenteenjakaja](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/liikenteenjakaja.jpg?ssl=1&w=450) |
+
+### Viheralueet/_Green areas_
+
+| Luokka | Class |  Kuva/Picture  |
+| ---- | ---- | ---- |
+| [Asukaspuisto](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Asukaspuisto) | [Residents' park](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Asukaspuisto) | ![Asukaspuisto](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/asukaspuisto.jpg?ssl=1&w=450)
