@@ -6,7 +6,7 @@ _PartClass tells the class where road- or greenarea belongs to._
 
 ### Tyypilliset arvot/_Common values_
 ***
-Katuosalaji/_Type of road area_
+Katualue /_Road area_
 * Ajorata/_Roadway_
   * Moottoriajoneuvoliikenteelle tarkoitettu katuosuus
   * _Part of the road that is meant for motor vehicles._
@@ -21,7 +21,7 @@ Katuosalaji/_Type of road area_
 
 
 ***
-Viheralueosalaji/_Type of green area_
+Viheralue /_Green area_
 * Kiinteistön piha/_Yard of property_
   * Viheralue on osa kiinteistöä ja se kuuluu kiinteistölle. Kiinteistön muodostavat rakennus sekä tontti, jolla rakennus sijaitsee.
   * _Green area is part of the property. The property consists of building and plot where the building stands._
