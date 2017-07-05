@@ -34,11 +34,13 @@ _Landuse is an attribute that indicates particular area's functional class or ty
 | [Leikkipaikka](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkipaikka) | [Playground](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkipaikka) | ![Leikkipaikka](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/palttinapuistonleikkipaikka_dsc00394-1.jpg?ssl=1&w=450) |
 | [Matonpesupaikka](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Matonpesupaikka) | [Carpet-washing area](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Matonpesupaikka) | ![Matonpesupaikka](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/espoonlahdenmatonpesupaikka1.jpg?ssl=1&w=450) |
 | [Portaat](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/espoonlahdenmatonpesupaikka1.jpg?ssl=1&w=450) | [Stairway](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/espoonlahdenmatonpesupaikka1.jpg?ssl=1&w=450) | ![Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450) |
-| [Pulkkamäki](Pulkkamäki) |||
-||||
-||||
-||||
-||||
+| [Pulkkamäki](Pulkkamäki) | [Toboggan slide](Pulkkamäki) | ![Pulkkamäki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/pulkkamc3a4ki.jpg?ssl=1&w=450) |
+| Puurekisteri | Wood register ||
+| [Sähkölinja](Sähkölinja) | [Power line](Sähkölinja) | [Sähkölinja](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/sc3a4hkc3b6linja.jpg?ssl=1&w=450) |
+| [Uimaranta](Uimaranta) | [Uimaranta](Beach) | ![Uimaranta](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/uimaranta1.jpg?ssl=1&w=450) |
+| [Ulkoilualue](Ulkoilualue) | [Outdoor recreation area](Ulkoilualue) |  |
+| [Ulkoilureitti](Ulkoilureitti) | [Outdoor recreation route](Ulkoilureitti) | ![Ulkoilureitti](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ulkoilureitti.jpg?ssl=1&w=450) |
+| Ulkoilusaari | Outdoor recreation island |  |
 ||||
 ||||
 ||||
