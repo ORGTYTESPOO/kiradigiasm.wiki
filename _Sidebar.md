@@ -12,7 +12,7 @@
   * [Jalkakäytävä](Jalkakäytävä)
   * [Puistoraitti](Puistoraitti)
   * [Pysäköintialue](Pysäköintialue)
-  * [Tori](Tori Aukio)
+  * [Tori/aukio](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tori-Aukio)
   * [Liikenteenjakaja](Liikenteenjakaja)
 * [MaintenanceClass](MaintenanceClass)
 * [WinterMaintenance](WinterMaintenance) 
