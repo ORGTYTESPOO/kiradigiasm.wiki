@@ -1,4 +1,4 @@
-## Selite/_Description_
+## Kokoojakatu / Collector road
 
 Kokoojakatu kokoaa liikenteen pääkaduille tai maantielle.
 
