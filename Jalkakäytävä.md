@@ -1,4 +1,4 @@
-## Selite/_Description_
+## Jalkakäytävä / Sidewalk
 
 Jalkakäytävä on kevyen liikenteen väylä, jossa on sallittua liikkua ainoastaan jalan.
 
