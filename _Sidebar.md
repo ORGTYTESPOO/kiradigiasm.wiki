@@ -8,7 +8,7 @@
   * [Kokoojakatu](Kokoojakatu)
   * [Tontti-,Asunto-,Liityntä-,Pihakatu](Tontti ,Asunto ,Liityntä ,Pihakatu)
   * [Joukkoliikenne/terminaali](Joukkoliikenneterminaali)
-  * [Yhdistetty pyörätie ja jalkakäytävä](Yhdistetty pyörätie ja jalkakäytävä)
+  * [Yhdistetty pyörätie ja jalkakäytävä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Yhdistetty-py%C3%B6r%C3%A4tie-ja-jalkak%C3%A4yt%C3%A4v%C3%A4)
   * [Jalkakäytävä](Jalkakäytävä)
   * [Puistoraitti](Puistoraitti)
   * [Pysäköintialue](Pysäköintialue)
