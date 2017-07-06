@@ -90,7 +90,7 @@
 </details>
 
 <details>
-<summary> [Trafficcalming](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Trafficcalming) </summary>
+<summary>Trafficcalming</summary>
 <ul>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Trafficcalming">Trafficcalming</a></li>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kavennus">Kavennus</a></li>
