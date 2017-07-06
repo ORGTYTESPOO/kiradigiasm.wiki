@@ -24,7 +24,7 @@
 | [Nupukivi](Nupukivi) | [Sett](Nupukivi) ||
 | [PAP-B](PAPB) | [Soft asphalt concrete](PAPB) ||
 | [Reikäle-ruohokivi](Reikäleruohokivi) |  ||
-| [SIP/SOP](SIP/SOP) | [Gravel/sprinkled surfacing](SIP/SOP) ||
+| [SIP/SOP](SIPSOP) | [Gravel/sprinkled surfacing](SIPSOP) ||
 | [SMA](SMA) | [SMA](SMA) ||
 | [Uraremix](Uraremix) |  ||
 | [VA](VA) |||
