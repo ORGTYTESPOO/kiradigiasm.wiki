@@ -4,10 +4,10 @@ Alueen käyttötyyppi tai toiminnallinen luokka
 
 _Landuse is an attribute that indicates particular area's functional class or type of usage._
 
-## Tyypilliset arvot/_Common Values_
+## Tyypilliset arvot / Common Values
 
 ***
-### Katualueet/_Road areas_
+### Katualueet / Road areas
 
 | Luokka | Class |  Kuva/Picture  |
 | ---- | ---- | ---- |
@@ -23,7 +23,7 @@ _Landuse is an attribute that indicates particular area's functional class or ty
 | [Tori/aukio](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tori-Aukio) | [Market place/square](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tori-Aukio) |![Tori/aukio](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/tori.jpg?ssl=1&w=450)|
 | [Liikenteenjakaja](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liikenteenjakaja) | [Traffic island](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liikenteenjakaja) | ![Liikenteenjakaja](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/liikenteenjakaja.jpg?ssl=1&w=450) |
 
-### Viheralueet/_Green areas_
+### Viheralueet / Green areas
 
 | Luokka | Class |  Kuva/Picture  |
 | ---- | ---- | ---- |
