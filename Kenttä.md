@@ -1,6 +1,6 @@
 ## Kenttä / Field
 
-* Kenttä on avoin, ulkoiluun tarkoitettu viheralue.
+* Kenttä on avoin, ulkoiluun ja oleskeluun tarkoitettu viheralue.
 
 * Field is an open green area for outdoor activities.
 
