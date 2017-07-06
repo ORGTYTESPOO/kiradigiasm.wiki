@@ -1,4 +1,4 @@
-## Maankäyttö / Landuse
+## Selite / Description
 * Kertoo alueen käyttötyypin tai toiminnallisen luokan
 * Landuse is an attribute that indicates particular area's functional class or type of usage.
 
