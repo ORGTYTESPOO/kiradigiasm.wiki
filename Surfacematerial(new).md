@@ -10,7 +10,7 @@
 | ---- | ---- | ---- |
 | [AB](AB) | [AC](AB) ||
 | [ABK](ABK) |  ||
-| [Betonikivipäällyste](Betonikivipäällyste) | [Concrete-stone pavement](Betonikivipäällyste) ||
+| [Betonikivipäällyste](Betonikivipäällyste (sidekiveys)) | [Concrete-stone pavement](Betonikivipäällyste) ||
 |  |  ||
 |  |  ||
 |  |  ||
