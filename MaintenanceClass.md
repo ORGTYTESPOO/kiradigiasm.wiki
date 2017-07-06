@@ -3,7 +3,6 @@
 * Omaisuuden kunnossapitoluokka kertoo kuinka omaisuutta pidetään kunnossa. Jokainen katu- ja viheralue kuuluu johonkin kunnossapitoluokkaan.
 * MaintenanceClass indicates how asset is maintained. Each road- and green area belongs to some maintenance class.
 
-[Kiinteistön piha](Kiinteistön piha)
 
 ## Tyypilliset arvot / Common values
 ***
