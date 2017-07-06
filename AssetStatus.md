@@ -1,10 +1,8 @@
-### Selite/_Description_
-***
-AssetStatus kertoo omaisuuden "statuksen" eli työvaiheen. Vaihtoehtoisia statuksia on suunnitteilla oleva, valmis sekä korjattu.
+## Selite / Description
 
-_AssetStatus indicates the current stage of an asset. It tells whether the asset is under construction or finished._
-### Tyypilliset arvot/_Common values_
-***
+* AssetStatus kertoo omaisuuden "statuksen" eli työvaiheen. Vaihtoehtoisia statuksia on suunnitteilla oleva, valmis sekä korjattu.
+* AssetStatus indicates the current stage of an asset. It tells whether the asset is under construction or finished.
 
-* Kesken **/** _Unfinished_
-* Valmis **/** _Finished_
+## Tyypilliset arvot / Common values
+* Kesken / Unfinished
+* Valmis / Finished
