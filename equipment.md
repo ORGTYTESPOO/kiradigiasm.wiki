@@ -1,7 +1,7 @@
 ## Selite / Description
 * Kaupungin omistamat ja ylläpitämät varusteet
 ***
-## Tyypilliset arvot/_Common values_
+## Tyypilliset arvot / Common values
 ***
 
 |Varusteryhmä|Equipment-group|Kuva/_Picture_|
