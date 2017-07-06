@@ -1,11 +1,8 @@
-## Selite/_Description_
-***
-Kasvillisuus, jota on istutettu eri puolille kaupunkia.
+## Selite / Description
+* Kasvillisuus, jota on istutettu eri puolille kaupunkia.
+* Vegetation planted in specific locations in the city.
 
-_Vegetation planted in specific locations in the city._
-
-## Tyypilliset arvot/_Common values_
-***
+## Tyypilliset arvot / Common values
 
 |Column|Selite|Description|Kuva|
 |---|---|---|---|
