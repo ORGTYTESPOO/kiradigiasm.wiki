@@ -93,9 +93,9 @@
 <summary>Trafficcalming</summary>
 <ul>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Trafficcalming">Trafficcalming</a></li>
-<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääväylä">Pääväylä</a></li>
-<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääkatu">Pääkatu</a></li>  
-<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kokoojakatu">Kokoojakatu</a></li>  
-<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tonttikatu">Tontti-,asunto-,liityntä-,pihakatu</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kavennus">Kavennus</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Korotettu-alue">Korotettu alue</a></li>  
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Korotettu-liittym%C3%A4alue">Korotettu liittymäalue</a></li>  
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tyynyhidaste">Tyynyhidaste</a></li>
 </ul>
 </details>
