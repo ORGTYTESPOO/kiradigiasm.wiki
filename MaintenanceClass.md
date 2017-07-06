@@ -1,9 +1,7 @@
 ## Selite/_Description_
 ***
-Omaisuuden kunnossapitoluokka kertoo kuinka omaisuutta pidetään kunnossa. Jokainen katu- ja viheralue kuuluu johonkin kunnossapitoluokkaan.
-
-
-_MaintenanceClass indicates how asset is maintained. Each road- and green area belongs to some maintenance class._
+* Omaisuuden kunnossapitoluokka kertoo kuinka omaisuutta pidetään kunnossa. Jokainen katu- ja viheralue kuuluu johonkin kunnossapitoluokkaan.
+*MaintenanceClass indicates how asset is maintained. Each road- and green area belongs to some maintenance class.
 
 
 ## Tyypilliset arvot/_Common values_
