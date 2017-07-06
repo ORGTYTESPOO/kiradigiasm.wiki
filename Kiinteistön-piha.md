@@ -1,4 +1,4 @@
-## Kiinteistön piha/_Yard of property_
+## Kiinteistön piha / Yard of property
 * Viheralue on osa kiinteistöä ja se kuuluu kiinteistölle. Kiinteistön muodostavat rakennus sekä tontti, jolla rakennus sijaitsee.
 * Green area is part of the property. The property consists of building and plot where the building stands.
 
