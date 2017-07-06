@@ -1,12 +1,9 @@
-### Selite/Description
+## Selite / Description
 * Katu- ja ajoratamerkinnät.
 * Merkinnät ovat jyrsimällä tehtyjä upotettuja massamerkintöjä.
 
-***
+## Tyypilliset arvot/Common values
 
-### Tyypilliset arvot/Common values
-
-***
 |Merkintä|Value|Kuva|
 | ---| ---|---|
 |[Ajokaistanuoli 1-kärkinen (h=5,0m)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/1-k%C3%A4rkinen-ajokaistanuoli)|[One headed lane arrow](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/1-k%C3%A4rkinen-ajokaistanuoli)|![Ajokaistanuoli 1-kärkinen](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/1kc3a4rknuoli.jpg?ssl=1&w=450)|
