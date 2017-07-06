@@ -13,7 +13,7 @@
 | [Betonikivipäällyste](Betonikivipäällyste) | [Concrete-stone pavement](Betonikivipäällyste) ||
 | [Betonilaatta](Betonilaatta) | [Concrete flagstone](Betonilaatta) ||
 | [Betoniliukuvalukivi](Betoniliukuvalukivi) |  ||
-| [Granittilaatta](Granittilaatta) | [Granite flagstone](Graniittilaatta) ||
+| [Graniittilaatta](Graniittilaatta) | [Granite flagstone](Graniittilaatta) ||
 | [Graniittinen reunakivi](Graniittinen reunakivi) | [Granite curb](Graniittinen reunakivi) ||
 | [KBVA](KBVA) | [Bitumen rubber asphalt](KBVA) ||
 | [KBAB](KBAB) | [Bitumen rubber asphalt concrete](KBAB) ||
