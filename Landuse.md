@@ -1,4 +1,4 @@
-## Landuse
+## Maankäyttö / Landuse
 * Alueen käyttötyyppi tai toiminnallinen luokka
 * Landuse is an attribute that indicates particular area's functional class or type of usage.
 
