@@ -100,3 +100,16 @@
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/V%C3%A4ist%C3%A4misviivan-kolmio">Väistämisviivan kolmio</a></li>
 </ul>
 </details>
+
+<details>
+<summary>Equipment</summary>
+<ul>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment">Equipment</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">Jäte</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Penkit ja pöydät</a></li>  
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkiv%C3%A4lineet">Leikkivälineet</a></li>  
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Rakenteet">Rakenteet</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ymp%C3%A4rist%C3%B6taide">Ympäristötaide</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Melu">Melu</a></li>
+</ul>
+</details>
