@@ -1,11 +1,8 @@
-### Selite/_Description_
-***
-Omistaja(owner)-attribuutti kertoo omaisuuden omistajan.
+## Selite / Description
+* Omistaja(owner)-attribuutti kertoo omaisuuden omistajan.
+* Owner-attribute indicates who owns the asset.
 
-_Owner-attribute indicates who owns the asset._
-
-### Tyypilliset arvot/_Common values_
-***
+## Tyypilliset arvot / Common values
 |Omistaja|Owner|
 |---|---|
 |Espoon kaupunki|City of Espoo|
