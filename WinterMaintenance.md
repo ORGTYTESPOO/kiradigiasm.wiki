@@ -7,6 +7,6 @@
 ***
 |Luokka|Class|
 |---|---|
-|Ei talvikunnossapitoa|No winter maintenance|
+|[Ei talvikunnossapitoa](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ei-talvikunnossapitoa)|[No winter maintenance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ei-talvikunnossapitoa)|
 |Kokonaan talvikunnossapidossa|Entirely in winter maintenance|
 |Osittain talvikunnossapidossa|Partly in winter maintenance|
