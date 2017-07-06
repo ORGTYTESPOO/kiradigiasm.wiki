@@ -22,7 +22,7 @@
 | [Saumausmassa](Saumausmassa) | [Jointing mass](Saumausmassa) ||
 | [Noppakivi](Noppakivi) |  ||
 | [Nupukivi](Nupukivi) | [Sett](Nupukivi) ||
-| [PABB](PABB) | [Soft asphalt concrete](PAB-B) ||
+| [PAP-B](PAPB) | [Soft asphalt concrete](PAB-B) ||
 | [Reikäle -ruohokivi](Reikäle -ruohokivi) |  ||
 | [SIP/SOP](SIP/SOP) | [Gravel/sprinkled surfacing](SIP/SOP) ||
 | [SMA](SMA) | [SMA](SMA) ||
