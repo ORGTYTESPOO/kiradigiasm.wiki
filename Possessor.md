@@ -1,10 +1,9 @@
-### Selite/_Description_
-***
-Hallitsija (possessor) kertoo omaisuuden hallitsijan.
+## Selite / Description
+* Hallitsija (possessor) kertoo omaisuuden hallitsijan.
+* Possessor indícates who is possessing the asset.
 
-_Possessor indícates who is possessing the asset._
-### Tyypilliset arvot/Common values
-***
+## Tyypilliset arvot / Common values
+
 |Hallitsija|Possessor|
 |---|---|
 |Espoon kaupunki (KAKE)|City of Espoo (Public works department)|
