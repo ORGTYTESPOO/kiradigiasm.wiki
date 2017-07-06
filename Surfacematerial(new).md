@@ -28,6 +28,6 @@
 | [SMA](SMA) | [SMA](SMA) ||
 | [Uraremix](Uraremix) |  ||
 | [VA](VA) |||
-| [Melua vaimentava asfaltti](Melua vaimentava asfaltti) | [Noise-absorbing asphalt](Melua vaimentava asfaltti) ||
-| [Vihreä asfaltti](Vihreä asfaltti) | [Green asphalt](Vihreä asfaltti) ||
-| [Punainen asfaltti](Punainen asfaltti) | [Red asphalt](Punainen asfaltti) ||
+| [Melua vaimentava asfaltti](MeluaVaimentavaAsfaltti) | [Noise-absorbing asphalt](MeluaVaimentavaAsfaltti) ||
+| [Vihreä asfaltti](VihreäAsfaltti) | [Green asphalt](VihreäAsfaltti) ||
+| [Punainen asfaltti](PunainenAsfaltti) | [Red asphalt](PunainenAsfaltti) ||
