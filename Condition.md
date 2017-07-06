@@ -5,5 +5,5 @@
 ## Tyypilliset arvot / Common values
 * Vika/Puute / Fault/Shortage
 * Vika/Puute korjattu / Fault/Shortage
-* Roska-astian tyhjennys / Evacuation of trash bin
-* Roska-astian jätelaji / Trash bin's type of trash
+* [Roska-astian](Jäte) tyhjennys / Evacuation of trash bin
+* [Roska-astian](Jäte) jätelaji / Trash bin's type of trash
