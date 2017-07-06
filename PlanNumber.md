@@ -1,11 +1,10 @@
-### Selite/_Description_
-PlanNumber kertoo sen suunnitelman numeron, jonka pohjalta omaisuus on suunniteltu.
+## Selite / Description
+* PlanNumber kertoo sen suunnitelman numeron, jonka pohjalta omaisuus on suunniteltu.
+* PlanNumber indicates the plan that has been used in order to build the asset.
 
-_PlanNumber indicates the plan that has been used in order to build the asset._
-***
-## Tyypilliset arvot/_Common values_
+## Tyypilliset arvot / Common values
 
-* Päätöksen tekijä **/** _Decision maker_
-* Päivä **/** _Date_
-* Pykälä **/** _Clause_
-* Piirrustuksen numerot **/** _Numbers of the plan_
+* Päätöksen tekijä / Decision maker
+* Päivä / Date
+* Pykälä / Clause
+* Piirrustuksen numerot / Numbers of the plan
