@@ -4,7 +4,7 @@
 ## Tyypilliset arvot / Common values
 ***
 
-|Varusteryhmä|Equipment-group|Kuva/_Picture_|
+|Varusteryhmä|Equipment-group|Kuva/Picture|
 |---|---|---|
 |[Jäte](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te)|Waste|![Jäte](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/roska-astia.jpg?ssl=1&w=450)|
 |[Penkit ja pöydät](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t)|Benches and tables|[Kalusteryhmä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kalusteryhmc3a4.jpg?ssl=1&w=450)|
