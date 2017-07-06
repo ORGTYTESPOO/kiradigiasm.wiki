@@ -1,5 +1,5 @@
 * Liikennealue
-  * Ajoneuvoliikenteelle tai kevyelle liikenteelle tarkoitettu alue
+  * Ajoneuvoliikenteelle tai kevyelle liikenteelle infraosa
 
 * Viheralue
 
