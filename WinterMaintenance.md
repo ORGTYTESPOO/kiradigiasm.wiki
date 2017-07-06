@@ -1,10 +1,9 @@
-### Selite/_Description_
+## Selite / Description
 ***
-Talvikunnossapito(WinterMaintenance)-attribuutti kertoo, onko omaisuus talvikunnossapidossa.
+* Talvikunnossapito(WinterMaintenance)-attribuutti kertoo, onko omaisuus talvikunnossapidossa.
+* WinterMaintenance-attribute indicates whether or not the asset is under winter maintenance.
 
-_WinterMaintenance-attribute indicates whether or not the asset is under winter maintenance._
-
-### Tyypilliset arvot/_Common values_
+## Tyypilliset arvot / Common values
 ***
 |Luokka|Class|
 |---|---|
