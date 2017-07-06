@@ -1,2 +1,2 @@
 ## Edustusviheralue
-* Sijaitsee keskeisesti kaupunkirakenteessa mm. tärkeiden julkisten rakennusten välittömässä läheisyydessä. Rakennetaan ja ylläpidetään erittäin korkeatasoisesti. Kasvillisuuden, rakenteiden ja laitteiden turvallisuutta ja alueen siisteyttä tarkkaillaan säännöllisesti ja havaitut puutteet korjataan heti. Jatkuvasti edustava ja erittäin hyvässä kunnossa.
+* Sijaitsee keskeisesti kaupunkirakenteessa mm. tärkeiden julkisten rakennusten välittömässä läheisyydessä. Rakennetaan ja ylläpidetään erittäin korkeatasoisesti. [Kasvillisuuden](Vegetation), [rakenteiden](Rakenteet) ja laitteiden turvallisuutta ja alueen siisteyttä tarkkaillaan säännöllisesti ja havaitut puutteet korjataan heti. Jatkuvasti edustava ja erittäin hyvässä kunnossa.
