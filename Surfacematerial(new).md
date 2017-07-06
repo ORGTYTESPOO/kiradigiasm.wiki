@@ -23,7 +23,7 @@
 | [Noppakivi](Noppakivi) |  ||
 | [Nupukivi](Nupukivi) | [Sett](Nupukivi) ||
 | [PAP-B](PAPB) | [Soft asphalt concrete](PAPB) ||
-| [Reikäle -ruohokivi](Reikäle -ruohokivi) |  ||
+| [Reikäle-ruohokivi](Reikäleruohokivi) |  ||
 | [SIP/SOP](SIP/SOP) | [Gravel/sprinkled surfacing](SIP/SOP) ||
 | [SMA](SMA) | [SMA](SMA) ||
 | [Uraremix](Uraremix) |  ||
