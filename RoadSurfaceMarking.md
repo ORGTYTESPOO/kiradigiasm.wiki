@@ -2,7 +2,7 @@
 * Katu- ja ajoratamerkinnät.
 * Merkinnät ovat jyrsimällä tehtyjä upotettuja massamerkintöjä.
 
-## Tyypilliset arvot/Common values
+## Tyypilliset arvot / Common values
 
 |Merkintä|Value|Kuva|
 | ---| ---|---|
