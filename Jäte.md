@@ -10,4 +10,5 @@
 * Roskasäiliö / Garbage can
   * Tyypillisesti roska-astiaa isompi, maahanupotettu kiinteä säiliö.
   * Typically bigger than regular waste bin. Embedded to the ground.
+
 ![Roskasäiliö](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/roskasc3a4ilic3b6.jpg?ssl=1&w=450)
