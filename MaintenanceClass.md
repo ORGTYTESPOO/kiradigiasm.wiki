@@ -29,7 +29,7 @@
 |[Maisema-aukea ja näkymä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Maisema-aukea-ja-n%C3%A4kym%C3%A4)|||
 |[Arvoniitty](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Arvoniitty)||![Arvoniitty](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4662.jpg?ssl=1&w=450)|
 |[Lähimetsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/L%C3%A4himets%C3%A4)||![Lähimetsä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kurkijoenpuisto_palvelukartta1_2014-003.jpg?ssl=1&w=450)|
-|[Ulkoilu- ja virkistysmetsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilu--ja-virkistysmets%C3%A4)||![Ulkoilu-ja virkistysmetsä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/espoonkeskuspuisto_palvelukartta-4.jpg?ssl=1&w=450)|
+|[Ulkoilu- ja virkistysmetsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilu--ja-virkistysmets%C3%A4)|[Outdoor- and refreshing forest](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilu--ja-virkistysmets%C3%A4)|![Ulkoilu-ja virkistysmetsä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/espoonkeskuspuisto_palvelukartta-4.jpg?ssl=1&w=450)|
 |[Suojametsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Suojamets%C3%A4)|||
 |[Arvometsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Arvomets%C3%A4)|||
 |[Erityisalue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Erityisalue)|||
