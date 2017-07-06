@@ -1,52 +1,52 @@
 * Hiekkaleikit/Sand plays
   * Hiekkalaatikot
-  * _Sandpits_
+  * Sandpits
 
 ![Hiekkaleikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekkaleikit.jpg?ssl=1&w=450)
 
-* Jousileikit/_Bow plays_
+* Jousileikit/Bow plays
   * Leikkiväline, jonka liike perustuu siinä olevaan jouseen.
-  * _A toy, which movement is based on a bow._
+  * A toy, which movement is based on a bow.
 
 ![Jousileikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/jousileikit.jpg?ssl=1&w=450)
 
-* Karusellit/_Carousels_
+* Karusellit/Carousels
   * Karuselli
-  * _Carousel_
+  * Carousel
 
 ![Karusellit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/karusellit.jpg?ssl=1&w=450)
 
-* Keinuleikit/_Swing plays_
+* Keinuleikit/Swing plays
   * Keinu
-  * _Swing_
+  * Swing
 
 ![Keinuleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/keinuleikit.jpg?ssl=1&w=450)
 
-* Kiipeilyleikit/_Climbing plays_
+* Kiipeilyleikit/Climbing plays
   * Kiipeilytelineet ja muut kiipeilyyn tarkoitetut leikkivälineet
-  * _Climbing frames and other toys that are meant for climbing_
+  * Climbing frames and other toys that are meant for climbing
 
 ![Kiipeilyleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kiipeilyleikit.jpg?ssl=1&w=450)
 
-* Leikkihahmot/_Characters_
+* Leikkihahmot/Characters
   * Leikkihahmo
-  * _Character_
+  * Character
 
 ![Leikkihahmot](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkihahmo.jpg?ssl=1&w=450)
 
-* Leikkimökit-ja katokset/_Playhouses and -shelters_
+* Leikkimökit-ja katokset/Playhouses and -shelters
   * Leikkimökki tai leikkipuistossa sijaitseva katos
-  * _Playhouse or other shelter in playground_
+  * Playhouse or other shelter in playground
 
 ![Leikkimökit ja -katokset](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/leikkimc3b6kit-ja-katokset.jpg?ssl=1&w=450)
 
-* Liukuleikit/_Slide plays_
+* Liukuleikit/Slide plays
   * Liukumäki
-  * _Slide_
+  * Slide
 
 ![Liukuleikit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/liukuleikit.jpg?ssl=1&w=450)
 
-* Yhdistelmäleikit/_Combination plays_
+* Yhdistelmäleikit/Combination plays
   * Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki
   * A toy, which combines multiple ways of playing, for example climbing and sliding
 
