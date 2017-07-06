@@ -1,4 +1,4 @@
-## AB (Asfaltibetoni) /AC (Asphalt Concrete)
+## AB (Asfaltibetoni) / AC (Asphalt Concrete)
 
 Asfalttibetoni on tiivis pintamassa, joka estää kulutusta paremmin kuin pohjamassana käytettävä ABK. Asfalttibetonia käytetään joko kaksikerroksisessa asfaltissa pohjamassan päällä tai sellaisenaan kadun pintamateriaalina.
 
