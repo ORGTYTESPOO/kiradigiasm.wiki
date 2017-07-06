@@ -97,5 +97,6 @@
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Korotettu-alue">Korotettu alue</a></li>  
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Korotettu-liittym%C3%A4alue">Korotettu liittymäalue</a></li>  
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tyynyhidaste">Tyynyhidaste</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/T%C3%B6yssy">Töyssy</a></li>
 </ul>
 </details>
