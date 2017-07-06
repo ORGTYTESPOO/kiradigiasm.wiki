@@ -1,0 +1,1 @@
+## Osittain talvikunnossapidossa / 
