@@ -1,12 +1,12 @@
-## Selite/_Description_
+## Selite / Description
 ***
 * Omaisuuden kunnossapitoluokka kertoo kuinka omaisuutta pidetään kunnossa. Jokainen katu- ja viheralue kuuluu johonkin kunnossapitoluokkaan.
 *MaintenanceClass indicates how asset is maintained. Each road- and green area belongs to some maintenance class.
 
 
-## Tyypilliset arvot/_Common values_
+## Tyypilliset arvot / Common values
 ***
-### Katualueiden kunnossapitoluokat /_Road areas_
+## Katualueiden kunnossapitoluokat / Road areas
 
 |Kunnossapitoluokka|Maintenance class|Selite|Description|
 |-----|----|----|---|
@@ -17,7 +17,7 @@
 |Luokka B|Class B|Kevyt liikenne|Lane for vulnerable road users|
 |Ei hoidossa|Not in maintenance_ |||
 ***
-### Viheralueiden kunnossapitoluokat /_Green areas_
+## Viheralueiden kunnossapitoluokat / Green areas
 
 |Hoitoluokka|Maintenance class|Kuva|
 | ----  | ----  | -- |
