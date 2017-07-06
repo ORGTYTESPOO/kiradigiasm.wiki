@@ -1,13 +1,12 @@
-### Selite/_Description_
-Pintamateriaali (Surface material) kertoo kohteen pintamateriaalin.
+## Selite / Description
+* Pintamateriaali (Surface material) kertoo kohteen pintamateriaalin.
+* Surfacematerial indicates what surface material has been used in the asset.
 
-_Surfacematerial indicates what surface material has been used in the asset._
-***
-### Tyypilliset arvot/_Common values_
-***
-## Katualue/_Road area_
-***
-| Arvo/Values  | Selite  | Description | Kuva/Picture  |
+## Tyypilliset arvot / Common values
+
+## Katualue / Road area
+
+|Arvo/Values|Selite|Description|Kuva/Picture|
 |----|-----|-----|----|
 | AB/_AC_ | Asfalttibetoni. Tiivis pintamassa. Kestää kulutusta paremmin kuin pohjamassana käytettävä ABK. Asfalttibetonia käytetään joko kaksikerroksisessa asfaltissa pohjamassan päällä tai sellaisenaan kadun pintamateriaalina.|Asphalt concrete. A compact surface mass. AC is a very durable material. It is used either as a surface layer on two-storey asphalt or alone as a road's surface material.||
 | ABK | Avoin asfalttibetoni. Avointa asfalttibetonia käytetään pohjamassana kaksikerroksisessa asfaltissa. Sen pinta ei ole tiivis, eli ABK läpäisee vettä. Kaksikerroksista asfalttia (ja täten ABK:ta) käytetään kohteissa, joissa on suuret liikennemäärät.|"Open" asphalt concrete. Open asphalt concrete is used as a bottom mass on two-storey asphalt. Its surface is not compact, so water penetrates through the mass. Two-storey asphalt (and therefore ABK as well) is used on roads with high traffic volumes.||
