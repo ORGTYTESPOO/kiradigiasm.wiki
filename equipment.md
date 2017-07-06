@@ -1,5 +1,5 @@
 ## Selite / Description
-* Kaupungin ylläpitämät varusteet
+* Kaupungin omistamat ja ylläpitämät varusteet
 ***
 ## Tyypilliset arvot/_Common values_
 ***
