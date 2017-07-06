@@ -1,5 +1,6 @@
 ### Selite/Description
-Katu- / ajoratamerkinnät. Merkinnät ovat jyrsimällä tehtyjä upotettuja massamerkintöjä.
+* Katu- ja ajoratamerkinnät.
+* Merkinnät ovat jyrsimällä tehtyjä upotettuja massamerkintöjä.
 
 ***
 
