@@ -1,13 +1,10 @@
-
-
-Alueen käyttötyyppi tai toiminnallinen luokka
-
-_Landuse is an attribute that indicates particular area's functional class or type of usage._
+## Landuse
+* Alueen käyttötyyppi tai toiminnallinen luokka
+* Landuse is an attribute that indicates particular area's functional class or type of usage.
 
 ## Tyypilliset arvot / Common Values
 
-***
-### Katualueet / Road areas
+## Katualueet / Road areas
 
 | Luokka | Class |  Kuva/Picture  |
 | ---- | ---- | ---- |
