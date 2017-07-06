@@ -1,11 +1,9 @@
-### Selite/_Description_
-***
-PartClass kertoo mihin luokkaan puisto- tai katualue kuuluu.
+## Selite/_Description_
+* PartClass kertoo mihin luokkaan puisto- tai katualue kuuluu.
+* PartClass tells the class where road- or greenarea belongs to.
 
-PartClass tells the class where road- or greenarea belongs to.
+## Tyypilliset arvot / Common values
 
-### Tyypilliset arvot / Common values
-***
 |Katualue|Road area|Kuva|
 |---|---|---|
 |[Ajorata](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ajorata)|[Roadway](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ajorata)|![Ajorata](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ajorata.jpg?ssl=1&w=450)|
