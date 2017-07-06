@@ -1,5 +1,5 @@
-## Selite/_Description_
-Varusteet **/** Equipments
+## Selite / Description
+* Kaupungin ylläpitämät varusteet
 ***
 ## Tyypilliset arvot/_Common values_
 ***
