@@ -8,4 +8,4 @@
 |---|---|
 |[Ei talvikunnossapitoa](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ei-talvikunnossapitoa)|[No winter maintenance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ei-talvikunnossapitoa)|
 |[Kokonaan talvikunnossapidossa](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kokonaan-talvikunnossapidossa)|[Entirely in winter maintenance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kokonaan-talvikunnossapidossa)|
-|Osittain talvikunnossapidossa|Partly in winter maintenance|
+|[Osittain talvikunnossapidossa](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Osittain-talvikunnossapidossa)|[Partly in winter maintenance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Osittain-talvikunnossapidossa)|
