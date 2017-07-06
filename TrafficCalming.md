@@ -1,4 +1,5 @@
-### Hidastetyypit/_Traffic calming types_
+### Hidastetyypit / Traffic calming types
+* Espoossa on käytössä seuraavanlaisia hidastetyyppejä
 ***
 |Tyyppi|Type|Kuva|
 |---|---|---|
