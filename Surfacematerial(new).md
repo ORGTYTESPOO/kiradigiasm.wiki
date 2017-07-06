@@ -14,7 +14,7 @@
 | [Betonilaatta](Betonilaatta) | [Concrete flagstone](Betonilaatta) ||
 | [Betoniliukuvalukivi](Betoniliukuvalukivi) |  ||
 | [Graniittilaatta](Graniittilaatta) | [Granite flagstone](Graniittilaatta) ||
-| [GraniittinenReunakivi](GraniittinenReunakivi) | [Granite curb](GraniittinenReunakivi) ||
+| [Graniittinen Reunakivi](GraniittinenReunakivi) | [Granite curb](GraniittinenReunakivi) ||
 | [KBVA](KBVA) | [Bitumen rubber asphalt](KBVA) ||
 | [KBAB](KBAB) | [Bitumen rubber asphalt concrete](KBAB) ||
 | [Kenttäkivi](Kenttäkivi) | [Fieldstone](Kenttäkivi) ||
