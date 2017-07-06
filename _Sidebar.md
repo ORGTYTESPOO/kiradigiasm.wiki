@@ -10,7 +10,6 @@
 * [PartClass](partClass)
 * [PlanNumber](planNumber)
 * [Condition](condition)
-* [Surfacematerial](Surfacematerial)
 * [Vegetation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Vegetation)
 * [InfraPart](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InfraPart)
 <details>
