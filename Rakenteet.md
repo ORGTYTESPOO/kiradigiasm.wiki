@@ -33,7 +33,7 @@
 
 * Koirankieltomerkki / Dog prohibition sign
   * Kieltää koirien ulkoiluttamisen alueella.
-  * Prohibits to take dags for walk in the area.
+  * Prohibits to take dogs for walk in the area.
 
 ![Koirankieltomerkki](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/20170703_112153.png?ssl=1&w=450)
 
