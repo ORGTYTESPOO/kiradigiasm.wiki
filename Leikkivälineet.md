@@ -1,3 +1,5 @@
+## Varustelajit
+
 * Hiekkaleikit/Sand plays
   * Hiekkalaatikot
   * Sandpits
