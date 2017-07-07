@@ -123,7 +123,7 @@
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Keinuleikit">Keinuleikit</a></li>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kiipeilyleikit">Kiipeilyleikit</a></li>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkihahmot">Leikkihahmot</a></li>
-<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkimökit-ja--katokset">Leikkimökit ja katokset</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkimökit-ja-katokset">Leikkimökit ja katokset</a></li>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liukuleikit">Liukuleikit</a></li>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Yhdistelmäleikit">Yhdistelmäleikit</a></li>
 </ul>
