@@ -1,8 +1,8 @@
 ## Varustelajit
 
-* Kalusteryhmä / Fitmentgroup
+* Kalusteryhmä / Fitment group
   * Kalusteryhmä, joka sisältää pöydän ja penkin.
-  * Fitment group that includes table and bench.
+  * Fitment group which includes table and bench.
 
 ![Kalusteryhmä](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kalusteryhmc3a4.jpg?ssl=1&w=450)
 
