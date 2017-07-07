@@ -113,13 +113,26 @@
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pöytä">Pöytä</a></li>
 </ul>
 </details> 
-<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkiv%C3%A4lineet">Leikkivälineet</a></li>  
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkiv%C3%A4lineet">Leikkivälineet</a></li>
+<details>
+<summary>Varustelajit-Leikkivälineet</summary>
+<ul>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Hiekkaleikit">Hiekkaleikit</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Jousileikit">Jousileikit</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Karusellit">Karusellit</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Keinuleikit">Keinuleikit</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kiipeilyleikit">Kiipeilyleikit</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkihahmot">Leikkihahmot</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkimökit-ja--katokset">Leikkimökit ja katokset</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liukuleikit">Liukuleikit</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Yhdistelmäleikit">Yhdistelmäleikit</a></li>
+</ul>
+</details>   
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Rakenteet">Rakenteet</a></li>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ymp%C3%A4rist%C3%B6taide">Ympäristötaide</a></li>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Melu">Melu</a></li>
 </ul>
 </details>
-
 <details>
 <summary>SurfaceMaterial</summary>
 <ul>
