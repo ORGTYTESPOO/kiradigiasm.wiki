@@ -1,4 +1,4 @@
-## Varustelaji
+## Varustelajit
 
 * Roska-astia / Waste bin
   * Roska-astia
