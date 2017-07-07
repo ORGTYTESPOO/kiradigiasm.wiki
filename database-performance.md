@@ -9,7 +9,7 @@
 |Playground Equipment lists grouped by location, address, model | reporting | once a night | max. 50 assets|
 |Equipment lists grouped by location, address, model | reporting | once a night | ca. 10 000 - 30 000 assets|
 |Inserting surface layers|operative|instantly|?|
-|Inserting collected data mass of traffic signs | once | ? assets|
+|Inserting collected data mass of traffic signs | DW | once | ? |
 
   
 ## 1. Reporting areas
