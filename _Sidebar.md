@@ -98,7 +98,7 @@
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment">Equipment</a></li>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">Jäte</a></li>
 <details>
-<summary>Equipment</summary>
+<summary>Varusteet-Jäte</summary>
 <ul>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Nopeusrajoitus">Nopeusrajoitus</a></li>
 </ul>
