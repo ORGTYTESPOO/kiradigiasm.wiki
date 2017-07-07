@@ -98,7 +98,7 @@
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment">Equipment</a></li>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">Jäte</a></li>
 <details>
-<summary>Varusteet-Jäte</summary>
+<summary>Varustelajit-Jäte</summary>
 <ul>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roska-astia">Roska-astia</a></li>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roskasäiliö">Roskasäiliö</a></li>
