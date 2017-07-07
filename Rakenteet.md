@@ -14,7 +14,7 @@
 
 * Hiekoitushiekkalaatikko / Sanding-sand box
   * Laatikko, joka sisältää hiekoitushiekkaa.
-  * A box that contains sanding-sand.
+  * A box which contains sanding-sand.
 
 ![Hiekoitushiekkalaatikko](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekoituslaatikko.jpg?ssl=1&w=450)
 
