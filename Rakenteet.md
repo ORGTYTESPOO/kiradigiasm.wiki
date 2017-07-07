@@ -1,4 +1,4 @@
-## Varustelaji
+## Varustelajit
 
 * Aita / Fence
   * Rakenne, jota käytetään alueiden rajaukseen
