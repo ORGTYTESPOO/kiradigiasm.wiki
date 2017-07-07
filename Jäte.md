@@ -1,13 +1,12 @@
 ## Varustelajit
 
-* Roska-astia / Waste bin
-  * Roska-astia
+* [Roska-astia](Roska-astia) / [Waste bin](Roska-astia)  * Roska-astia
   * Waste bin
 
 ![Roska-astia](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/roska-astia.jpg?ssl=1&w=450)
 
 
-* Roskasäiliö / Garbage can
+* [Roskasäiliö](Roskasäiliö) / [Garbage can](Roskasäiliö)
   * Tyypillisesti roska-astiaa isompi, maahanupotettu kiinteä säiliö.
   * Typically bigger than regular waste bin. Embedded to the ground.
 
