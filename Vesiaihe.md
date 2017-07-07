@@ -1,6 +1,6 @@
 ## Vesiaihe / Water statue
 
-* Vesiaihe on koristeena toimiva varuste, esimerkiksi suihkulähde, puistossa.
+* Vesiaihe on koriste, esimerkiksi suihkulähde, [puistossa](puisto).
 
 * Water statue is a decoration in a park.
 
