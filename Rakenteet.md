@@ -1,115 +1,115 @@
 ## Varustelajit
 
-* Aita / Fence
+* [Aita](Aita) / [Fence](Aita)
   * Rakenne, jota käytetään alueiden rajaukseen
 
 ![Aita](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/aita.jpg?ssl=1&w=450)
 
 
-* Grilli /Grill
+* [Grilli](Grilli) /[Grill](Grilli)
   * Asukkaiden käytössä oleva grilli.
 
 ![Grilli](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/20170703_122856.png?ssl=1&w=450)
 
 
-* Hiekoitushiekkalaatikko / Sanding-sand box
+* [Hiekoitushiekkalaatikko](Hiekoitushiekkalaatikko) / [Sanding-sand box](Hiekoitushiekkalaatikko)
   * Laatikko, joka sisältää hiekoitushiekkaa.
   * A box which contains sanding-sand.
 
 ![Hiekoitushiekkalaatikko](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekoituslaatikko.jpg?ssl=1&w=450)
 
-* Ilmoitustaulu / Notice board
+* [Ilmoitustaulu](Ilmoitustaulu) / [Notice board](Ilmoitustaulu)
   * Ilmoitustaulu voi sisältää esimerkiksi tietoa alueesta.
 
 ![Ilmoitustaulu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/ilmoitustaulu.jpg?ssl=1&w=450)
 
 * Joulukuusen jalka / Christmas tree's stand
 
-* Kaiteet / Railings
+* [Kaiteet](Kaiteet) / [Railings](Kaiteet)
   * Kaide
 
 ![Kaiteet](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/kaiteet.jpg?ssl=1&w=450)
 
 
-* Koirankieltomerkki / Dog prohibition sign
+* [Koirankieltomerkki](Koirankieltomerkki) / [Dog prohibition sign](Koirankieltomerkki)
   * Kieltää koirien ulkoiluttamisen alueella.
   * Prohibits to take dogs for walk in the area.
 
 ![Koirankieltomerkki](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/20170703_112153.png?ssl=1&w=450)
 
 
-* Kukkalaatikko / Flower box
+* [Kukkalaatikko](Kukkalaatikko) / [Flower box](Kukkalaatikko)
   * Kukkaistutuksiin tarkoitettu ruukku tai laatikko
 
 ![Kukkalaatikko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kukkalaatikko.jpg?ssl=1&w=450)
 
 
-* Kyltti / Sign
+* [Kyltti](Kyltti) / [Sign](Kyltti)
   * Kyltissä esitetään huomioita esimerkiksi alueesta.
 
 ![Kyltti](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/20170703_113114.png?ssl=1&w=450)
 
 
-* Lipputanko / Flagpole
+* [Lipputanko](Lipputanko) / [Flagpole](Lipputanko)
   * Lipputanko sijaitsee usein keskeisellä paikalla kaupunkirakenteessa tai esimerkiksi asukaspuistossa.
 
 ![Lipputanko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/lipputanko.jpg?ssl=1&w=450)
 
 
-* Mattoteline / Carpet rack
+* [Mattoteline](Mattoteline) / [Carpet rack](Mattoteline)
   * Mattoteline mattojen tamppaukseen.
   * A carpet rack for beating of carpets.
 
 ![Mattoteline](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/mattoteline.jpg?ssl=1&w=450)
 
-* Opastaulu / Guide sign
+* [Opastaulu](Opastaulu) / [Guide sign](Opastaulu)
   * Opastetaulu
 
 ![Opastaulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/opastaulu.jpg?ssl=1&w=450)
 
 * Portti / Gate
 
-* Pumppu / Pump
+* [Pumppu](Pumppu) / [Pump](Pumppu)
   * Esimerkiksi vesipumppu
 
 ![Pumppu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/pumppu.jpg?ssl=1&w=450)
 
-* Puutarhakeinu / Lawn swing
+* [Puutarhakeinu](Puutarhakeinu) / [Lawn swing](Puutarhakeinu)
   * Puutarhakeinuja voi sijaita esimerkiksi puistoissa ja asukaspuistoissa.
 
 ![Puutarhakeinu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/img_4647.jpg?ssl=1&w=450)
 
-* Pyöräteline / Bicycle stand
+* [Pyöräteline](Pyöräteline) / [Bicycle stand](Pyöräteline)
   * Teline, johon voi jättää polkupyörät parkkiin. Useimmiten telin on tehty siten, että polkupyörät on helppo lukita kiinni siihen.
 
 ![Pyöräteline](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/pyc3b6rc3a4teline.jpg?ssl=1&w=450)
 
 
-* Pyykinkuivausteline / Clothes rack
+* [Pyykinkuivausteline](Pyykinkuivausteline) / [Clothes rack](Pyykinkuivausteline)
   * Pyykkien kuivaamiseen tarkoitettu teline.
 
 
-* Silta / Bridge
+* [Silta](Silta) / [Bridge](Silta)
   * Kaupunkirakenteessa oleva silta.
 
 ![Silta](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/silta.jpg?ssl=1&w=450)
 
-* Tarinataulu / Story sign
+* [Tarinataulu](Tarinataulu) / [Story sign](Tarinataulu)
   * Taulu, jossa on kerrottu leikkipuistoon liittyvä (satu)tarina.
 
 ![Tarinataulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tarinataulu1.png?ssl=1&w=450)
 
 
-* Tomutusteline / Dust rack
+* [Tomutusteline](Tomutusteline) / [Dust rack](Tomutusteline)
   * Mattojen ja muiden tekstiilien tomutukseen ja tuuletukseen tarkoitettu teline.
 
 ![Tomutusteline](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/tomutusteline.jpg?ssl=1&w=450)
 
 
-* Viljelylaatikko / Cultivation box
+* [Viljelylaatikko](Viljelylaatikko) / [Cultivation box](Viljelylaatikko)
   * Kasvien ym. kasvattamiseen tarkoitettu laatikko.
 
-* Portaat / Stairway
+* [Portaat](Portaat) / [Stairway](Portaat)
   * Kaupunkirakenteessa oleva porrasrakenne.
 
 ![Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)
