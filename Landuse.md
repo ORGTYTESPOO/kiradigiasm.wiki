@@ -30,7 +30,7 @@
 | [Käytävä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%A4yt%C3%A4v%C3%A4) | [Corridor](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%A4yt%C3%A4v%C3%A4) | ![Käytävä](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kc3a4ytc3a4vc3a4.jpg?ssl=1&w=450) |
 | [Leikkipaikka](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkipaikka) | [Playground](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkipaikka) | ![Leikkipaikka](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/palttinapuistonleikkipaikka_dsc00394-1.jpg?ssl=1&w=450) |
 | [Matonpesupaikka](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Matonpesupaikka) | [Carpet-washing area](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Matonpesupaikka) | ![Matonpesupaikka](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/espoonlahdenmatonpesupaikka1.jpg?ssl=1&w=450) |
-| [Portaat](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/espoonlahdenmatonpesupaikka1.jpg?ssl=1&w=450) | [Stairway](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/espoonlahdenmatonpesupaikka1.jpg?ssl=1&w=450) | ![Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450) |
+| [Portaat](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Portaat) | [Stairway](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Portaat) | ![Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450) |
 | [Pulkkamäki](Pulkkamäki) | [Toboggan slide](Pulkkamäki) | ![Pulkkamäki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/pulkkamc3a4ki.jpg?ssl=1&w=450) |
 | Puurekisteri | Wood register ||
 | [Sähkölinja](Sähkölinja) | [Power line](Sähkölinja) | [Sähkölinja](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/sc3a4hkc3b6linja.jpg?ssl=1&w=450) |
