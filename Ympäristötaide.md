@@ -1,4 +1,4 @@
-## Varustelaji
+## Varustelajit
 
 * Ulkoveistokset / Sculptures
 
