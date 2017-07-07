@@ -1,0 +1,6 @@
+## Hiekoitushiekkalaatikko / Sanding-sand box
+
+* Laatikko, joka sisältää hiekoitushiekkaa.
+* A box that contains sanding-sand.
+
+![Hiekoitushiekkalaatikko](https://camo.githubusercontent.com/0a834542075a9f56fc8cafd10d59a0c73fee8f7c/68747470733a2f2f69312e77702e636f6d2f6b616b65646967692e66696c65732e776f726470726573732e636f6d2f323031372f30362f6869656b6f697475736c616174696b6b6f2e6a70673f73736c3d3126773d343530)
