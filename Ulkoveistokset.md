@@ -1,3 +1,3 @@
 ## Ulkoveistokset / Sculptures
 
-![Ulkoveistokset](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ymp%C3%A4rist%C3%B6taide)
+![Ympäristötaide](https://camo.githubusercontent.com/6290c2997050da1cc3a7a14b311ce525489ea9c1/68747470733a2f2f69302e77702e636f6d2f6b616b65646967692e66696c65732e776f726470726573732e636f6d2f323031372f30362f756c6b6f76656973746f732e6a70673f73736c3d3126773d343530)
