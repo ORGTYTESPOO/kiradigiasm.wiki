@@ -1,5 +1,5 @@
 ## Ulkoilualue / Outdoor recreation area
 
-* Ulkoiluun tarkoitettu viheralue.
+* Ulkoiluun tarkoitettu [viheralue](viheralue).
 
-* A green area for outdoor recreation.
+* A [green area](viheralue) for outdoor recreation.
