@@ -104,7 +104,14 @@
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roskasäiliö">Roskasäiliö</a></li>
 </ul>
 </details>
-<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Penkit ja pöydät</a></li>  
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Penkit ja pöydät</a></li>
+<summary>Varustelajit-Penkit ja pöydät</summary>
+<ul>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kalusteryhmä">Kalusteryhmä</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkki">Penkki</a></li>
+<li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pöytä">Pöytä</a></li>
+</ul>
+</details> 
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkiv%C3%A4lineet">Leikkivälineet</a></li>  
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Rakenteet">Rakenteet</a></li>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ymp%C3%A4rist%C3%B6taide">Ympäristötaide</a></li>
