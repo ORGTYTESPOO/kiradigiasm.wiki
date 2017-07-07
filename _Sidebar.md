@@ -105,6 +105,7 @@
 </ul>
 </details>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Penkit ja pöydät</a></li>
+<details>
 <summary>Varustelajit-Penkit ja pöydät</summary>
 <ul>
 <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kalusteryhmä">Kalusteryhmä</a></li>
