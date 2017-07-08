@@ -18,8 +18,8 @@ Listing the most common use cases we can deduce how to design the db and what to
 |We order a traffic sign pattern recognition data yearly|Inserting collected data mass of traffic signs | DW | once | ? |
 
   
-## 1. Example of a performace test in PostgreSQL - Reporting areas
-### 1.1 Separate area tables for streets and green areas
+## Example of a performace test in PostgreSQL - Reporting areas
+### Separate area tables for streets and green areas
 
 1.   `EXPLAIN ANALYZE`
 1.   `SELECT SUM(ST_Area(geom)) AS area, `
