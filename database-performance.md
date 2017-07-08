@@ -1,15 +1,21 @@
+# Why?
+We need to ensure that the data structures enable efficient queries. Otherwise people using apps and reports wait longer for the data to load.  
+There's a trade-off between efficient reporting and operative use. To find out the real world need we held user workshops with different user groups. First we created profiles for different groups i.e. everyday users, everyday management, higher level of management etc. Then we interviewed chosen people from each group together and separately and wrote user stories. From user stories we were able to deduce the technical use cases.  
+Listing the most common use cases we can deduce how to design the db and what to emphasize.   
 # Most common use cases (or user stories)  
-|User story|used for|Data has to be updated|How many assets involved|
-| ---- | ----  | ----  | ---- |
-|Square metres of areas|reporting|once a night|2000 - 60 000 assets|
-|Updating equipment|operative|instantly | max. 500 assets/day|
-|Inserting equipment|operative|instantly | max. 10 assets/day| 
-|Deleting equipment|operative|instantly | max. 10 assets/day| 
-|Calculating length of streets and pavements grouped by the surface material|reporting|once a night|2000-60 000 assets|
-|Playground Equipment lists grouped by location, address, model | reporting | once a night | max. 50 assets|
-|Equipment lists grouped by location, address, model | reporting | once a night | ca. 10 000 - 30 000 assets|
-|Inserting surface layers|operative|instantly|?|
-|Inserting collected data mass of traffic signs | DW | once | ? |
+|User story|Use case|used for|Data has to be updated|How many assets involved|
+| ---- | ---- | ----  | ----  | ---- |
+|I order area maintenance  based on square metres|Square metres of areas|reporting|once a night|2000 - 60 000 assets|
+|I need to change information  in the field if I change a traffic sign|Updating equipment|operative|instantly | max. 500 assets/day|
+|I add new trash bins |Inserting equipment|operative|instantly | ca.10 assets/day/year|
+|When a new park or a road is built we plant tens of trees, bushes and flowers| Inserting vegetation|operative|instantly | ca. 10 assets/day/year|
+|The sign was no longer needed so it was removed|Deleting equipment|operative|instantly | max. 10 assets/day|  
+|The trees were planted too close  to each other so one was cut down|Deleting vegetation|operative|instantly | max. 10 assets/day|
+|I need yearly reports for the budget management|Calculating length of streets and pavements grouped by the surface material|reporting|once a night|2000-60 000 assets|
+|I need to make playground safety checks|Playground Equipment lists grouped by location, address, model | reporting | once a night | max. 50 assets|
+|I need to be able to provide equipment lists for the contractor|Equipment lists grouped by location, address, model | reporting | once a night | ca. 10 000 - 30 000 assets|
+|I want to keep track of all the pavings  that we do so that we know what material was used   beneath the top surface layer and how old the layers are|Inserting surface layers|operative|instantly|?|
+|We order a traffic sign pattern recognition data yearly|Inserting collected data mass of traffic signs | DW | once | ? |
 
   
 ## 1. Example of a performace test in PostgreSQL - Reporting areas
