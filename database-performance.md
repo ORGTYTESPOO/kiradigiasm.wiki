@@ -42,8 +42,8 @@ Listing the most common use cases we can deduce how to design the db and what to
 *         `->  HashAggregate  (cost=15621.52..15621.66 rows=14 width=388) (actual time=1022.816..1022.820 rows=15 loops=1)`
 *               `Group Key: green.maintenanceclasstext`
 *               `->  Seq Scan on green  (cost=0.00..14279.01 rows=179001 width=388) (actual time=0.026..649.096 rows=179001 loops=1)`
-* `Planning time: 0.081 ms`
-* `Execution time: 1092.224 ms`
+Planning time: **0.081 ms**   
+Execution time: **1092.224 ms**
 
 ## 2. One table for all the areas
 
@@ -57,5 +57,12 @@ Listing the most common use cases we can deduce how to design the db and what to
 * ` HashAggregate  (cost=17852.80..17853.00 rows=20 width=463) (actual time=439.457..439.464 rows=21 loops=1)`
 * `   Group Key: maintenanceclasstext`
 * `   ->  Seq Scan on assetarea  (cost=0.00..16483.60 rows=182560 width=463) (actual time=0.025..78.140 rows=182560 loops=1)`
-* ` Planning time: 0.045 ms`
-* ` Execution time: 439.510 ms`
+Planning time: **0.045 ms**   
+Execution time: **439.510 ms**
+
+## 3. Statistics
+|Table count| Planning time ms | Execution time ms |  
+| ---- | ---- | ---- |
+| 2 | 0.081 | 1092.224|
+| 1 | 0.045 | 439.510 |  
+* We can see that reporting is faster if we keep all the areas in the same table. 
