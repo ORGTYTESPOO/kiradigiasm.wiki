@@ -45,7 +45,7 @@ Listing the most common use cases we can deduce how to design the db and what to
 * `Planning time: 0.081 ms`
 * `Execution time: 1092.224 ms`
 
-### 1.2 Joined area tables
+### 1.2 One table for all the areas
 
 1. `EXPLAIN ANALYZE`
 1. `SELECT SUM(ST_Area(geom)) AS area, `
