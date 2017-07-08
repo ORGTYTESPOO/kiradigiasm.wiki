@@ -12,7 +12,7 @@
 |Inserting collected data mass of traffic signs | DW | once | ? |
 
   
-## 1. Reporting areas
+## 1. Example of a performace test in PostgreSQL - Reporting areas
 ### 1.1 Separate area tables for streets and green areas
 
 1.   `EXPLAIN ANALYZE`
@@ -53,5 +53,3 @@
 * `   ->  Seq Scan on assetarea  (cost=0.00..16483.60 rows=182560 width=463) (actual time=0.025..78.140 rows=182560 loops=1)`
 * ` Planning time: 0.045 ms`
 * ` Execution time: 439.510 ms`
-
-## 2. Lengths
