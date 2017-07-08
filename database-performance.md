@@ -1,6 +1,6 @@
 # Why?
 We need to ensure that the data structures enable efficient queries. Otherwise people using apps and reports wait longer for the data to load.  
-There's a trade-off between efficient reporting and operative use. To find out the real world need we held user workshops with different user groups. First we created profiles for different groups i.e. everyday users, everyday management, higher level of management etc. Then we interviewed chosen people from each group together and separately and wrote user stories. From user stories we were able to deduce the technical use cases.  
+There's a trade-off between efficient reporting and operative use. To find out the real world need we held user workshops with different user groups. First we created profiles for different groups i.e. everyday users, everyday management, higher level of management etc. Then we interviewed chosen people from each group together and separately and wrote user stories. From the user stories we were able to deduce the technical use cases.  
 Listing the most common use cases we can deduce how to design the db and what to emphasize.   
 # Most common use cases (or user stories)  
 |User story|Use case|used for|Data has to be updated|How many assets involved|
