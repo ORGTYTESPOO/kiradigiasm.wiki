@@ -98,9 +98,10 @@ A big emphasis must be put on how the queries are built to see that they are eff
 |Query|Data|large set|small set|
 |Query|Index|no index|has index|
 |Query|Joins|used joins|no joins|
-|Insert|Index|if used|drop index|
 |Insert|Data|large set|small set|
-|Delete|Index|no effect|no effect|
+|Insert|Index|if used|drop index|
 |Delete|Data|large set|small set|
-|Update|Index|no effect|no effect|
+|Delete|Index|no effect|no effect|
 |Update|Data|large set|small set|
+|Update|Index|no effect|no effect|
+
