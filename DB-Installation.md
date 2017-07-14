@@ -29,6 +29,17 @@ Create a postgis extension for your just created database "asm-2017-xx-xx"
 `CREATE EXTENSION postgis;`
 # Load SQL
 * Replace [youradmin] with your admin role (i.e postgres)
-* Run [asm.sql](https://github.com/ORGTYTESPOO/kiradigiasm/blob/master/asm.sql)
+* Run [asm.sql](https://github.com/ORGTYTESPOO/kiradigiasm/blob/master/asm.sql)   
+From command line:   
+`psql -h your_serverIPaddress -d asm-2017-xx-xx -U your_admin -p 5432 -a -q -f C:\the_path\aws.sql`   
+Where:   
+-h PostgreSQL server IP address   
+-d name of the asm database and version  
+-U your admin user name   
+-p port which PostgreSQL server is listening on   
+-a all echo   
+-q quiet   
+-f path to SQL script   
+
 # UML (click image)
 [![](https://raw.githubusercontent.com/ORGTYTESPOO/kiradigiasm/master/asm.png)](https://raw.githubusercontent.com/ORGTYTESPOO/kiradigiasm/master/asm.png)
