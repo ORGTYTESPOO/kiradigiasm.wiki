@@ -18,8 +18,8 @@ With English encoding:
 `-- DROP DATABASE "asm-2017-xx-xx";`   
 `CREATE DATABASE "asm-2017-xx-xx"`   
     `WITH OWNER = [your_admin]`   
-    `ENCODING = 'UTF8'`
-    `TABLESPACE = pg_default`    
+    `ENCODING = 'UTF8'`    
+    `TABLESPACE = pg_default`      
     `LC_COLLATE = 'en_US.UTF-8'`   
     `LC_CTYPE = 'en_US.UTF-8'`      
     `CONNECTION LIMIT = -1;`   
