@@ -30,7 +30,7 @@ Create a postgis extension for your just created database "asm-2017-xx-xx"
 # Load SQL
 * Replace [youradmin] with your admin role (i.e postgres)
 * Run [asm.sql](https://github.com/ORGTYTESPOO/kiradigiasm/blob/master/asm.sql)   
-From command line:   
+From command line (Psql -tool in Windows):   
 `psql -h hostIP -d asm-2017-xx-xx -U your_admin -p 5432 -a -q -f C:\the_path\aws.sql`   
 Where:   
 -h PostgreSQL server IP address   
