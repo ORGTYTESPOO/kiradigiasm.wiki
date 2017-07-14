@@ -9,7 +9,7 @@
         LC_COLLATE = 'fi_FI.UTF-8'
         LC_CTYPE = 'fi_FI.UTF-8'
         CONNECTION LIMIT = -1;
-# Create extension postgis
+# Create extension postgis for your just created database "asm-xx-xx"
 `CREATE EXTENSION postgis;`
 # Load SQL
 * Replace [youradmin] with your admin role (i.e postgres)
