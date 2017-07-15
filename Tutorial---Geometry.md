@@ -18,9 +18,9 @@ Table trashdatatable
  
 | id | model |brand|installed|installer|material| geom |   
 | ---- | ---- |  ---- |  ---- |  ---- |  ---- |  ---- |   
-|1|Molok Oy | Bio System Deep | 2017-07-15 | Guybrush Threepwood | wood | 0101000020270F00004260E576244D7841C74B37E119785941| 
-|2|Molok Oy | Classic | 2017-07-15 | Elaine Marley | steel |  0101000020270F00007368915B0B4E78418D976E4A0B835941| 
-|3| L & T | City | 2017-07-15 | LeChuck | plastic | 0101000020270F00003BDF4FD50A4E78417B14AE5718835941|    
+|1|L & T | City 30 | 2017-07-15 | Guybrush Threepwood | wood | 0101000020270F00004260E576244D7841C74B37E119785941| 
+|2|L & T | City 100 | 2017-07-15 | Elaine Marley | steel |  0101000020270F00007368915B0B4E78418D976E4A0B835941| 
+|3| L & T | City 60 | 2017-07-15 | LeChuck | plastic | 0101000020270F00003BDF4FD50A4E78417B14AE5718835941|    
 
 
 ## Extracting x,y,z and creating a temporary table      
@@ -28,14 +28,14 @@ Table trashdatatable
         SELECT id,     
                ST_X(trashdatatable.geom) AS X1, --point x  
                ST_Y(trashdatatable.geom) AS Y1, -- point y
-               ST_Z(trashdatatable.geom) AS Y1, -- returns null if not available
+               ST_Z(trashdatatable.geom) AS Z1 -- returns null if not available
         FROM trashdatatable;     
 
 
 
-## Creating a new multipoint geometry from x, y and z columns into asm.Asset -table.   
+## Creating a new multipoint geometry from x, y and z columns and INSERTing into asm.Asset -table.   
 
-    INSERT INTO asm."Asset" (dataid, geom_point)   
+    INSERT INTO asm."Asset" (dataid , geom_point)   
                 SELECT id,   
                        ST_Collect(ST_SetSRID(ST_MakePoint(cast(x as double precision),   
                                                           cast(y as double precision),   
@@ -44,4 +44,13 @@ Table trashdatatable
             GROUP BY id;
 
 
+
+## Inserting into TrashEquipment table from Trashdatatable and asm.Asset     
+
+    INSERT INTO equipments."TrashEquipment" ( model , brand , installed , installer , material, gid_Asset)
+                SELECT t.model, t.brand, t.installed, t.installer, t.material, a.gid
+                FROM trashdatatable t
+                JOIN asm."Asset" a  ON (a.dataid = t.id);    
+
    
+Notice that all the data was written into the Equipment table as well.   
