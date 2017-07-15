@@ -12,23 +12,24 @@ To be sure you might want to dissemble the geometry attribute into x, y and z an
 
 # Example    
 
-## The Data   
+## The Data - a shapefile of 3 new trash bins     
 
-Table sometable   
-|id|geom|
-| ---- | ---- |
-|1|0101000020270F00004260E576244D7841C74B37E119785941|
-|2|0101000020270F00007368915B0B4E78418D976E4A0B835941|
-|3|0101000020270F00003BDF4FD50A4E78417B14AE5718835941|
+Table trashdatatable  
+ 
+| id | geom | model |brand|installed|installer|material|   
+| ---- | ---- |  ---- |  ---- |  ---- |  ---- |  ---- |   
+|1|0101000020270F00004260E576244D7841C74B37E119785941|  |||   
+|2|0101000020270F00007368915B0B4E78418D976E4A0B835941|   
+|3|0101000020270F00003BDF4FD50A4E78417B14AE5718835941|   
 
 
 ## Extracting x,y,z    
-    CREATE TABLE data_loading_table 
+    CREATE TABLE temp_trash_table    
         SELECT id,     
-               ST_X(sometable.geom) AS X1, --point x  
-               ST_Y(sometable.geom) AS Y1, -- point y
-               ST_Z(sometable.geom) AS Y1, -- returns null if not available
-        FROM sometable;     
+               ST_X(trashdatatable.geom) AS X1, --point x  
+               ST_Y(trashdatatable.geom) AS Y1, -- point y
+               ST_Z(trashdatatable.geom) AS Y1, -- returns null if not available
+        FROM trashdatatable;     
 
 
 
@@ -39,7 +40,7 @@ Table sometable
                        ST_Collect(ST_SetSRID(ST_MakePoint(cast(x as double precision),   
                                                           cast(y as double precision),   
                                                           cast(z as double precision),0.0),3879))     
-    	    FROM data_loading_table   
+    	    FROM temp_trash_table   
             GROUP BY id;
 
 
