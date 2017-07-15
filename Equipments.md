@@ -1,0 +1,15 @@
+# Inserting   
+Equipments are divided into 3 tables.  
+* Asset   
+* Equipment (parent)   
+* Equipment (multiple child tables depending on the type and group)     
+A row in the Asset table can exist on it's own.   
+A row in the Equipment tables cannot exist without a row in the Asset table because of a Foreign Key constraint.    
+
+1. Insert a row into the Asset -table.  Be sure to insert a dataid from the original data to be able to join the right rows later on.   
+1. Insert a row into the correct child table e.g. TrashEquipment. This will insert a row with the same attributes into the parent Equipment -table with the correct foreign key id (reference to the dataid).       
+   
+   
+# Updating   
+
+# Deleting    
