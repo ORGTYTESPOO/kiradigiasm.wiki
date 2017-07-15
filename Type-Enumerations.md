@@ -13,6 +13,7 @@ This example creates an enumerated type and uses it in a table definition:
 ***
 
 **You can add new values to Type Enumerations like this:**       
-`ALTER TYPE enum_type ADD VALUE 'new_value'; -- appends to list   `
-`ALTER TYPE enum_type ADD VALUE 'new_value' BEFORE 'old_value';   `
-`ALTER TYPE enum_type ADD VALUE 'new_value' AFTER 'old_value';`   
+`ALTER TYPE enum_type ADD VALUE 'new_value'; -- appends to list`   
+`ALTER TYPE enum_type ADD VALUE 'new_value' BEFORE 'old_value';`   
+`ALTER TYPE enum_type ADD VALUE 'new_value' AFTER 'old_value';`    
+   
