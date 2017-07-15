@@ -10,21 +10,21 @@ Using ST_Multi works only for 2D geometry:
 
 To be sure you might want to dissemble the geometry attribute into x, y and z and rebuild it.    
 
-# Example    
+# Example 1  - a shapefile of 3 new trash bins     
 
-## The Data - a shapefile of 3 new trash bins     
+## The Data      
 
 Table trashdatatable  
  
-| id | geom | model |brand|installed|installer|material|   
+| id | model |brand|installed|installer|material| geom |   
 | ---- | ---- |  ---- |  ---- |  ---- |  ---- |  ---- |   
-|1|0101000020270F00004260E576244D7841C74B37E119785941|  |||   
-|2|0101000020270F00007368915B0B4E78418D976E4A0B835941|   
-|3|0101000020270F00003BDF4FD50A4E78417B14AE5718835941|   
+|1|Molok Oy | Bio System Deep | 2017-07-15 | Guybrush Threepwood | wood | 0101000020270F00004260E576244D7841C74B37E119785941| 
+|2|Molok Oy | Classic | 2017-07-15 | Elaine Marley | steel |  0101000020270F00007368915B0B4E78418D976E4A0B835941| 
+|3| L & T | City | 2017-07-15 | LeChuck | plastic | 0101000020270F00003BDF4FD50A4E78417B14AE5718835941|    
 
 
-## Extracting x,y,z    
-    CREATE TABLE temp_trash_table    
+## Extracting x,y,z and creating a temporary table      
+    CREATE TABLE temp_trash_table AS     
         SELECT id,     
                ST_X(trashdatatable.geom) AS X1, --point x  
                ST_Y(trashdatatable.geom) AS Y1, -- point y
@@ -33,7 +33,7 @@ Table trashdatatable
 
 
 
-## Creating a new geometry from x, y and z columns into asm.Asset -table.   
+## Creating a new multipoint geometry from x, y and z columns into asm.Asset -table.   
 
     INSERT INTO asm."Asset" (dataid, geom_point)   
                 SELECT id,   
