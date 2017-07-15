@@ -1,0 +1,46 @@
+# **Points**   
+
+# Some ERRORS that might come up   
+
+`ERROR: Geometry type (Point) does not match column type (MultiPoint)`   
+Trying to insert geometry from table a to table b when table a has POINT and table b has MULTIPOINT   
+
+`ERROR: Column has Z dimension but geometry does not`   
+Using ST_Multi works only for 2D geometry:   
+
+To be sure you might want to dissemble the geometry attribute into x, y and z and rebuild it.    
+
+# Example    
+
+## The Data   
+
+Table sometable   
+|id|geom|
+| ---- | ---- |
+|1|0101000020270F00004260E576244D7841C74B37E119785941|
+|2|0101000020270F00007368915B0B4E78418D976E4A0B835941|
+|3|0101000020270F00003BDF4FD50A4E78417B14AE5718835941|
+
+
+## Extracting x,y,z    
+    CREATE TABLE data_loading_table 
+        SELECT id,     
+               ST_X(sometable.geom) AS X1, --point x  
+               ST_Y(sometable.geom) AS Y1, -- point y
+               ST_Z(sometable.geom) AS Y1, -- returns null if not available
+        FROM sometable;     
+
+
+
+## Creating a new geometry from x, y and z columns into asm.Asset -table.   
+
+    INSERT INTO asm."Asset" (dataid, geom_point)   
+                SELECT id,   
+                       ST_Collect(ST_SetSRID(ST_MakePoint(cast(x as double precision),   
+                                                          cast(y as double precision),   
+                                                          cast(z as double precision),0.0),3879))     
+    	    FROM data_loading_table   
+            GROUP BY id;
+
+
+   
