@@ -23,7 +23,9 @@ Table trashdatatable
 |3| L & T | City 60 | 2017-07-15 | LeChuck | plastic | 0101000020270F00003BDF4FD50A4E78417B14AE5718835941|    
 
 
-## Extracting x,y,z and creating a temporary table      
+## Extracting x,y,z and creating a temporary table  
+
+### If you are lucky enough to have a simple POINT the following works:       
     CREATE TABLE temp_trash_table AS     
         SELECT id,     
                ST_X(trashdatatable.geom) AS X1, --point x  
@@ -31,6 +33,49 @@ Table trashdatatable
                ST_Z(trashdatatable.geom) AS Z1 -- returns null if not available
         FROM trashdatatable;     
 
+### Otherwise we need some extra steps:   
+
+ST_AsText returns MULTIPOINT(first_coord second_coord)   
+
+    SELECT ST_AsText(geom) FROM public.varuste;
+
+You'd get a listing like this 
+
+    MULTIPOINT(25477715.584 6680765.681)
+    MULTIPOINT(25477676.761 6680732.478)
+    ...
+
+We want the position of first bracket '(' which in this case is always 11   
+
+    SELECT position('(' in ST_AsText(geom)) FROM public.varuste;   
+
+We also want to know where there's a space btw the coords   
+
+    SELECT position(' 6' in ST_AsText(geom)) FROM public.varuste;
+
+This char index varies as some coordinates have decimals and others don't   
+So we cut the string from index 12 since it is the next character after '(' that was 11   
+
+    SELECT substring(ST_AsText(geom) from 12 ) FROM public.varuste;   
+
+This would return us   
+
+    25477715.584 6680765.681)   
+    25477676.761 6680732.478)   
+    25477676 6680730.847)   
+
+Not ok though, we want to extract both x and y separately   
+We have to make our code a bit more dynamic   
+    SELECT substring(ST_AsText(geom) from position('(' in ST_AsText(geom))+1 ) FROM public.varuste;   
+
+And add the space location   
+The substring function works as follows: substring (the_string FROM index_to_start FOR length_of_substring)   
+**length_of_substring**  = index of ' 6' - index of '(' e.g. 24-12   
+
+    SELECT substring(ST_AsText(geom) from position('(' in ST_AsText(geom) )+1   
+                     FOR position(' 6' in ST_AsText(geom))-position('(' in ST_AsText(geom))  
+                     ) 
+    FROM public.varuste;   
 
 
 ## Creating a new multipoint geometry from x, y and z columns and INSERTing into asm.Asset -table.   
