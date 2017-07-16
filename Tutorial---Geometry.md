@@ -12,7 +12,7 @@ To be sure you might want to dissemble the geometry attribute into x, y and z an
 
 # Example 1  - a shapefile of 3 new trash bins     
 
-## The Data      
+## 1. The Data      
 
 Table trashdatatable  
  
@@ -23,9 +23,9 @@ Table trashdatatable
 |3| L & T | City 60 | 2017-07-15 | LeChuck | plastic | 0101000020270F00003BDF4FD50A4E78417B14AE5718835941|    
 
 
-## Extracting x,y,z and creating a temporary table  
+## 2. Extracting x,y,z and creating a temporary table  
 
-### If you are lucky enough to have a simple POINT the following works:       
+### 2.1. If you are lucky enough to have a simple POINT the following works:       
     CREATE TABLE temp_trash_table AS     
         SELECT id,     
                ST_X(trashdatatable.geom) AS X1, --point x  
@@ -33,7 +33,7 @@ Table trashdatatable
                ST_Z(trashdatatable.geom) AS Z1 -- returns null if not available
         FROM trashdatatable;     
 
-### Otherwise we need some extra steps:   
+### 2.2. Otherwise we need some extra steps:   
 
 ST_AsText returns MULTIPOINT(first_coord second_coord)   
 
@@ -78,7 +78,7 @@ The substring function works as follows: **substring**(the_string **FROM** index
     FROM public.varuste;   
 
 
-## Creating a new multipoint geometry from x, y and z columns and INSERTing into asm.Asset -table.   
+## 3. Creating a new multipoint geometry from x, y and z columns and INSERTing into asm.Asset -table.   
 
     INSERT INTO asm."Asset" (dataid , geom_point)   
                 SELECT id,   
@@ -90,7 +90,7 @@ The substring function works as follows: **substring**(the_string **FROM** index
 
 
 
-## Inserting into TrashEquipment table from Trashdatatable and asm.Asset     
+## 4. Inserting into TrashEquipment table from Trashdatatable and asm.Asset     
 
     INSERT INTO equipments."TrashEquipment" ( model , brand , installed , installer , material, gid_Asset)
                 SELECT t.model, t.brand, t.installed, t.installer, t.material, a.gid
