@@ -1,2 +1,4 @@
-1. [Equipment tutorials](Tutorial-Equipments)
-1. [Geometry cheatsheet](Geometry-Cheatsheet)
+# To get you started   
+1. [Equipment tutorials](Tutorial-Equipments)   
+
+more tutorials coming up! 
