@@ -17,7 +17,7 @@
     </ul>
     </details>
 1. [DB Performance](database-performance)   
-1. Attributes
+1. Attributes and their descriptions   
     * [MaintenanceClass](MaintenanceClass)
     * [WinterMaintenance](WinterMaintenance) 
     * [Owner](Owner)
