@@ -17,7 +17,7 @@ To be sure you might want to dissemble the geometry attribute into x, y and z an
 Table trashdatatable  
  
 | id | model |brand|installed|material| geom |   
-| ---- | ---- |  ---- |  ---- |  ---- |  ---- |  ---- |   
+| ---- | ---- |  ---- |  ---- |  ---- |  ---- |   
 |1|L & T | City 30 | 2017-07-15 | wood | 0101000020270F00004260E576244D7841C74B37E119785941| 
 |2|L & T | City 100 | 2017-07-15 | steel |  0101000020270F00007368915B0B4E78418D976E4A0B835941| 
 |3| L & T | City 60 | 2017-07-15 | plastic | 0101000020270F00003BDF4FD50A4E78417B14AE5718835941|    
