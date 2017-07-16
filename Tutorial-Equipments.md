@@ -10,10 +10,11 @@ Equipments are divided into 3 tables.
     1. [Loading data with QGIS](https://opengisgal.wordpress.com/author/saarapakarinen/)   
 1. Insert a row into the Asset -table.  Be sure to insert a dataid from the original data to be able to join the right rows later on.
 1. Insert a row (or rows) into the correct child table e.g. TrashEquipment. This will insert a row (or rows) with the same attributes into the parent Equipment -table with the correct foreign key id (reference to the asset gid).       
-1.  [Example with code](Tutorial-Equipment-Geometry)   
-1. Link equipments to InfraParts with an analysis
-1. [Example with code](Tutorial-Linking-Eq-InfraPart)
-   
-# Updating   
+[Example with code](Tutorial-Equipment-Geometry)   
 
-# Deleting    
+# Link equipments to InfraParts with an analysis
+1. [Example with code](Tutorial-Linking-Eq-InfraPart)   
+   
+# Updating  
+
+# Deleting   
