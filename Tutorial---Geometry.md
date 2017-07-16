@@ -77,8 +77,45 @@ The substring function works as follows: **substring**(the_string **FROM** index
                      ) 
     FROM trashdatatable;   
 
+We want the first function to be our X but Y is also needed. We already know that Y is between ' ' and ')'   
+
+    SELECT substring(ST_AsText(geom) from position('(' in ST_AsText(geom))+1 
+                     FOR position(' 6' in ST_AsText(geom))-position('(' in ST_AsText(geom))-1  
+                    ) as x,
+            substring(ST_AsText(geom) from position(' 6' in ST_AsText(geom))+1 
+                     FOR position(')' in ST_AsText(geom))-position(' 6' in ST_AsText(geom))-1  
+                    ) as y                
+    FROM trashdatatable;   
+
+If this works it returns something like    
+
+|x| y|
+| --| --|
+|25477715.584|6680765.681|
+|25477676.761|6680732.478|
+|...|...|   
+
+-- you are ready to build the temporary table to help us insert the right kind of geometry into Asset table
+DROP TABLE temp_trash_table;
+CREATE TABLE temp_trash_table AS
+SELECT id,
+        substring(ST_AsText(geom) from position('(' in ST_AsText(geom))+1 
+                 FOR position(' 6' in ST_AsText(geom))-position('(' in ST_AsText(geom))-1  
+                ) as x,
+        substring(ST_AsText(geom) from position(' 6' in ST_AsText(geom))+1 
+                 FOR position(')' in ST_AsText(geom))-position(' 6' in ST_AsText(geom))-1  
+                ) as y,
+                0 as z
+FROM trashdatatable;
+
+
+
 
 ## 3. Creating a new multipoint geometry from x, y and z columns and INSERTing into asm.Asset -table.   
+
+We are using a function ST_MakePoint to make a 3D point, ST_SetSRID to set the coordinate system and   
+finally ST_Collect to make the point MULTI*   
+Remember that the extracted x, y and z are all text so we need a cast to make them double (number type with decimals)   
 
     INSERT INTO asm."Asset" (dataid , geom_point)   
                 SELECT id,   
