@@ -16,11 +16,11 @@ To be sure you might want to dissemble the geometry attribute into x, y and z an
 
 Table trashdatatable  
  
-| id | model |brand|installed|installer|material| geom |   
+| id | model |brand|installed|material| geom |   
 | ---- | ---- |  ---- |  ---- |  ---- |  ---- |  ---- |   
-|1|L & T | City 30 | 2017-07-15 | Guybrush Threepwood | wood | 0101000020270F00004260E576244D7841C74B37E119785941| 
-|2|L & T | City 100 | 2017-07-15 | Elaine Marley | steel |  0101000020270F00007368915B0B4E78418D976E4A0B835941| 
-|3| L & T | City 60 | 2017-07-15 | LeChuck | plastic | 0101000020270F00003BDF4FD50A4E78417B14AE5718835941|    
+|1|L & T | City 30 | 2017-07-15 | wood | 0101000020270F00004260E576244D7841C74B37E119785941| 
+|2|L & T | City 100 | 2017-07-15 | steel |  0101000020270F00007368915B0B4E78418D976E4A0B835941| 
+|3| L & T | City 60 | 2017-07-15 | plastic | 0101000020270F00003BDF4FD50A4E78417B14AE5718835941|    
 
 
 ## 2. Extracting x,y,z and creating a temporary table  
@@ -128,11 +128,11 @@ Remember that the extracted x, y and z are all text so we need a cast to make th
 
 ## 4. Inserting into TrashEquipment table from Trashdatatable and asm.Asset   
 
-Note that installer is a restricted value and must exist in "Actors"."Maintainer" table   
+! Note that installer is a restricted value and must exist in "Actors"."Maintainer" table   
 
-        INSERT INTO "Equipments"."TrashEquipment" ( model , brand , installDate , installer , material, "gid_Asset")
-                    SELECT t.model, t.brand, t.installed, t.installer, t.material, a.gid
+        INSERT INTO "Equipments"."TrashEquipment" ( model , brand , installDate , material, "gid_Asset")
+                    SELECT t.model, t.brand, t.installed, t.material, a.gid
                     FROM trashdatatable t
                     JOIN asm."Asset" a  ON (a.dataid = t.id);    
    
-Notice that all the data was written into the Equipment table as well.   
+Notice that all the data was written into both TrashEquipment and Equipment tables. This is because TrashEquipment inherits Equipment table.     
