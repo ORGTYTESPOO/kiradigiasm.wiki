@@ -128,7 +128,7 @@ Remember that the extracted x, y and z are all text so we need a cast to make th
 
 ## 4. Inserting into TrashEquipment table from Trashdatatable and asm.Asset   
 
-Note that installer is a restricted value and must be in "Actors"."Mainteiner" enum TYPE list   
+Note that installer is a restricted value and must exist in "Actors"."Maintainer" table   
 
         INSERT INTO "Equipments"."TrashEquipment" ( model , brand , installDate , installer , material, "gid_Asset")
                     SELECT t.model, t.brand, t.installed, t.installer, t.material, a.gid
