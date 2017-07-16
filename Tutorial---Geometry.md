@@ -95,20 +95,19 @@ If this works it returns something like
 |25477676.761|6680732.478|
 |...|...|   
 
--- you are ready to build the temporary table to help us insert the right kind of geometry into Asset table
-DROP TABLE temp_trash_table;
-CREATE TABLE temp_trash_table AS
-SELECT id,
-        substring(ST_AsText(geom) from position('(' in ST_AsText(geom))+1 
-                 FOR position(' 6' in ST_AsText(geom))-position('(' in ST_AsText(geom))-1  
-                ) as x,
-        substring(ST_AsText(geom) from position(' 6' in ST_AsText(geom))+1 
-                 FOR position(')' in ST_AsText(geom))-position(' 6' in ST_AsText(geom))-1  
-                ) as y,
-                0 as z
-FROM trashdatatable;
+You are ready to build the temporary table to help us insert the right kind of geometry into Asset table   
 
-
+     DROP TABLE temp_trash_table;
+     CREATE TABLE temp_trash_table AS
+     SELECT id,
+            substring(ST_AsText(geom) from position('(' in ST_AsText(geom))+1 
+                     FOR position(' 6' in ST_AsText(geom))-position('(' in ST_AsText(geom))-1  
+                    ) as x,
+            substring(ST_AsText(geom) from position(' 6' in ST_AsText(geom))+1 
+                     FOR position(')' in ST_AsText(geom))-position(' 6' in ST_AsText(geom))-1  
+                    ) as y,
+                    0 as z
+    FROM trashdatatable;   
 
 
 ## 3. Creating a new multipoint geometry from x, y and z columns and INSERTing into asm.Asset -table.   
