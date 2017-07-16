@@ -37,7 +37,7 @@ Table trashdatatable
 
 ST_AsText returns MULTIPOINT(first_coord second_coord)   
 
-    SELECT ST_AsText(geom) FROM public.varuste;
+    SELECT ST_AsText(geom) FROM trashdatatable;
 
 You'd get a listing like this 
 
@@ -47,16 +47,16 @@ You'd get a listing like this
 
 We want the position of first bracket '(' which in this case is always 11   
 
-    SELECT position('(' in ST_AsText(geom)) FROM public.varuste;   
+    SELECT position('(' in ST_AsText(geom)) FROM trashdatatable;   
 
 We also want to know where there's a space btw the coords   
 
-    SELECT position(' 6' in ST_AsText(geom)) FROM public.varuste;
+    SELECT position(' 6' in ST_AsText(geom)) FROM trashdatatable;
 
 This char index varies as some coordinates have decimals and others don't   
 So we cut the string from index 12 since it is the next character after '(' that was 11   
 
-    SELECT substring(ST_AsText(geom) from 12 ) FROM public.varuste;   
+    SELECT substring(ST_AsText(geom) from 12 ) FROM trashdatatable;   
 
 This would return us   
 
@@ -66,7 +66,7 @@ This would return us
 
 Not ok though, we want to extract both x and y separately   
 We have to make our code a bit more dynamic   
-    SELECT substring(ST_AsText(geom) from position('(' in ST_AsText(geom))+1 ) FROM public.varuste;   
+    SELECT substring(ST_AsText(geom) from position('(' in ST_AsText(geom))+1 ) FROM trashdatatable;   
 
 And add the space location   
 The substring function works as follows: **substring**(the_string **FROM** index_to_start **FOR** length_of_substring)   
@@ -75,7 +75,7 @@ The substring function works as follows: **substring**(the_string **FROM** index
     SELECT substring(ST_AsText(geom) from position('(' in ST_AsText(geom) )+1   
                      FOR position(' 6' in ST_AsText(geom))-position('(' in ST_AsText(geom))  
                      ) 
-    FROM public.varuste;   
+    FROM trashdatatable;   
 
 
 ## 3. Creating a new multipoint geometry from x, y and z columns and INSERTing into asm.Asset -table.   
