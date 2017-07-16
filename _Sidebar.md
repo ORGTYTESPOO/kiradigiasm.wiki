@@ -1,7 +1,17 @@
 1. [About](home)
 1. [DB Installation](DB-Installation)
-1. [Tutorials](Tutorials)
-    * [Equipment tutorials](Tutorial-Equipments)
+1. 
+    <details>
+    <summary>Tutorials</summary>
+    <ul>
+    <li> <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tutorial-Equipments">Equipments</a>
+       <ol>
+           <li><a href="https://opengisgal.wordpress.com/2017/04/14/qgis-db-manager-uploading-data-to-postgis/">Loading data with QGIS</a></li>
+           <li>a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tutorial-Inserting-TrashEquipment">Inserting to TrashEquipment</a></li>
+       </ol>
+    </li>
+    </ul>
+    </details>
 1. [DB Performance](database-performance)   
 1. Attributes
     * [MaintenanceClass](MaintenanceClass)
