@@ -136,3 +136,5 @@ Remember that the extracted x, y and z are all text so we need a cast to make th
                     JOIN asm."Asset" a  ON (a.dataid = t.id);    
    
 Notice that all the data was written into both TrashEquipment and Equipment tables. This is because TrashEquipment inherits Equipment table.     
+
+Next tutorial is [Linking an Equipment to InfraPart](Linking-Eq-InfraPart) -table
