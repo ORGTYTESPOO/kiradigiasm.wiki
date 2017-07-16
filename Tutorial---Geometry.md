@@ -126,12 +126,13 @@ Remember that the extracted x, y and z are all text so we need a cast to make th
 
 
 
-## 4. Inserting into TrashEquipment table from Trashdatatable and asm.Asset     
+## 4. Inserting into TrashEquipment table from Trashdatatable and asm.Asset   
 
-    INSERT INTO equipments."TrashEquipment" ( model , brand , installed , installer , material, gid_Asset)
-                SELECT t.model, t.brand, t.installed, t.installer, t.material, a.gid
-                FROM trashdatatable t
-                JOIN asm."Asset" a  ON (a.dataid = t.id);    
+Note that installer is a restricted value and must be in "Actors"."Mainteiner" enum TYPE list   
 
+        INSERT INTO "Equipments"."TrashEquipment" ( model , brand , installDate , installer , material, "gid_Asset")
+                    SELECT t.model, t.brand, t.installed, t.installer, t.material, a.gid
+                    FROM trashdatatable t
+                    JOIN asm."Asset" a  ON (a.dataid = t.id);    
    
 Notice that all the data was written into the Equipment table as well.   
