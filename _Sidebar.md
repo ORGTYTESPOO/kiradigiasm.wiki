@@ -1,6 +1,7 @@
 1. [About](home)
 1. [DB Installation](DB-Installation)
 1. [Tutorials](Tutorials)
+* [Equipment tutorials](Tutorial-Equipments)
 1. [DB Performance](database-performance)   
 1. Attributes
 * [MaintenanceClass](MaintenanceClass)
