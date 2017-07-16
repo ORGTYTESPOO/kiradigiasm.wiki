@@ -6,8 +6,12 @@
     <ul>
     <li> <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tutorial-Equipments">Equipments</a>
        <ol>
-           <li><a href="https://opengisgal.wordpress.com/2017/04/14/qgis-db-manager-uploading-data-to-postgis/">Loading data with QGIS</a></li>
-           <li>a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tutorial-Inserting-TrashEquipment">Inserting to TrashEquipment</a></li>
+           <li><a href="https://opengisgal.wordpress.com/2017/04/14/qgis-db-manager-uploading-data-to-postgis/">Loading 
+                data with QGIS</a>
+           </li>
+           <li>a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tutorial-Inserting-TrashEquipment">Inserting to 
+               TrashEquipment</a>
+           </li>
        </ol>
     </li>
     </ul>
