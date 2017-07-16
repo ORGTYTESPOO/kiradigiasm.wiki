@@ -1,3 +1,2 @@
-Inserting Equipment
-
-Geometry tutorial
+1. [Equipment tutorials](Tutorial-Equipments)
+1. [Geometry cheatsheet](Geometry-Cheatsheet)
