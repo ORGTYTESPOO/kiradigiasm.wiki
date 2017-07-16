@@ -2,7 +2,7 @@
 1. [DB Installation](DB-Installation)
 1. 
     <details>
-    <summary>Tutorials</summary>
+    <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tutorials">Tutorials</a></summary>
     <ul>
     <li> <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tutorial-Equipments">Equipments</a>
        <ol>
