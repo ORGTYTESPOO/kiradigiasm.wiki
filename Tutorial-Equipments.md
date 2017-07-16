@@ -13,7 +13,7 @@ Equipments are divided into 3 tables.
 [Example with code](Tutorial-Equipment-Geometry)   
 
 # Link equipments to InfraParts with an analysis
-1. [Example with code](Tutorial-Linking-Eq-InfraPart)   
+1. [Example with code](Tutorial-Linking-Eq-InfraPart)   (under construction)   
    
 # Updating  
 
