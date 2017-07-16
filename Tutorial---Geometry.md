@@ -69,8 +69,8 @@ We have to make our code a bit more dynamic
     SELECT substring(ST_AsText(geom) from position('(' in ST_AsText(geom))+1 ) FROM public.varuste;   
 
 And add the space location   
-The substring function works as follows: substring (the_string FROM index_to_start FOR length_of_substring)   
-**length_of_substring**  = index of ' 6' - index of '(' e.g. 24-12   
+The substring function works as follows: **substring**(the_string **FROM** index_to_start **FOR** length_of_substring)   
+**length_of_substring**  = index of ' 6' - index of '(' e.g. 24-11   
 
     SELECT substring(ST_AsText(geom) from position('(' in ST_AsText(geom) )+1   
                      FOR position(' 6' in ST_AsText(geom))-position('(' in ST_AsText(geom))  
