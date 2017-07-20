@@ -1,9 +1,9 @@
 Tables, Attributes and their descriptions  
 1. [asm -schema](asmSchema)   
    * [Asset](AssetTable) 
-     * [Winter   Maintenance](WinterMaintenance) 
-      <details>
-      <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a></summary>
+      * [Winter Maintenance](WinterMaintenance) 
+       <details>
+       <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a></summary>
            <ul>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääväylä">Pääväylä</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääkatu">Pääkatu</a></li>  
@@ -37,7 +37,7 @@ Tables, Attributes and their descriptions
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viljelypalsta">Viljelypalsta</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Haitalliset-kasvilajit">Haitalliset kasvilajit</a></li>
            </ul>
-      </details>
+       </details>
    * [AssetRouteLink](AssetRouteLinkTable)
    * [Route](RouteTable)
    * [Vegetation](VegetationTable)
