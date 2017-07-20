@@ -1,5 +1,5 @@
-1. Tables, Attributes and their descriptions  
-    * [asm -schema](asmSchema)
+Tables, Attributes and their descriptions  
+* [asm -schema](asmSchema)
       * [Asset](AssetTable) 
         * [Winter   Maintenance](WinterMaintenance) 
            <details>
@@ -43,7 +43,7 @@
 * [MaintenanceCard](MaintenanceClass)
 * [Management -schema](ManagementSchema)
 * [Actors -schema](ActorsSchema)
-    * [Media -schema](MediaSchema)
+* [Media -schema](MediaSchema)
     * [Owner](Owner)
     * [Possessor](possessor)
     * [AssetStatus](assetStatus)
@@ -52,7 +52,6 @@
     * [Condition](condition)
     * [Vegetation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Vegetation)
     * [InfraPart](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InfraPart)
-   
     <details>
     <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Trafficcalming">Trafficcalming</a>  </summary>
     <ul>
