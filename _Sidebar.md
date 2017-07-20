@@ -1,11 +1,11 @@
 Tables, Attributes and their descriptions  
 1. [asm -schema](asmSchema)   
    * [Asset](AssetTable)    
-         * [WinterMaintenance](WinterMaintenance)
-         * [AssetStatus](assetStatus)
-         * [PartClass](partClass)
-         * [PlanNumber](planNumber)
-         * [Condition](condition)   
+         * [WinterMaintenance](WinterMaintenance)   
+         * [AssetStatus](assetStatus)   
+         * [PartClass](partClass)   
+         * [PlanNumber](planNumber)   
+         * [Condition](condition)    
          <details>
            <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a></summary>
            <ul>
