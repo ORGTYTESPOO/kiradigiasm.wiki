@@ -108,13 +108,13 @@
     <details>
     <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment">Equipment</a></summary>
     </details>       
-         <details>
-         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">Jäte</a></summary>
+          <details>
+          <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">Jäte</a></summary>
              <ul>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roska-astia">Roska-astia</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roskasäiliö">Roskasäiliö</a></li>
              </ul>
-         </details>     
+          </details>     
          <details>
          <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Penkit ja pöydät</a></summary>
            <ul>
