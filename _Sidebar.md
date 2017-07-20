@@ -109,9 +109,7 @@
 
     <details>
     <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment">Equipment</a></summary>
-    <ul>
-    <li>        </li>
-    <li>        </li>
+      
     <details>
     <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">Jäte</a></summary>
     <ul>
@@ -119,9 +117,8 @@
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roskasäiliö">Roskasäiliö    </a>    </li>
     </ul>
     </details>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Penkit ja pöydät    </a>    </li>
     <details>
-    <summary>Varustelajit-Penkit ja pöydät    </summary>
+    <summary> <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Penkit ja pöydät</a>   </summary>
     <ul>
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kalusteryhmä">Kalusteryhmä    </a>    </li>
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkki">Penkki    </a>    </li>
