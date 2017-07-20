@@ -38,11 +38,11 @@
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Haitalliset-kasvilajit">Haitalliset kasvilajit</a></li>
            </ul>
            </details>
-    * [Equipments -schema](EquipmentsSchema)
-    * [Maintenance -schema](MaintenanceSchema)
-      * [MaintenanceCard](MaintenanceClass)
-    * [Management -schema](ManagementSchema)
-    * [Actors -schema](ActorsSchema)
+* [Equipments -schema](EquipmentsSchema)
+* [Maintenance -schema](MaintenanceSchema)
+* [MaintenanceCard](MaintenanceClass)
+* [Management -schema](ManagementSchema)
+* [Actors -schema](ActorsSchema)
     * [Media -schema](MediaSchema)
     * [Owner](Owner)
     * [Possessor](possessor)
