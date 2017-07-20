@@ -1,7 +1,7 @@
 1. Tables, Attributes and their descriptions  
     * [asm -schema](asmSchema)
       * [Asset](AssetTable) 
-        * [WinterMaintenance](WinterMaintenance) 
+        * [Winter   Maintenance](WinterMaintenance) 
         <details>
         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a></summary>
         <ul>
