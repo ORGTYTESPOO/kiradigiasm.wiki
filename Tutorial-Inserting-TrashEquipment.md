@@ -1,10 +1,12 @@
 # Example 1  - a shapefile of 3 new trash bins    
 
-!Note. Each insertion has to have unique ids. The gid and the dataid have to be unique too.   
-This is because we might get 3 separate datasets that all have ids between 1 and 500.   
-The steps to insert the data are:   
-* Inserting the geometry and ids into Asset -table   
-* Inserting the data into EquipmentChild -table and connecting it to the Asset table   
+>**!Note.** Each insertion has to have unique ids. The gid and the dataid have to be unique too.   
+>This is because we might get 3 separate datasets that all have ids between 1 and 500.    
+>The steps to insert the data are:   
+>1. Inserting the geometry and ids into Asset -table   
+>1. Inserting the data into EquipmentChild -table and connecting it to the Asset table   
+
+>Say we had inserted a set with dataids between 1 and 500. Then we'd start inserting a second set that also had >dataids between 1 and 500. The 1st step would be fine. In the 2nd phase we'd get an error message. This is >because the Equipment -table would know to which 1,2,3,4,5...,200 dataid to connect to since we'd have 2 of >each.    
 
 
 ## 1. The Data      
