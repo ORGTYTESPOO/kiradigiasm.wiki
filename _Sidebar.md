@@ -1,7 +1,11 @@
 Tables, Attributes and their descriptions  
 1. [asm -schema](asmSchema)   
    * [Asset](AssetTable)    
-         * [WinterMaintenance](WinterMaintenance)   
+         * [WinterMaintenance](WinterMaintenance)
+         * [AssetStatus](assetStatus)
+         * [PartClass](partClass)
+         * [PlanNumber](planNumber)
+         * [Condition](condition)   
          <details>
            <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a></summary>
            <ul>
@@ -75,10 +79,6 @@ Tables, Attributes and their descriptions
 1. [Media -schema](MediaSchema)
     * [Owner](Owner)
     * [Possessor](possessor)
-    * [AssetStatus](assetStatus)
-    * [PartClass](partClass)
-    * [PlanNumber](planNumber)
-    * [Condition](condition)
     * [Vegetation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Vegetation)
     * [InfraPart](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InfraPart)
     <details>
