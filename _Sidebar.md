@@ -1,34 +1,15 @@
-1. [About](home)
-1. [DB Installation](DB-Installation)
-1. 
-    <details>
-    <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tutorials">Tutorials</a></summary>
-    <ul>
-    <li> <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tutorial-Equipments">Equipments</a>
-       <ol>
-           <li><a href="https://opengisgal.wordpress.com/2017/04/14/qgis-db-manager-uploading-data-to-postgis/">Loading 
-                data with QGIS</a>
-           </li>   
-           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tutorial-Inserting-TrashEquipment">Inserting to 
-               TrashEquipment</a>
-           </li>
-       </ol>
-    </li>
-    </ul>
-    </details>
-1. [DB Performance](database-performance)   
-1. Tables, Attributes and their descriptions   
-    * [MaintenanceClass](MaintenanceClass)
-    * [WinterMaintenance](WinterMaintenance) 
-    * [Owner](Owner)
-    * [Possessor](possessor)
-    * [AssetStatus](assetStatus)
-    * [PartClass](partClass)
-    * [PlanNumber](planNumber)
-    * [Condition](condition)
-    * [Vegetation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Vegetation)
-    * [InfraPart](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InfraPart)
-    <details>
+1. Tables, Attributes and their descriptions  
+    * [asm -schema](asmSchema)
+      * [Asset](AssetTable) 
+        * [Name](AssetName)
+        * [ValidFrom and ValidTo](AssetValidDates)
+        * [WinterMaintenance](WinterMaintenance) 
+        * [Status](AssetStatus)
+        * [Note](AssetNote)
+        * [AdditionalInfo](AssetAdditionalInfo)
+        * [partClass](AssetPartClass)
+        * [planNumber](AssetPlanNumber)
+        *  <details>
     <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a></summary>
     <ul>
     <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääväylä">Pääväylä</a></li>
@@ -65,6 +46,21 @@
     <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Haitalliset-kasvilajit">Haitalliset kasvilajit</a></li>
     </ul>
     </details>
+    * [Equipments -schema](EquipmentsSchema)
+    * [Maintenance -schema](MaintenanceSchema)
+      * [MaintenanceCard](MaintenanceClass)
+    * [Management -schema](ManagementSchema)
+    * [Actors -schema](ActorsSchema)
+    * [Media -schema](MediaSchema)
+    * [Owner](Owner)
+    * [Possessor](possessor)
+    * [AssetStatus](assetStatus)
+    * [PartClass](partClass)
+    * [PlanNumber](planNumber)
+    * [Condition](condition)
+    * [Vegetation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Vegetation)
+    * [InfraPart](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InfraPart)
+   
     <details>
     <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Trafficcalming">Trafficcalming</a>  </summary>
     <ul>
