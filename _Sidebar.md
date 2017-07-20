@@ -2,42 +2,42 @@
     * [asm -schema](asmSchema)
       * [Asset](AssetTable) 
         * [Winter   Maintenance](WinterMaintenance) 
-        <details>
-        <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a></summary>
-        <ul>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääväylä">Pääväylä</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääkatu">Pääkatu</a></li>  
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kokoojakatu">Kokoojakatu</a></li>  
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tonttikatu">Tontti-,asunto-,liityntä-,pihakatu</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Joukkoliikenneterminaali">Joukkoliikenne/terminaali</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Yhdistetty-py%C3%B6r%C3%A4tie-ja-
+           <details>
+           <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a></summary>
+           <ul>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääväylä">Pääväylä</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääkatu">Pääkatu</a></li>  
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kokoojakatu">Kokoojakatu</a></li>  
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tonttikatu">Tontti-,asunto-,liityntä-,pihakatu</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Joukkoliikenneterminaali">Joukkoliikenne/terminaali</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Yhdistetty-py%C3%B6r%C3%A4tie-ja-
     jalkak%C3%A4yt%C3%A4v%C3%A4">Yhdistetty pyörätie ja jalkakäytävä</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Jalkakäytävä">Jalkakäytävä</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Puistoraitti">Puistoraitti</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pysäköintialue">Pysäköintialue</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tori-Aukio">Tori-Aukio</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liikenteenjakaja">Liikenteenjakaja</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Asukaspuisto">Asukaspuisto</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kenttä">Kenttä</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kuntoilupaikka">Kuntoilupaikka</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Käytävä">Käytävä</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkipaikka">Leikkipaikka</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Matonpesupaikka">Leikkipaikka</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Portaat">Portaat</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pulkkamäki">Pulkkamäki</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Puurekisteri">Puurekisteri</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Sähkölinja">Sähkölinja</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Uimaranta">Uimaranta</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilualue">Ulkoilualue</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilureitti">Ulkoilureitti</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilusaari">Ulkoilusaari</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Venesatama">Venesatama</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Vesiaihe">Vesiaihe</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viheralue">Viheralue</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viljelypalsta">Viljelypalsta</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Haitalliset-kasvilajit">Haitalliset kasvilajit</a></li>
-       </ul>
-       </details>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Jalkakäytävä">Jalkakäytävä</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Puistoraitti">Puistoraitti</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pysäköintialue">Pysäköintialue</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tori-Aukio">Tori-Aukio</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liikenteenjakaja">Liikenteenjakaja</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Asukaspuisto">Asukaspuisto</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kenttä">Kenttä</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kuntoilupaikka">Kuntoilupaikka</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Käytävä">Käytävä</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkipaikka">Leikkipaikka</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Matonpesupaikka">Leikkipaikka</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Portaat">Portaat</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pulkkamäki">Pulkkamäki</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Puurekisteri">Puurekisteri</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Sähkölinja">Sähkölinja</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Uimaranta">Uimaranta</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilualue">Ulkoilualue</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilureitti">Ulkoilureitti</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilusaari">Ulkoilusaari</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Venesatama">Venesatama</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Vesiaihe">Vesiaihe</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viheralue">Viheralue</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viljelypalsta">Viljelypalsta</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Haitalliset-kasvilajit">Haitalliset kasvilajit</a></li>
+           </ul>
+           </details>
     * [Equipments -schema](EquipmentsSchema)
     * [Maintenance -schema](MaintenanceSchema)
       * [MaintenanceCard](MaintenanceClass)
