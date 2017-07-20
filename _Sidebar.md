@@ -108,8 +108,7 @@
     <details>
     <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment">Equipment</a></summary>
     </details>
-      <ul>
-       <li> 
+       
           <details>
           <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">Jäte</a></summary>
              <ul>
@@ -117,8 +116,7 @@
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roskasäiliö">Roskasäiliö</a></li>
              </ul>
           </details>
-      </li>
-      <li>
+     
          <details>
          <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Penkit ja pöydät</a></summary>
            <ul>
@@ -127,8 +125,7 @@
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pöytä">Pöytä</a></li>
            </ul>
          </details>
-     </li>
-     <li> 
+     
          <details>
          <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkiv%C3%A4lineet">Leikkivälineet</a></summary>
              <ul>
@@ -143,8 +140,7 @@
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Yhdistelmäleikit">Yhdistelmäleikit</a></li>
              </ul>
          </details>   
-     </li>
-     <li>
+ 
          <details>
          <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Rakenteet">Rakenteet</a></summary>
              <ul>
@@ -171,10 +167,10 @@
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Portaat">Portaat</a></li>
              </ul>
          </details> 
-    </li>
+
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ymp%C3%A4rist%C3%B6taide">Ympäristötaide</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Melu">Melu</a></li>
-    </ul>
+ 
          <details>
          <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SurfaceMaterial">SurfaceMaterial</a> </summary>
              <ul>
