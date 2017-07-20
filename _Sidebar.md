@@ -67,9 +67,8 @@
     </details>
 
     <details>
-    <summary>TrafficCalming    </summary>
+    <summary> <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Trafficcalming">Trafficcalming</a>  </summary>
     <ul>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Trafficcalming">Trafficcalming    </a>    </li>
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kavennus">Kavennus    </a>    </li>
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Korotettu-alue">Korotettu alue    </a>    </li>  
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Korotettu-liittym%C3%A4alue">Korotettu liittymäalue    </a>    </li>  
