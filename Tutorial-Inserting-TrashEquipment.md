@@ -1,4 +1,11 @@
-# Example 1  - a shapefile of 3 new trash bins     
+# Example 1  - a shapefile of 3 new trash bins    
+
+!Note. Each insertion has to have unique ids. The gid and the dataid have to be unique too.   
+This is because we might get 3 separate datasets that all have ids between 1 and 500.   
+The steps to insert the data are:   
+* Inserting the geometry and ids into Asset -table   
+* Inserting the data into EquipmentChild -table and connecting it to the Asset table   
+
 
 ## 1. The Data      
 
