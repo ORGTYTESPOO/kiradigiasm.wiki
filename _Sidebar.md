@@ -67,7 +67,7 @@
     </details>
 
     <details>
-    <summary> <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Trafficcalming">Trafficcalming</a>  </summary>
+    <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Trafficcalming">Trafficcalming</a>  </summary>
     <ul>
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kavennus">Kavennus    </a>    </li>
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Korotettu-alue">Korotettu alue    </a>    </li>  
@@ -78,9 +78,8 @@
     </details>
 
     <details>
-    <summary>RoadSurfaceMarking    </summary>
+    <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadSurfaceMarking">RoadSurfaceMarking    </a></summary>
     <ul>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadSurfaceMarking">RoadSurfaceMarking    </a>    </li>
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/1-k%C3%A4rkinen-ajokaistanuoli">1-kärkinen ajokaistanuoli    </a>    </li>
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/2-k%C3%A4rkinen-ajokaistanuoli">2-kärkinen ajokaistanuoli    </a>    </li>  
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/3-k%C3%A4rkinen-ajokaistanuoli">3-kärkinen ajokaistanuoli    </a>    </li>  
@@ -109,12 +108,12 @@
     </details>
 
     <details>
-    <summary>Equipment    </summary>
+    <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment">Equipment</a></summary>
     <ul>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment">Equipment    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">Jäte    </a>    </li>
+    <li>        </li>
+    <li>        </li>
     <details>
-    <summary>Varustelajit-Jäte    </summary>
+    <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">Jäte</a></summary>
     <ul>
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roska-astia">Roska-astia    </a>    </li>
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roskasäiliö">Roskasäiliö    </a>    </li>
