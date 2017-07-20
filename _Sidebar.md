@@ -150,8 +150,7 @@
              <ul>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Aita">Aita</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Grilli">Grilli</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Hiekoitushiekkalaatikko">Hiekoitushiekkalaatikko    
-</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Hiekoitushiekkalaatikko">Hiekoitushiekkalaatikko</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ilmoitustaulu">Ilmoitustaulu</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kaiteet">Kaiteet</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Koirankieltomerkki">Koirankieltomerkki</a>    
@@ -164,8 +163,7 @@
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pumppu">Pumppu</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Puutarhakeinu">Puutarhakeinu</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pyöräteline">Pyöräteline</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pyykinkuivausteline">Pyykinkuivausteline</a>    
-    </li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pyykinkuivausteline">Pyykinkuivausteline</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Silta">Silta</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tarinataulu">Tarinataulu</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tomutusteline">Tomutusteline</a></li>
@@ -175,10 +173,8 @@
          </details> 
     </li>
     <li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ymp%C3%A4rist%C3%B6taide">Ympäristötaide</a>    
-    </li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ymp%C3%A4rist%C3%B6taide">Ympäristötaide</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Melu">Melu</a></li>
-
     </ul>
          <details>
          <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SurfaceMaterial">SurfaceMaterial</a> </summary>
