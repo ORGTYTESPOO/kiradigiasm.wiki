@@ -1,15 +1,3 @@
-# **Points**   
-
-# Some ERRORS that might come up   
-
-`ERROR: Geometry type (Point) does not match column type (MultiPoint)`   
-Trying to insert geometry from table a to table b when table a has POINT and table b has MULTIPOINT   
-
-`ERROR: Column has Z dimension but geometry does not`   
-Using ST_Multi works only for 2D geometry:   
-
-To be sure you might want to dissemble the geometry attribute into x, y and z and rebuild it.    
-
 # Example 1  - a shapefile of 3 new trash bins     
 
 ## 1. The Data      
