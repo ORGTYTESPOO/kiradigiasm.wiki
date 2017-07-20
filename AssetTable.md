@@ -1,3 +1,6 @@
+The Asset table is the heart of the database. It contains all infra assets like roads, greens, equipment and vegetation. All other Assets link to this table and it is easy add new asset groups when they are needed.      
+
+The attributes explained   
 * Name
 * ValidFrom and ValidTo
 * WinterMaintenance
