@@ -9,8 +9,7 @@
         <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääkatu">Pääkatu</a></li>  
         <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kokoojakatu">Kokoojakatu</a></li>  
         <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tonttikatu">Tontti-,asunto-,liityntä-,pihakatu</a></li>
-        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Joukkoliikenneterminaali">Joukkoliikenne/terminaali</a>
-    </li>
+        <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Joukkoliikenneterminaali">Joukkoliikenne/terminaali</a></li>
         <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Yhdistetty-py%C3%B6r%C3%A4tie-ja-
     jalkak%C3%A4yt%C3%A4v%C3%A4">Yhdistetty pyörätie ja jalkakäytävä</a></li>
         <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Jalkakäytävä">Jalkakäytävä</a></li>
