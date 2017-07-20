@@ -3,8 +3,8 @@ Tables, Attributes and their descriptions
    * [Asset](AssetTable)    
          * [WinterMaintenance](WinterMaintenance)   
          * [AssetStatus](assetStatus)   
-         * [LandUse](landUse)
-         * [LandUseType](landUseType)   
+         * [LandUse](landUse)   
+         * [LandUseType](landusetype)      
          * [PlanNumber](planNumber)   
          * [Condition](condition)    
          <details>
