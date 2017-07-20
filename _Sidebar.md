@@ -29,9 +29,8 @@
     * [Vegetation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Vegetation)
     * [InfraPart](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InfraPart)
     <details>
-    <summary>Landuse</summary>
+    <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a></summary>
     <ul>
-    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a></li>
     <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääväylä">Pääväylä</a></li>
     <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääkatu">Pääkatu</a></li>  
     <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kokoojakatu">Kokoojakatu</a></li>  
