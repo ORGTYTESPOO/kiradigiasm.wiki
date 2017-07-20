@@ -1,6 +1,6 @@
 ## Selite / Description
-* Landuse kertoo alueen käyttötyypin tai toiminnallisen luokan
-* Landuse is an attribute that indicates particular area's functional class or type of usage.
+* Landusetype kertoo alueen käyttötyypin tai toiminnallisen luokan
+* Landusetype is an attribute that indicates particular area's functional class or type of usage.
 
 ## Tyypilliset arvot / Common Values
 
