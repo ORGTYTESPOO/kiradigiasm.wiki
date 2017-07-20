@@ -106,25 +106,24 @@
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/V%C3%A4ist%C3%A4misviivan-kolmio">Väistämisviivan kolmio    </a>    </li>
     </ul>
     </details>
-        <details>
-        <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment">Equipment</a></summary>
-     
-        </details>
- <ul>
-  <li> 
-        <details>
-        <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">Jäte</a></summary>
-        <ul>
-        <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roska-astia">Roska-astia    </a>    </li>
-        <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roskasäiliö">Roskasäiliö    </a>    </li>
-        </ul>
-        </details>
-</li>
-<li>
     <details>
-    <summary> <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Penkit ja pöydät</a>   </summary>
-    <ul>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kalusteryhmä">Kalusteryhmä    </a>    </li>
+    <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/equipment">Equipment</a></summary>
+    </details>
+      <ul>
+       <li> 
+          <details>
+          <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">Jäte</a></summary>
+             <ul>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roska-astia">Roska-astia</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roskasäiliö">Roskasäiliö</a></li>
+             </ul>
+          </details>
+      </li>
+      <li>
+         <details>
+         <summary> <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Penkit ja pöydät</a></summary>
+           <ul>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kalusteryhmä">Kalusteryhmä    </a>    </li>
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkki">Penkki    </a>    </li>
     <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pöytä">Pöytä    </a>    </li>
     </ul>
