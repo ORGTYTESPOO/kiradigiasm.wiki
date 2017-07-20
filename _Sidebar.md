@@ -1,8 +1,8 @@
 Tables, Attributes and their descriptions  
 1. [asm -schema](asmSchema)   
    * [Asset](AssetTable)    
-         * <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/WinterMaintenance</a></summary>
-           <details>
+         * [WinterMaintenance](WinterMaintenance)   
+         * <details>
            <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a></summary>
            <ul>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääväylä">Pääväylä</a></li>
