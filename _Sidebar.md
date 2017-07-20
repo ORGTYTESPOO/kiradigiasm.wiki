@@ -38,12 +38,12 @@ Tables, Attributes and their descriptions
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Haitalliset-kasvilajit">Haitalliset kasvilajit</a></li>
            </ul>
            </details>
-* [Equipments -schema](EquipmentsSchema)
-* [Maintenance -schema](MaintenanceSchema)
-* [MaintenanceCard](MaintenanceClass)
-* [Management -schema](ManagementSchema)
-* [Actors -schema](ActorsSchema)
-* [Media -schema](MediaSchema)
+1. [Equipments -schema](EquipmentsSchema)
+1. [Maintenance -schema](MaintenanceSchema)
+1. [MaintenanceCard](MaintenanceClass)
+1. [Management -schema](ManagementSchema)
+1. [Actors -schema](ActorsSchema)
+1. [Media -schema](MediaSchema)
     * [Owner](Owner)
     * [Possessor](possessor)
     * [AssetStatus](assetStatus)
