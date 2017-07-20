@@ -10,6 +10,7 @@ The attributes explained
 * geom_line
 * geom_point
 * landuse
+* landusetype   
 * address
 * ValidFrom 
 * ValidTo
