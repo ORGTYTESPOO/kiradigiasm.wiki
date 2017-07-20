@@ -65,7 +65,6 @@
     <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Haitalliset-kasvilajit">Haitalliset kasvilajit</a></li>
     </ul>
     </details>
-
     <details>
     <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Trafficcalming">Trafficcalming</a>  </summary>
     <ul>
@@ -123,96 +122,90 @@
          <details>
          <summary> <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Penkit ja pöydät</a></summary>
            <ul>
-           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kalusteryhmä">Kalusteryhmä    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkki">Penkki    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pöytä">Pöytä    </a>    </li>
-    </ul>
-    </details>
-</li>
-<li> 
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkiv%C3%A4lineet">Leikkivälineet    </a>    </li>
-    <details>
-    <summary>Varustelajit-Leikkivälineet    </summary>
-    <ul>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Hiekkaleikit">Hiekkaleikit    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Jousileikit">Jousileikit    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Karusellit">Karusellit    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Keinuleikit">Keinuleikit    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kiipeilyleikit">Kiipeilyleikit    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkihahmot">Leikkihahmot    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkimökit-ja-katokset">Leikkimökit ja katokset    
-    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liukuleikit">Liukuleikit    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Yhdistelmäleikit">Yhdistelmäleikit    </a>    </li>
-    </ul>
-    </details>   
-</li>
-<li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Rakenteet">Rakenteet    </a>    </li>
-    <details>
-    <summary>Varustelajit-Rakenteet    </summary>
-    <ul>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Aita">Aita    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Grilli">Grilli    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Hiekoitushiekkalaatikko">Hiekoitushiekkalaatikko    
-    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ilmoitustaulu">Ilmoitustaulu    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kaiteet">Kaiteet    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Koirankieltomerkki">Koirankieltomerkki    </a>    
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kalusteryhmä">Kalusteryhmä0</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkki">Penkki</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pöytä">Pöytä</a></li>
+           </ul>
+         </details>
+     </li>
+     <li> 
+         <details>
+         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkiv%C3%A4lineet">Leikkivälineet</a></summary>
+             <ul>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Hiekkaleikit">Hiekkaleikit</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Jousileikit">Jousileikit</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Karusellit">Karusellit</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Keinuleikit">Keinuleikit</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kiipeilyleikit">Kiipeilyleikit</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkihahmot">Leikkihahmot</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkimökit-ja-katokset">Leikkimökit ja katokset    
+</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liukuleikit">Liukuleikit</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Yhdistelmäleikit">Yhdistelmäleikit</a></li>
+             </ul>
+         </details>   
+     </li>
+     <li>
+         <details>
+         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Rakenteet">Rakenteet</a></summary>
+             <ul>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Aita">Aita</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Grilli">Grilli</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Hiekoitushiekkalaatikko">Hiekoitushiekkalaatikko    
+</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ilmoitustaulu">Ilmoitustaulu</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kaiteet">Kaiteet</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Koirankieltomerkki">Koirankieltomerkki</a>    
     </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kukkalaatikko">Kukkalaatikko    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kyltti">Kyltti    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Lipputanko">Lipputanko    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Mattoteline">Mattoteline    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Opastaulu">Opastaulu    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pumppu">Pumppu    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Puutarhakeinu">Puutarhakeinu    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pyöräteline">Pyöräteline    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pyykinkuivausteline">Pyykinkuivausteline    </a>    
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kukkalaatikko">Kukkalaatikko</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kyltti">Kyltti</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Lipputanko">Lipputanko</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Mattoteline">Mattoteline</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Opastaulu">Opastaulu</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pumppu">Pumppu</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Puutarhakeinu">Puutarhakeinu</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pyöräteline">Pyöräteline</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pyykinkuivausteline">Pyykinkuivausteline</a>    
     </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Silta">Silta    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tarinataulu">Tarinataulu    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tomutusteline">Tomutusteline    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viljelylaatikko">Viljelylaatikko    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Portaat">Portaat    </a>    </li>
-    </ul>
-    </details> 
-</li>
-<li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ymp%C3%A4rist%C3%B6taide">Ympäristötaide    </a>    
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Silta">Silta</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tarinataulu">Tarinataulu</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tomutusteline">Tomutusteline</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viljelylaatikko">Viljelylaatikko</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Portaat">Portaat</a></li>
+             </ul>
+         </details> 
     </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Melu">Melu    </a>    </li>
+    <li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ymp%C3%A4rist%C3%B6taide">Ympäristötaide</a>    
+    </li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Melu">Melu</a></li>
 
-</ul>
-    <details>
-    <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SurfaceMaterial">SurfaceMaterial    </a> </summary>
-    <ul>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AB">AB    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ABK">ABK    </a>    </li>  
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Betonikivipäällyste">Betonikivipäällyste    </a>    
-    </li>  
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Betonilaatta">Betonilaatta    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Betoniliukuvalukivi">Betoniliukuvalukivi    </a>    
-    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Graniittilaatta">Graniittilaatta    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/GraniittinenReunakivi">Graniittinen reunakivi    </a>    
-    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/KBVA">KBVA    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/KBAB">KBAB    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kenttäkivi">Kenttäkivi    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kivituhka">Kivituhka    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Saumausmassa">Saumausmassa    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Noppakivi">Noppakivi    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Nupukivi">Nupukivi    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PAPB">PAP-B    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ReikäleRuohokivi">Reikäle-ruohokivi    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SIPSOP">SIP/SOP    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SMA">SMA    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Uraremix">Uraremix    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/VA">VA    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MeluaVaimentavaAsfaltti">Melua vaimentava asfaltti    
-    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/VihreäAsfaltti">Vihreä asfaltti    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PunainenAsfaltti">Punainen asfaltti    </a>    </li>
     </ul>
-    </details>
+         <details>
+         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SurfaceMaterial">SurfaceMaterial</a> </summary>
+             <ul>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AB">AB</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ABK">ABK</a></li>  
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Betonikivipäällyste">Betonikivipäällyste</a></li>  
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Betonilaatta">Betonilaatta</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Betoniliukuvalukivi">Betoniliukuvalukivi</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Graniittilaatta">Graniittilaatta</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/GraniittinenReunakivi">Graniittinen reunakivi</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/KBVA">KBVA</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/KBAB">KBAB</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kenttäkivi">Kenttäkivi</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kivituhka">Kivituhka</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Saumausmassa">Saumausmassa</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Noppakivi">Noppakivi</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Nupukivi">Nupukivi</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PAPB">PAP-B</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ReikäleRuohokivi">Reikäle-ruohokivi</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SIPSOP">SIP/SOP</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SMA">SMA</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Uraremix">Uraremix</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/VA">VA</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MeluaVaimentavaAsfaltti">Melua vaimentava asfaltti</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/VihreäAsfaltti">Vihreä asfaltti</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PunainenAsfaltti">Punainen asfaltti</a></li>
+             </ul>
+         </details>
