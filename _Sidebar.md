@@ -120,7 +120,7 @@
       </li>
       <li>
          <details>
-         <summary> <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Penkit ja pöydät</a></summary>
+         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Penkit ja pöydät</a></summary>
            <ul>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kalusteryhmä">Kalusteryhmä0</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkki">Penkki</a></li>
@@ -138,8 +138,7 @@
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Keinuleikit">Keinuleikit</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kiipeilyleikit">Kiipeilyleikit</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkihahmot">Leikkihahmot</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkimökit-ja-katokset">Leikkimökit ja katokset    
-</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkimökit-ja-katokset">Leikkimökit ja katokset</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liukuleikit">Liukuleikit</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Yhdistelmäleikit">Yhdistelmäleikit</a></li>
              </ul>
