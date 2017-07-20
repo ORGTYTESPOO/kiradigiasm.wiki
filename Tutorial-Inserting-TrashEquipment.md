@@ -1,6 +1,6 @@
 # Example 1  - a shapefile of 3 new trash bins    
 
->**!Note.** Each insertion has to have unique ids. The gid and the dataid have to be unique too.   
+>**!Note.** Each insertion set of data has to have unique ids compared to other datasets. This means that the gid and the dataid in the Asset -table have to be unique.   
 >This is because we might get 3 separate datasets that all have ids between 1 and 500.    
 >The steps to insert the data are:   
 >1. Inserting the geometry and ids into Asset -table   
