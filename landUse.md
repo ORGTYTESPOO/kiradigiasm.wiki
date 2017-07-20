@@ -1,6 +1,6 @@
 ## Selite / Description
-* LandUse kertoo mihin luokkaan puisto- tai katualue kuuluu.
-* LandUse tells the class where road- or greenarea belongs to.
+* LandUse kertoo mihin yleisluokkaan alue kuuluu (esim. puistoalue, katualue).    
+* LandUse tells the class where the area belongs to (i.e. greens, streets).
 
 ## Tyypilliset arvot / Common values
 
