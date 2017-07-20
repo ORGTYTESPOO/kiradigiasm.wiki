@@ -38,6 +38,16 @@ Tables, Attributes and their descriptions
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Haitalliset-kasvilajit">Haitalliset kasvilajit</a></li>
            </ul>
            </details>
+   * [AssetRouteLink](AssetRouteLinkTable)
+   * [Route](RouteTable)
+   * [Vegetation](VegetationTable)
+   * [RoadSurface](RoadSurfaceTable)
+   * [RoadLayer](RoadLayerTable)
+   * [SimplifiedCode](SimplifiedCodeTable)
+   * [InfraCode](InfraCodeTable)
+   * [InfraPart](InfraPartTable)
+   * [Bridge](BridgeTable)
+   * [UnderPass](UnderPassTable)
 1. [Equipments -schema](EquipmentsSchema)
 1. [Maintenance -schema](MaintenanceSchema)
 1. [MaintenanceCard](MaintenanceClass)
