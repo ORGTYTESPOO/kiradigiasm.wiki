@@ -148,7 +148,7 @@ Tables, Attributes and their descriptions
 ### [StreetSign](StreetSignTable)
 ### [Structure](StructureTable)
 1.  <details>
-         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Rakenteet">Structure type</a></summary>
+         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Rakenteet">type</a></summary>
              <ul>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Aita">Aita</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Grilli">Grilli</a></li>
@@ -175,20 +175,20 @@ Tables, Attributes and their descriptions
          </details> 
 ### [TrafficCalming](TrafficCalmingTable)
 1. <details>
-    <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Trafficcalming">Trafficcalming</a>  </summary>
+    <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Trafficcalming">type</a></summary>
     <ul>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kavennus">Kavennus    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Korotettu-alue">Korotettu alue    </a>    </li>  
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Korotettu-liittym%C3%A4alue">Korotettu liittymäalue    </a>    </li>  
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tyynyhidaste">Tyynyhidaste    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/T%C3%B6yssy">Töyssy    </a>    </li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kavennus">Kavennus</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Korotettu-alue">Korotettu alue</a></li>  
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Korotettu-liittym%C3%A4alue">Korotettu liittymäalue</a></li>  
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tyynyhidaste">Tyynyhidaste</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/T%C3%B6yssy">Töyssy</a></li>
     </ul>
     </details>
 ### [TrafficLight](TrafficSignTable)
 ### [TrafficSign](TrafficSignTable)
 ### [TrashEquipment](TrashEquipmentTable)
 1. <details>
-          <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">Type</a></summary>
+          <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">type</a></summary>
              <ul>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roska-astia">Roska-astia</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roskasäiliö">Roskasäiliö</a></li>
