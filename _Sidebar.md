@@ -48,6 +48,35 @@ Tables, Attributes and their descriptions
    * [Route](RouteTable)
    * [Vegetation](VegetationTable)
    * [RoadSurface](RoadSurfaceTable)
+          <details>
+         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SurfaceMaterial">SurfaceMaterial</a> </summary>
+             <ul>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AB">AB</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ABK">ABK</a></li>  
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Betonikivipäällyste">Betonikivipäällyste</a></li>  
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Betonilaatta">Betonilaatta</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Betoniliukuvalukivi">Betoniliukuvalukivi</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Graniittilaatta">Graniittilaatta</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/GraniittinenReunakivi">Graniittinen reunakivi</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/KBVA">KBVA</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/KBAB">KBAB</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kenttäkivi">Kenttäkivi</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kivituhka">Kivituhka</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Saumausmassa">Saumausmassa</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Noppakivi">Noppakivi</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Nupukivi">Nupukivi</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PAPB">PAP-B</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ReikäleRuohokivi">Reikäle-ruohokivi</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SIPSOP">SIP/SOP</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SMA">SMA</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Uraremix">Uraremix</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/VA">VA</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MeluaVaimentavaAsfaltti">Melua vaimentava asfaltti</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/VihreäAsfaltti">Vihreä asfaltti</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PunainenAsfaltti">Punainen asfaltti</a></li>
+             </ul>
+         </details>
+
    * [RoadLayer](RoadLayerTable)
    * [SimplifiedCode](SimplifiedCodeTable)
    * [InfraCode](InfraCodeTable)
@@ -193,31 +222,4 @@ Tables, Attributes and their descriptions
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ymp%C3%A4rist%C3%B6taide">Ympäristötaide</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Melu">Melu</a></li>
     </ul>
-         <details>
-         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SurfaceMaterial">SurfaceMaterial</a> </summary>
-             <ul>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AB">AB</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ABK">ABK</a></li>  
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Betonikivipäällyste">Betonikivipäällyste</a></li>  
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Betonilaatta">Betonilaatta</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Betoniliukuvalukivi">Betoniliukuvalukivi</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Graniittilaatta">Graniittilaatta</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/GraniittinenReunakivi">Graniittinen reunakivi</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/KBVA">KBVA</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/KBAB">KBAB</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kenttäkivi">Kenttäkivi</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kivituhka">Kivituhka</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Saumausmassa">Saumausmassa</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Noppakivi">Noppakivi</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Nupukivi">Nupukivi</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PAPB">PAP-B</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ReikäleRuohokivi">Reikäle-ruohokivi</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SIPSOP">SIP/SOP</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SMA">SMA</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Uraremix">Uraremix</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/VA">VA</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MeluaVaimentavaAsfaltti">Melua vaimentava asfaltti</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/VihreäAsfaltti">Vihreä asfaltti</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PunainenAsfaltti">Punainen asfaltti</a></li>
-             </ul>
-         </details>
+        
