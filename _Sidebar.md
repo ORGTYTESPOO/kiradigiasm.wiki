@@ -1,20 +1,19 @@
 Tables, Attributes and their descriptions  
-1. [asm -schema](asmSchema)   
-   * [Asset](AssetTable)    
-         * [WinterMaintenance](WinterMaintenance)   
-         * [AssetStatus](assetStatus)   
-         * [LandUse](landUse)   
-         * [LandUseType](landusetype)      
-         * [PlanNumber](planNumber)   
-         * [Condition](condition)    
-           <details>
-           <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a>
+## [asm -schema](asmSchema)   
+### [Asset](AssetTable)    
+1. [WinterMaintenance](WinterMaintenance)   
+1. [AssetStatus](assetStatus)   
+1. [LandUse](landUse)   
+1. [LandUseType](landusetype)      
+1. [PlanNumber](planNumber)   
+1. [Condition](condition)    
+1. <details><summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a>
            </summary>         
            <ul>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääväylä">Pääväylä</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääkatu">Pääkatu</a></li>  
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kokoojakatu">Kokoojakatu</a></li>  
-           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tonttikatu">Tontti-,asunto-,liityntä-,pihakatu</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tonttikatu">Tontti-,asunto-,liityntä-   ,pihakatu</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Joukkoliikenneterminaali">Joukkoliikenne/terminaali</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Yhdistetty-py%C3%B6r%C3%A4tie-ja-
     jalkak%C3%A4yt%C3%A4v%C3%A4">Yhdistetty pyörätie ja jalkakäytävä</a></li>
@@ -43,13 +42,12 @@ Tables, Attributes and their descriptions
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viljelypalsta">Viljelypalsta</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Haitalliset-kasvilajit">Haitalliset kasvilajit</a></li>
            </ul>
-           </details>
-   * [AssetRouteLink](AssetRouteLinkTable)
-   * [Route](RouteTable)
-   * [Vegetation](VegetationTable)
-   * [RoadSurface](RoadSurfaceTable)
-          <details>
-         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SurfaceMaterial">SurfaceMaterial</a> </summary>
+       </details>
+### [AssetRouteLink](AssetRouteLinkTable)   
+### [Route](RouteTable)   
+### [Vegetation](VegetationTable)   
+### [RoadSurface](RoadSurfaceTable)   
+1. <details><summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SurfaceMaterial">SurfaceMaterial</a> </summary>
              <ul>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AB">AB</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ABK">ABK</a></li>  
@@ -76,14 +74,13 @@ Tables, Attributes and their descriptions
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PunainenAsfaltti">Punainen asfaltti</a></li>
              </ul>
          </details>
-
-   * [RoadLayer](RoadLayerTable)
-   * [SimplifiedCode](SimplifiedCodeTable)
-   * [InfraCode](InfraCodeTable)
-   * [InfraPart](InfraPartTable)
-   * [Bridge](BridgeTable)
-   * [UnderPass](UnderPassTable)
-1. [Equipments -schema](EquipmentsSchema)
+### [RoadLayer](RoadLayerTable)   
+### [SimplifiedCode](SimplifiedCodeTable)   
+### [InfraCode](InfraCodeTable)   
+### [InfraPart](InfraPartTable)   
+### [Bridge](BridgeTable)   
+### [UnderPass](UnderPassTable)   
+## [Equipments -schema](EquipmentsSchema)
    * [Advertisement](AdvertisementTable)
    * [Art](ArtTable)
    * [Crossing](CrossingTable)
