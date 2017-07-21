@@ -148,6 +148,13 @@ Tables, Attributes and their descriptions
 ### [TrafficLight](TrafficSignTable)
 ### [TrafficSign](TrafficSignTable)
 ### [TrashEquipment](TrashEquipmentTable)
+1. <details>
+          <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">Type</a></summary>
+             <ul>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roska-astia">Roska-astia</a></li>
+             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roskasäiliö">Roskasäiliö</a></li>
+             </ul>
+          </details>
 ### [UrbanRunoffEquipment](UrbanRunoffEquipmentTable)
 ***
 ##  [Maintenance -schema](MaintenanceSchema)
@@ -209,13 +216,7 @@ Tables, Attributes and their descriptions
     </details>
       <ul>
        <li> 
-          <details>
-          <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">Jäte</a></summary>
-             <ul>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roska-astia">Roska-astia</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roskasäiliö">Roskasäiliö</a></li>
-             </ul>
-          </details>
+        
       </li>
       <li>
         
