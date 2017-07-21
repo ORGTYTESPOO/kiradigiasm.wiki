@@ -1,13 +1,13 @@
 Tables, Attributes and their descriptions  
 ## [asm -schema](asmSchema)   
 ### [Asset](AssetTable)    
-1. [WinterMaintenance](WinterMaintenance)   
+1. [WinterMaintenance](winterMaintenance)   
 1. [AssetStatus](assetStatus)   
 1. [LandUse](landUse)   
 1. [LandUseType](landusetype)      
 1. [PlanNumber](planNumber)   
 1. [Condition](condition)    
-1. <details><summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a>
+1. <details><summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">landuse</a>
            </summary>         
            <ul>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääväylä">Pääväylä</a></li>
@@ -47,7 +47,7 @@ Tables, Attributes and their descriptions
 ### [Route](RouteTable)   
 ### [Vegetation](Vegetation) 
 ### [RoadSurface](RoadSurfaceTable)   
-1. <details><summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SurfaceMaterial">SurfaceMaterial</a> </summary>
+1. <details><summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SurfaceMaterial">material</a> </summary>
              <ul>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AB">AB</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ABK">ABK</a></li>  
@@ -88,7 +88,7 @@ Tables, Attributes and their descriptions
 ### [Fence](FenceTable)
 ### [Furniture](FurnitureTable)
 1. <details>
-         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Type</a></summary>
+         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">type</a></summary>
            <ul>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kalusteryhmä">Kalusteryhmä0</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkki">Penkki</a></li>
@@ -99,7 +99,7 @@ Tables, Attributes and their descriptions
 ### [NoiseBarrier](NoiseBarrierTable)
 ### [PlayGroundEquipment](PlayGroundEquipmentTable)
 1. <details>
-         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkiv%C3%A4lineet">Type</a></summary>
+         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkiv%C3%A4lineet">type</a></summary>
              <ul>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Hiekkaleikit">Hiekkaleikit</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Jousileikit">Jousileikit</a></li>
@@ -114,32 +114,32 @@ Tables, Attributes and their descriptions
          </details>   
 ### [RoadSurfaceMarking](RoadSurfaceMarkingTable)
 1. <details>
-    <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadSurfaceMarking">RoadSurfaceMarking    </a></summary>
+    <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadSurfaceMarking">type</a></summary>
     <ul>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/1-k%C3%A4rkinen-ajokaistanuoli">1-kärkinen ajokaistanuoli    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/2-k%C3%A4rkinen-ajokaistanuoli">2-kärkinen ajokaistanuoli    </a>    </li>  
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/3-k%C3%A4rkinen-ajokaistanuoli">3-kärkinen ajokaistanuoli    </a>    </li>  
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Her%C3%A4tejyrsint%C3%A4">Herätejyrsintä    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Her%C3%A4teraita">Heräteraita    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/INVA-merkint%C3%A4">INVA-merkintä    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Keski-,-kaista--ja-sulkuviiva">Keski-, kaista- ja sulkuviiva    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Nopeusrajoitus">Nopeusrajoitus    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pieni-nuoli-(Bussikaista)">Pieni nuoli    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PP--JK-symboli">PP-/JK-symboli    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pys%C3%A4k%C3%B6intiviiva">Pysäköintiviiva    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pys%C3%A4ytysviiva">Pysäytysviiva    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Py%C3%B6r%C3%A4tie---Jalkak%C3%A4yt%C3%A4v%C3%A4-erotusviiva">Pyörätie/jalkakäytävä erotusviiva    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Py%C3%B6r%C3%A4tien-jatke">Pyörätien jatke    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Reunaviiva">Reunaviiva    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Risteysruudukko">Risteysruudukko    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ruutumerkint%C3%A4">Ruutumerkintä    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Sulku--ja-varoitusviiva">Sulku- ja varoitusviiva    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Sulkualue,-keltainen">Sulkualue, keltainen    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Sulkualue,-valkoinen">Sulkualue, valkoinen    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Suojatie">Suojatie    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Symboli">Symboli    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/V%C3%A4ist%C3%A4misvelvollisuutta-osoittava-kolmio">Väistämisvelvollisuutta osoittava kolmio    </a>    </li>
-    <li>    <a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/V%C3%A4ist%C3%A4misviivan-kolmio">Väistämisviivan kolmio    </a>    </li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/1-k%C3%A4rkinen-ajokaistanuoli">1-kärkinen ajokaistanuoli</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/2-k%C3%A4rkinen-ajokaistanuoli">2-kärkinen ajokaistanuoli</a></li>  
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/3-k%C3%A4rkinen-ajokaistanuoli">3-kärkinen ajokaistanuoli</a></li>  
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Her%C3%A4tejyrsint%C3%A4">Herätejyrsintä    </a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Her%C3%A4teraita">Heräteraita</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/INVA-merkint%C3%A4">INVA-merkintä</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Keski-,-kaista--ja-sulkuviiva">Keski-, kaista- ja sulkuviiva</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Nopeusrajoitus">Nopeusrajoitus</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pieni-nuoli-(Bussikaista)">Pieni nuoli</a>    </li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PP--JK-symboli">PP-/JK-symboli</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pys%C3%A4k%C3%B6intiviiva">Pysäköintiviiva   </a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pys%C3%A4ytysviiva">Pysäytysviiva</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Py%C3%B6r%C3%A4tie---Jalkak%C3%A4yt%C3%A4v%C3%A4-erotusviiva">Pyörätie/jalkakäytävä erotusviiva</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Py%C3%B6r%C3%A4tien-jatke">Pyörätien jatke    </a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Reunaviiva">Reunaviiva</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Risteysruudukko">Risteysruudukko</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ruutumerkint%C3%A4">Ruutumerkintä</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Sulku--ja-varoitusviiva">Sulku- ja varoitusviiva</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Sulkualue,-keltainen">Sulkualue, keltainen    </a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Sulkualue,-valkoinen">Sulkualue, valkoinen    </a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Suojatie">Suojatie</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Symboli">Symboli</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/V%C3%A4ist%C3%A4misvelvollisuutta-osoittava-kolmio">Väistämisvelvollisuutta osoittava kolmio</a></li>
+    <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/V%C3%A4ist%C3%A4misviivan-kolmio">Väistämisviivan kolmio</a></li>
     </ul>
     </details>
 ### [StreetLight](StreetLightTable)
