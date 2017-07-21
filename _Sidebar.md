@@ -7,8 +7,7 @@ Tables, Attributes and their descriptions
          * [LandUseType](landusetype)      
          * [PlanNumber](planNumber)   
          * [Condition](condition)    
-         <details>
-           <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a></summary>
+         *<details><summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse">Landuse</a></summary>
            <ul>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääväylä">Pääväylä</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääkatu">Pääkatu</a></li>  
