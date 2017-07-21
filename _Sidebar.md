@@ -87,6 +87,14 @@ Tables, Attributes and their descriptions
 ### [Crossing](CrossingTable)
 ### [Fence](FenceTable)
 ### [Furniture](FurnitureTable)
+1. <details>
+         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Type</a></summary>
+           <ul>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kalusteryhmä">Kalusteryhmä0</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkki">Penkki</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pöytä">Pöytä</a></li>
+           </ul>
+         </details>
 ### [Mounting](MountingTable)
 ### [NoiseBarrier](NoiseBarrierTable)
 ### [PlayGroundEquipment](PlayGroundEquipmentTable)
@@ -210,14 +218,7 @@ Tables, Attributes and their descriptions
           </details>
       </li>
       <li>
-         <details>
-         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkit-ja-p%C3%B6yd%C3%A4t">Penkit ja pöydät</a></summary>
-           <ul>
-           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kalusteryhmä">Kalusteryhmä0</a></li>
-           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Penkki">Penkki</a></li>
-           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pöytä">Pöytä</a></li>
-           </ul>
-         </details>
+        
      </li>
      <li> 
         
