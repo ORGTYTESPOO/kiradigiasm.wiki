@@ -53,7 +53,7 @@
 * [Lipputanko](Lipputanko) / [Flagpole](Lipputanko)
   * Lipputanko sijaitsee usein keskeisellä paikalla kaupunkirakenteessa tai esimerkiksi asukaspuistossa.
 
-![Lipputanko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/lipputanko.jpg?ssl=1&w=450)
+![Lipputanko](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Lipputanko)
 
 
 * [Mattoteline](Mattoteline) / [Carpet rack](Mattoteline)
