@@ -18,3 +18,4 @@
 |[Silta](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Silta)|[Bridge](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Silta)|![Silta](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/silta.jpg?ssl=1&w=450)|
 |[Tarinataulu](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tarinataulu)|[Story sign](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tarinataulu)|![Tarinataulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tarinataulu1.png?ssl=1&w=450)|
 |[Tomutusteline](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tomutusteline)|[Dust rack](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tomutusteline)|![Tomutusteline](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/tomutusteline.jpg?ssl=1&w=450)|
+|[Viljelylaatikko](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viljelylaatikko)|[Cultivating box](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viljelylaatikko)||
