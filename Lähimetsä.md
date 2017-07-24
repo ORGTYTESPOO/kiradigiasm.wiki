@@ -1,4 +1,4 @@
-## Lähimetsä / Neighboring forest
+## Lähimetsä / Neighbouring forest
 * Sijaitsee tiiviin asutuksen välittömässä läheisyydessä. Alueella sijaitsee [käytävä](käytävä)- ja polkuverkostoja päivittäiseen ulkoiluun. Lähimetsään kohdistuu voimakas kulutus runsaasta käytöstä johtuen. Luokkaan kuuluvat myös asutuksen väliin jäävät pienialaiset asuinalueelle väljyyttä antavat taajamametsät.
 * Is located immediacy of dense settlement. Some [corridor](käytävä)- and path networks for daily outdoor recreation lies in the area. Neighboring forest is under heavy consumption.
 
