@@ -1,3 +1,3 @@
 ## Viljelylaatikko
 
-* Kasvien ym. kasvattamiseen tarkoitettu laatikko.
+* Kasvien ym. kasvattamiseen tarkoitettu viljelylaatikko.
