@@ -1,3 +1,3 @@
 ## Maisemaniitty- ja laidunalue / Landscape meadow and pasture-area
 * Avoimia tai puoliavoimia [viheralueita](viheralue), jonka [kasvipeite](vegetation) koostuu pääasiassa ruohovartisista luonnonkasveista. Alueella voi kasvaa yksittäisiä puu- tai pensasryhmiä.
-* Landscape meadow and pasture-areas are open or half-open [green areas](green area), which [vegetation](vegetation) consists mainly of graminoid natural plants. The area might also hold some isolated tree- or bush-groups.
+* Landscape meadow and pasture-areas are open or half-open [green areas](viheralue), which [vegetation](vegetation) consists mainly of graminoid natural plants. The area might also hold some isolated tree- or bush-groups.
