@@ -22,7 +22,7 @@
 |Hoitoluokka|Maintenance class|Kuva|
 | ----  | ----  | -- |
 |Hoidon ulkopuolella oleva alue|||
-|[Edustusviheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Edustusviheralue)|||
+|[Edustusviheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Edustusviheralue)| [Representative green area](Edustusviheralue) ||
 |[Käyttöviheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%A4ytt%C3%B6viheralue)||![Käyttöviheralue](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/alberganesplanadinpuisto_palvelukartta_leikkipaikat_puistot_2014-039.jpg?ssl=1&w=450)|
 |[Käyttö- ja suojaviheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%A4ytt%C3%B6--ja-suojaviheralue)|||
 |[Maisemaniitty- ja laidunalue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Maisemaniitty--ja-laidunalue)|||
