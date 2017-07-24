@@ -52,4 +52,4 @@
   * Leikkirakenne, jossa yhdistyy useampi leikkimuoto, esimerkiksi kiipeily- ja liukuleikki
   * A toy, which combines multiple ways of playing, for example climbing and sliding
 
-![Yhdistelmäleikit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/yhdistelmc3a4leikki.jpg?ssl=1&w=450)
+![Yhdistelmäleikit](Combination plays)
