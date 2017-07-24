@@ -2,7 +2,7 @@
 * Ryhmään kuuluvat ulkokalusteet
 * Outside furnitures
 
---
+----
 
 |Varuste|Equipment|Kuva|
 |--|--|--|
