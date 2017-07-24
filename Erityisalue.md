@@ -1,4 +1,4 @@
-## Erityisalue
+## Erityisalue / Special area
 * [Viljelypalstat](Viljelypalsta), hulavesiaiheet eli viivytys- ja pidätysaltaat sekä rakennetut kosteikot.
 * [Allotment gardens](viljelypalsta), built wetlands.
 
