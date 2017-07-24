@@ -25,7 +25,7 @@
 |[Edustusviheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Edustusviheralue)| [Representative green area](Edustusviheralue) ||
 |[Käyttöviheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%A4ytt%C3%B6viheralue)| [Usage green area](Käyttöviheralue) |![Käyttöviheralue](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/alberganesplanadinpuisto_palvelukartta_leikkipaikat_puistot_2014-039.jpg?ssl=1&w=450)|
 |[Käyttö- ja suojaviheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%A4ytt%C3%B6--ja-suojaviheralue)| [Usage- and protection green area](Käyttö--ja-suojaviheralue) ||
-|[Maisemaniitty- ja laidunalue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Maisemaniitty--ja-laidunalue)| [Landscape meadow and pasture-area](Maisemaniitty-ja-laidunalue) ||
+|[Maisemaniitty- ja laidunalue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Maisemaniitty--ja-laidunalue)| [Landscape meadow and pasture-area](Maisemaniitty--ja-laidunalue) ||
 |[Maisema-aukea ja näkymä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Maisema-aukea-ja-n%C3%A4kym%C3%A4)| [Landscape expanse and -view](Maisema-aukea-ja-näkymä) ||
 |[Arvoniitty](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Arvoniitty)| [Valued meadow](Arvoniitty) |![Arvoniitty](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/img_4662.jpg?ssl=1&w=450)|
 |[Lähimetsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/L%C3%A4himets%C3%A4)| [Neighbouring forest](Lähimetsä) |![Lähimetsä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kurkijoenpuisto_palvelukartta1_2014-003.jpg?ssl=1&w=450)|
