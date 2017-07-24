@@ -12,3 +12,4 @@
 |[Mattoteline](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Mattoteline)|[Carpet rack](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Mattoteline)|![Mattoteline](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/mattoteline.jpg?ssl=1&w=450)|
 |[Opastaulu](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Opastaulu)|[Guide sign](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Opastaulu)|![Opastaulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/opastaulu.jpg?ssl=1&w=450)|
 |Portti|Gate||
+|[Pumppu](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pumppu)|[Pump](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pumppu)|![Pumppu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/pumppu.jpg?ssl=1&w=450)|
