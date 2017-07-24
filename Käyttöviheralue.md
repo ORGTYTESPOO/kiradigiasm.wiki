@@ -1,4 +1,4 @@
-## Käyttöviheralue
+## Käyttöviheralue / Usage green area
 * Sijaitsee keskeisesti rakennetussa ympäristössä (mm. [puistot](puisto) ja [leikkipaikat](leikkipaikka)). Yleensä runsaasti istutuksia, puita ja nurmialueita sekä paikoittain korkeatasoisia rakenteita. [Viheralueelle](Viheralue) kohdistuu kovaa kulutusta.
 * Usage green areas are located in built environments ([parks](puisto) and [playgrounds](leikkipaikka)). Includes usually a lot of plantings, trees and grass-areas and also high standard [structures](rakenteet). The area is much consumed.
 
