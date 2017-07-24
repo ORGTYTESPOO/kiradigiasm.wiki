@@ -14,3 +14,4 @@
 |Portti|Gate||
 |[Pumppu](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pumppu)|[Pump](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pumppu)|![Pumppu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/pumppu.jpg?ssl=1&w=450)|
 |[Puutarhakeinu](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Puutarhakeinu)|[Lawn swing](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Puutarhakeinu)|![Puutarhakeinu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/img_4647.jpg?ssl=1&w=450)|
+|[Pyöräteline](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Py%C3%B6r%C3%A4teline)|[Bicycle stand](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Py%C3%B6r%C3%A4teline)|![Pyöräteline](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/pyc3b6rc3a4teline.jpg?ssl=1&w=450)|
