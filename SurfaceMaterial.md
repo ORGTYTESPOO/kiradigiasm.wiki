@@ -1,10 +1,4 @@
-## Selite / Description
-* Pintamateriaali (Surface material) kertoo kohteen pintamateriaalin.
-* Surfacematerial indicates what surface material has been used in the asset.
-
-## Tyypilliset arvot / Common values
-
-## Katualue / Road area
+## Pintamateriaalit / Surface materials
 
 | Arvo | Value |  Kuva/Picture  |
 | ---- | ---- | ---- |
