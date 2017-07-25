@@ -1,0 +1,2 @@
+## Niitty (murkaus) / Meadow (crush)
+* Avoin tai puoli avoin alue, jonka kasvipeite koostuu pääasiassa ruohovartisista luonnonkasveista. Alueella voi kasvaa yksittäisiä puu- tai pensasryhmiä. Tien pientareet, jotka murskataan 1-2 kertaa kasvukaudessa.
