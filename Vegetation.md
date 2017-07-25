@@ -5,7 +5,7 @@
 ## Tyypilliset arvot / Common values
 
 |Arvo|Value|Kuva|
-|---|---|---|---|
+|---|---|---|
 |[Kasvillisuus](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kasvillisuus)|[Vegetation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kasvillisuus)||
 |[Kesäkukka](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kes%C3%A4kukka)|[Summer flower](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kes%C3%A4kukka)||
 |[Kosteikko](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kosteikko)|[Wetland](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kosteikko)||
