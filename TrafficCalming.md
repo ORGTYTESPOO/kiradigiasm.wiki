@@ -1,6 +1,3 @@
-## Selite / Description
-* Ajoradassa olevat hidastetyypit, joiden tarkoituksena on ajoneuvon vauhdin hidastaminen.
- 
 ## Hidaste tyypit / Traffic calming types
 * Espoossa on käytössä seuraavanlaisia hidastetyyppejä
 
