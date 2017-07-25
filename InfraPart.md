@@ -3,9 +3,10 @@
 
 ## Tyypilliset arvot / Common values
 
-* Liikennealue
-  * Ajoneuvoliikenteelle tai kevyelle liikenteelle infraosa
+|Arvo|Value|Kuva|
+|--|--|--|
+|Liikennealue|||
+|Viheralue|Greenspace|![Viheralue](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/viheralue.jpg?ssl=1&w=450)|
+|Erityisalue|Special area|
 
-* Viheralue
-
-* Erityisalue
+* Ajoneuvoliikenteelle tai kevyelle liikenteelle infraosa
