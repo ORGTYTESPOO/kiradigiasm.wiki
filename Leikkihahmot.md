@@ -4,4 +4,4 @@
 
 ![Leikkihahmot2](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/leikkihahmot2.jpg?ssl=1&w=450)
 
-[https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/leikkihahmo_auto.jpg?ssl=1&w=450](Leikkihahmot3)
+![Leikkihahmot3](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/leikkihahmo_auto.jpg?ssl=1&w=450)
