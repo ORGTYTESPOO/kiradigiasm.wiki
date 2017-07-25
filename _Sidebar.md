@@ -78,6 +78,9 @@ Tables, Attributes and their descriptions
 ### [SimplifiedCode](SimplifiedCodeTable)   
 ### [InfraCode](InfraCodeTable)   
 ### [InfraPart](InfraPart)
+1. [Liikennealue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liikennealue)
+1. [Viheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viheralue)
+1. [Erityisalue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Erityisalue)
 ### [Bridge](BridgeTable)   
 ### [UnderPass](UnderPassTable) 
 ***  
