@@ -1,5 +1,7 @@
 ## Selite / Description
-* Ajoradassa olevat [hidastetyypit](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Trafficcalming), joiden tarkoituksena on ajoneuvon vauhdin hidastaminen.
+* Ajoradassa olevat hidasteet, joiden tarkoituksena on ajoneuvon vauhdin hidastaminen.
+* Traffic calming types which aim to slow down the pace of vehicles.
+
 
 |Tyyppi|Type|Kuva|
 |---|---|---|
