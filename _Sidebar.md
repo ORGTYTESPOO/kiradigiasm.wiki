@@ -19,7 +19,7 @@ Tables, Attributes and their descriptions
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Jalkakäytävä">Jalkakäytävä</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Puistoraitti">Puistoraitti</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pysäköintialue">Pysäköintialue</a></li>
-           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tori-Aukio">Tori-Aukio</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tori-Aukio">Tori/Aukio</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liikenteenjakaja">Liikenteenjakaja</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Asukaspuisto">Asukaspuisto</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kenttä">Kenttä</a></li>
