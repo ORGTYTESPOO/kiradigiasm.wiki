@@ -1,1 +1,1 @@
-* Ajoneuvoliikenteelle tai kevyelle liikenteelle tarkoitettu infraosa.
+* Ajoneuvoliikenteelle tai kevyelle liikenteelle tarkoitettu infraosa. Liikennealue voidaan jakaa [ajorataan](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ajorata) ja [kevyen liikenteen väylään](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kevyt-liikenne)
