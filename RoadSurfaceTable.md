@@ -1,3 +1,29 @@
 ## Selite / Description
-* Pintamateriaali (Surface material) kertoo kohteen [pintamateriaalin](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SurfaceMaterial).
-* Surfacematerial indicates what [surface material](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SurfaceMaterial) has been used in the asset.
+* Pintamateriaali (Surface material) kertoo kohteen pintamateriaalin.
+* Surfacematerial indicates what surface material has been used in the asset.
+
+|Arvo|Value|Kuva/Picture|
+|----|----|----|
+|[AB](AB)|[AC](AB)||
+|[ABK](ABK)|||
+|[Betonikivipäällyste](Betonikivipäällyste)|[Concrete-stone pavement](Betonikivipäällyste) ||
+|[Betonilaatta](Betonilaatta)|[Concrete flagstone](Betonilaatta) ||
+|[Betoniliukuvalukivi](Betoniliukuvalukivi)|||
+|[Graniittilaatta](Graniittilaatta)|[Granite flagstone](Graniittilaatta)||
+|[Graniittinen Reunakivi](GraniittinenReunakivi) | [Granite curb](GraniittinenReunakivi)||
+|[KBVA](KBVA)|[Bitumen rubber asphalt](KBVA)||
+|[KBAB](KBAB)|[Bitumen rubber asphalt concrete](KBAB)||
+|[Kenttäkivi](Kenttäkivi)|[Fieldstone](Kenttäkivi)||
+|[Kivituhka](Kivituhka)|[Stone dust](Kivituhka)|![Kivituhka](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kivituhka.jpg?ssl=1&w=450)|
+|[Saumausmassa](Saumausmassa)|[Jointing mass](Saumausmassa)||
+|[Noppakivi](Noppakivi)|||
+|[Nupukivi](Nupukivi)|[Sett](Nupukivi)||
+|[PAP-B](PAPB) | [Soft asphalt concrete](PAPB)||
+|[Reikäle-ruohokivi](Reikäleruohokivi)|||
+|[SIP/SOP](SIPSOP)|[Gravel/sprinkled surfacing](SIPSOP)|![SIP/SOP](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/sipsop.jpg?ssl=1&w=450)|
+|[SMA](SMA)|[SMA](SMA)||
+|[Uraremix](Uraremix)|||
+|[VA](VA)|||
+|[Melua vaimentava asfaltti](MeluaVaimentavaAsfaltti)|[Noise-absorbing asphalt](MeluaVaimentavaAsfaltti) ||
+|[Vihreä asfaltti](VihreäAsfaltti)|[Green asphalt](VihreäAsfaltti) ||
+|[Punainen asfaltti](PunainenAsfaltti)|[Red asphalt](PunainenAsfaltti) ||
