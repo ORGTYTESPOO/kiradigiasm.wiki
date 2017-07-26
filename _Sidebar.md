@@ -13,7 +13,7 @@ Tables, Attributes and their descriptions
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääväylä">Pääväylä</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pääkatu">Pääkatu</a></li>  
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kokoojakatu">Kokoojakatu</a></li>  
-           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tonttikatu">Tontti-,asunto-,liityntä-   ,pihakatu</a></li>
+           <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tontti-,-Asunto-,-Liitynt%C3%A4--tai-Pihakatu">Tontti-,asunto-,liityntä-   ,pihakatu</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Joukkoliikenneterminaali">Joukkoliikenne/terminaali</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Yhdistetty-pyörätie-ja-jalkakäytävä">Yhdistetty pyörätie ja jalkakäytävä</a></li>
            <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Jalkakäytävä">Jalkakäytävä</a></li>
