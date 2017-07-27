@@ -33,7 +33,7 @@
 | [Portaat](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Portaat) | [Stairway](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Portaat) | ![Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450) |
 | [Pulkkamäki](Pulkkamäki) | [Toboggan slide](Pulkkamäki) | ![Pulkkamäki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/pulkkamc3a4ki.jpg?ssl=1&w=450) |
 | Puurekisteri | Wood register ||
-| [Sähkölinja](Sähkölinja) | [Power line](Sähkölinja) | [Sähkölinja](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/sc3a4hkc3b6linja.jpg?ssl=1&w=450) |
+| [Sähkölinja](Sähkölinja) | [Power line](Sähkölinja) |![Sähkölinja](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/sc3a4hkc3b6linja.jpg?ssl=1&w=450)|
 | [Uimaranta](Uimaranta) | [Uimaranta](Beach) | ![Uimaranta](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/uimaranta1.jpg?ssl=1&w=450) |
 | [Ulkoilualue](Ulkoilualue) | [Outdoor recreation area](Ulkoilualue) |  |
 | [Ulkoilureitti](Ulkoilureitti) | [Outdoor recreation route](Ulkoilureitti) | ![Ulkoilureitti](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ulkoilureitti.jpg?ssl=1&w=450) |
