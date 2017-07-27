@@ -1,1 +1,1 @@
-* Ulkoiluun ja virkistykseen tarkoitetut saaret.
+* Ulkoiluun ja virkistykseen tarkoitetut saaret, joissa voi olla mahdollisuus myös leiriytymiseen.
