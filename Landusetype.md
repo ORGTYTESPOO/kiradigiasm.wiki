@@ -38,7 +38,7 @@
 | [Ulkoilualue](Ulkoilualue) | [Outdoor recreation area](Ulkoilualue) |  |
 | [Ulkoilureitti](Ulkoilureitti) | [Outdoor recreation route](Ulkoilureitti) | ![Ulkoilureitti](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ulkoilureitti.jpg?ssl=1&w=450) |
 |[Ulkoilusaari](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilusaari)|[Outdoor recreation island](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilusaari)||
-| [Venesatama](Venesatama) | [Marina](Venesatama) | [Venesatama](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/venesatama.jpg?ssl=1&w=450) |
+| [Venesatama](Venesatama) | [Marina](Venesatama) |![Venesatama](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/venesatama.jpg?ssl=1&w=450)|
 | [Vesiaihe](Vesiaihe) | [Water statue](Vesiaihe) | ![Vesiaihe](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/soukantorinpuisto_palvelukartta_leikkipaikat_puistot_2014-114-2.jpg?ssl=1&w=450) |
 | [Viheralue](Viheralue) | [Green area](Viheralue) | ![Viheralue](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/viheralue.jpg?ssl=1&w=450) |
 | [Viljelypalsta](Viljelypalsta) | [Allotment garden](Viljelypalsta) | ![Viljelypalsta](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/bondaksen-palsta-e1497948738104.jpg?ssl=1&w=450) |
