@@ -1,0 +1,1 @@
+* Ulkoiluun ja virkistykseen tarkoitetut saaret.
