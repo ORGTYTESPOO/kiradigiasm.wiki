@@ -1,3 +1,7 @@
 ## Kosteikko / Wetland
 
 * Luontotyyppi, joka sijoittuu kovanmaan ja avoveden välille. Märät ja vettyneet maa-alueet, matalat järvet ja merialueet, suot, tulvametsät ja virtaavat vedet.
+
+![Kosteikko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/img_5338.jpg?ssl=1&w=450)
+
+![Kosteikko](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/img_5337.jpg?ssl=1&w=450)
