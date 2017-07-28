@@ -35,7 +35,7 @@
 | Puurekisteri | Wood register ||
 | [Sähkölinja](Sähkölinja) | [Power line](Sähkölinja) |![Sähkölinja](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/sc3a4hkc3b6linja.jpg?ssl=1&w=450)|
 | [Uimaranta](Uimaranta) | [Uimaranta](Beach) | ![Uimaranta](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/uimaranta1.jpg?ssl=1&w=450) |
-| [Ulkoilualue](Ulkoilualue) | [Outdoor recreation area](Ulkoilualue) |  |
+|[Ulkoilualue](Ulkoilualue)|[Outdoor recreation area](Ulkoilualue)|![Ulkoilualue](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/img_5248.jpg?ssl=1&w=450)|
 | [Ulkoilureitti](Ulkoilureitti) | [Outdoor recreation route](Ulkoilureitti) | ![Ulkoilureitti](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/ulkoilureitti.jpg?ssl=1&w=450) |
 |[Ulkoilusaari](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilusaari)|[Outdoor recreation island](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilusaari)||
 | [Venesatama](Venesatama) | [Marina](Venesatama) |![Venesatama](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/venesatama.jpg?ssl=1&w=450)|
