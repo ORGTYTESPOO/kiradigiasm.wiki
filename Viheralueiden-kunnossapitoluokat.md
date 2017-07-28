@@ -12,7 +12,7 @@
 |[Lähimetsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/L%C3%A4himets%C3%A4)| [Neighbouring forest](Lähimetsä) |![Lähimetsä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kurkijoenpuisto_palvelukartta1_2014-003.jpg?ssl=1&w=450)|
 |[Ulkoilu- ja virkistysmetsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilu--ja-virkistysmets%C3%A4)|[Outdoor- and refreshing forest](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoilu--ja-virkistysmets%C3%A4)|![Ulkoilu-ja virkistysmetsä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/espoonkeskuspuisto_palvelukartta-4.jpg?ssl=1&w=450)|
 |[Suojametsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Suojamets%C3%A4)| [Protection forest](Suojametsä) ||
-|[Arvometsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Arvomets%C3%A4)| [Valued forest](Arvometsä) ||
+|[Arvometsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Arvomets%C3%A4)| [Valued forest](Arvometsä)|![Arvometsä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/img_5237.jpg?ssl=1&w=450)|
 |[Erityisalue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Erityisalue)| [Special area](Erityisalue) | ![Viljelypalsta](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/bondaksen-palsta-e1497948738104.jpg?ssl=1&w=450) |
 |Ei kunnossapidossa| Not in maintenance ||
 |Vuokrattu| Rent ||
