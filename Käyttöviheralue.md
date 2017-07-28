@@ -8,7 +8,9 @@
 
 ![Käyttöviheralue](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/jupperinrantapuistonleikkipaikka_palvelukartta1_2014-049-2.jpg?ssl=1&w=450)
 
+![Käyttöviheralue](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/img_5241.jpg?ssl=1&w=450)
 
+![Käyttöviheralue](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/img_5245.jpg?ssl=1&w=450)
 
 
 
