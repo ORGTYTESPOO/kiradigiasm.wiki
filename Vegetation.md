@@ -15,5 +15,5 @@
 |[Muu nurmi- / niittyverhous](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Muu-nurmi--ja-niittyverhous)|||
 |[Niitty (murkaus)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Niitty-(murkaus))|[Meadow (crush)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Niitty-(murkaus))||
 |[Niitty (niitto)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Niitty-(niitto))|[Meadow (cutting)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Niitty-(niitto))||
-|[Pensas](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pensas)|[Bush](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pensas)|[Pensas](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/pensas.jpg?ssl=1&w=450)|
+|[Pensas](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pensas)|[Bush](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pensas)|![Pensas](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/pensas.jpg?ssl=1&w=450)|
 |[Perenna](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Perenna)|[Perennial plant](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Perenna)||
