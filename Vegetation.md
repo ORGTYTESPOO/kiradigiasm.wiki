@@ -11,7 +11,7 @@
 |[Kosteikko](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kosteikko)|[Wetland](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kosteikko)||
 |[Köynnös](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%B6ynn%C3%B6s)|[Climber](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%B6ynn%C3%B6s)||
 |[Leikattu aita/aidanne](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikattu-aita-aidanne)|||
-|[Metsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Mets%C3%A4)|[Forest](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Mets%C3%A4)||
+|[Metsä](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Mets%C3%A4)|[Forest](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Mets%C3%A4)|![Metsä](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/img_5249.jpg?ssl=1&w=450)|
 |[Muu nurmi- / niittyverhous](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Muu-nurmi--ja-niittyverhous)|||
 |[Niitty (murkaus)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Niitty-(murkaus))|[Meadow (crush)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Niitty-(murkaus))||
 |[Niitty (niitto)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Niitty-(niitto))|[Meadow (cutting)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Niitty-(niitto))||
