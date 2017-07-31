@@ -1,3 +1,3 @@
 ## Varustetyyppi / Equipment type
 
-* Kertoo varustetyypin eli varustelajin
+* Type attribuutti kertoo varustetyypin eli varustelajin.
