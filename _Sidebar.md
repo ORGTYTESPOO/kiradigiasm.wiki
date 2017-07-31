@@ -84,6 +84,7 @@ Tables, Attributes and their descriptions
 ### [UnderPass](UnderPassTable) 
 ***  
 ## [Equipments -schema](EquipmentsSchema)
+### [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentTable)
 ### [Advertisement](AdvertisementTable)
 ### [Art](ArtTable)
 ### [Crossing](CrossingTable)
