@@ -5,3 +5,7 @@
 ![Karusellit2](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/karusellit2.jpg?ssl=1&w=450)
 
 ![Karusellit](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/rinkelipuistonleikkipaikka_palvelukartta_leikkipaikat_puistot_2014-069.jpg?ssl=1&w=450)
+
+![Karusellit](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/huvilinnanaukionleikkipaikka_palvelukartta_leikkipaikat_puistot_2014-035-1.jpg?ssl=1&w=450)
+
+
