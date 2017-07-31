@@ -1,0 +1,2 @@
+## Varusteryhmä / Equipmentgroup
+* EquipmentGroup -attribuutti kertoo mihin varusteryhmään varuste kuuluu. Varusteryhmiä ovat esimerkiksi [leikkivälineet](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PlayGroundEquipmentTable) ja [liikennemerkit](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/TrafficSignTable).
