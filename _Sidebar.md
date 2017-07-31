@@ -85,6 +85,7 @@ Tables, Attributes and their descriptions
 ***  
 ## [Equipments -schema](EquipmentsSchema)
 ### [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentTable)
+1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Type)
 ### [Advertisement](AdvertisementTable)
 ### [Art](ArtTable)
 ### [Crossing](CrossingTable)
