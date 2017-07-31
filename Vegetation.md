@@ -6,7 +6,7 @@
 
 |Arvo|Value|Kuva|
 |---|---|---|
-|[Kasvillisuus](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kasvillisuus)|[Vegetation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kasvillisuus)||
+|[Kasvillisuus](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kasvillisuus)|[Vegetation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kasvillisuus)|![Kasvillisuus](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/img_5514.jpg?ssl=1&w=450)|
 |[Kesäkukka](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kes%C3%A4kukka)|[Summer flower](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kes%C3%A4kukka)|![Kesäkukka](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/img_5244.jpg?ssl=1&w=450)|
 |[Kosteikko](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kosteikko)|[Wetland](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kosteikko)|![Kosteikko](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/img_5339.jpg?ssl=1&w=450)|
 |[Köynnös](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%B6ynn%C3%B6s)|[Climber](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%B6ynn%C3%B6s)|![Köynnös](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/img_5241.jpg?ssl=1&w=450)|
