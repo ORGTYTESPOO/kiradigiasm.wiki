@@ -1,5 +1,5 @@
 ## Selite / Description
-* Ryhmään kuuluvat ulkokalusteet
+* Ulkokalusteet
 * Outside furnitures
 
 ----
