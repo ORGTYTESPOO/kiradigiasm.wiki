@@ -194,7 +194,7 @@ Tables, Attributes and their descriptions
     <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/T%C3%B6yssy">Töyssy</a></li>
     </ul>
     </details>
-### [TrafficLight](TrafficSignTable)
+### [TrafficLight](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/TrafficLightTable)
 ### [TrafficSign](TrafficSignTable)
 ### [TrashEquipment](TrashEquipmentTable)
 1. <details>
