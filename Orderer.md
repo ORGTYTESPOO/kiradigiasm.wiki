@@ -1,0 +1,3 @@
+## Selite / Description
+
+* Omaisuuden tilaaja
