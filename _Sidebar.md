@@ -208,6 +208,7 @@ Tables, Attributes and their descriptions
 ***
 ##  [Maintenance -schema](MaintenanceSchema)
 ### [MaintenanceCard(MaintenanceClass)](MaintenanceClass)
+### [MaintenanceRegion](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceRegion)
 ***
 ##  [Management -schema](ManagementSchema)
 ***
