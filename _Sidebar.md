@@ -216,6 +216,7 @@ Tables, Attributes and their descriptions
 ### [Owner](Owner)
 ### [Possessor](possessor)
 ### [Maintainer](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Maintainer)
+### [Payer](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Payer)
 ***
 ##  [Media -schema](MediaSchema)
 
