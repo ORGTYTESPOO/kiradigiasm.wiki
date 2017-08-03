@@ -218,6 +218,8 @@ Tables, Attributes and their descriptions
 ### [Maintainer](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Maintainer)
 ### [Payer](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Payer)
 ### [Orderer](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Orderer)
+### [Decider](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Decider)
+
 ***
 ##  [Media -schema](MediaSchema)
 
