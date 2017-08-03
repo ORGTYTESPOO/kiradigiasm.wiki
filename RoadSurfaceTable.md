@@ -13,7 +13,7 @@
 |[Graniittinen Reunakivi](GraniittinenReunakivi) | [Granite curb](GraniittinenReunakivi)||
 |[KBVA](KBVA)|[Bitumen rubber asphalt](KBVA)||
 |[KBAB](KBAB)|[Bitumen rubber asphalt concrete](KBAB)||
-|[Kenttäkivi](Kenttäkivi)|[Fieldstone](Kenttäkivi)||
+|[Kenttäkivi](Kenttäkivi)|[Fieldstone](Kenttäkivi)|![Kenttäkivi](https://i1.wp.com/kakedigi.files.wordpress.com/2017/08/img_4457.jpg?ssl=1&w=450)|
 |[Kivituhka](Kivituhka)|[Stone dust](Kivituhka)|![Kivituhka](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kivituhka.jpg?ssl=1&w=450)|
 |[Saumausmassa](Saumausmassa)|[Jointing mass](Saumausmassa)||
 |[Noppakivi](Noppakivi)|||
