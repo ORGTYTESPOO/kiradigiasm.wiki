@@ -10,7 +10,7 @@
 |[Betonilaatta](Betonilaatta)|[Concrete flagstone](Betonilaatta)||
 |[Betoniliukuvalukivi](Betoniliukuvalukivi)|||
 |[Graniittilaatta](Graniittilaatta)|[Granite flagstone](Graniittilaatta)||
-|[Graniittinen Reunakivi](GraniittinenReunakivi) | [Granite curb](GraniittinenReunakivi)||
+|[Graniittinen Reunakivi](GraniittinenReunakivi)|[Granite curb](GraniittinenReunakivi)|![Graniittinen reunakivi](https://i2.wp.com/kakedigi.files.wordpress.com/2017/08/img_4557.jpg?ssl=1&w=450)|
 |[KBVA](KBVA)|[Bitumen rubber asphalt](KBVA)||
 |[KBAB](KBAB)|[Bitumen rubber asphalt concrete](KBAB)||
 |[Kenttäkivi](Kenttäkivi)|[Fieldstone](Kenttäkivi)|![Kenttäkivi](https://i1.wp.com/kakedigi.files.wordpress.com/2017/08/img_4457.jpg?ssl=1&w=450)|
