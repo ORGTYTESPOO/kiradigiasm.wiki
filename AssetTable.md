@@ -9,7 +9,7 @@ The attributes explained
 * geom_poly
 * geom_line
 * geom_point
-* landuse
+* [landuse](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse)
 * landusetype   
 * address
 * ValidFrom 
