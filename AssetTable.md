@@ -14,7 +14,7 @@ The attributes explained
 * address
 * ValidFrom 
 * ValidTo
-* winterMaintenance
+* [winterMaintenance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/winterMaintenance)
 * addressNumber
 * status
 * note
