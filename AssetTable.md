@@ -20,5 +20,5 @@ The attributes explained
 * note
 * additionalInfo
 * partClass
-* planNumber
+* [planNumber](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/planNumber)
 * condition
