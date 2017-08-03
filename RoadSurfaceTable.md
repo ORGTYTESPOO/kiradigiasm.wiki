@@ -1,5 +1,5 @@
 ## Selite / Description
-* Pintamateriaali kertoo kohteen pintamateriaalin.
+* Pintamateriaali kertoo kohteen pintamateriaalin. Katualue jaetaan osiin pintamateriaalin mukaan.
 * Surfacematerial indicates what surface material has been used in the asset.
 
 |Arvo|Value|Kuva/Picture|
