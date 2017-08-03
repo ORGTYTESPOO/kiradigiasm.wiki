@@ -1,3 +1,2 @@
 ## Selite / Description
 
-* Katualue
