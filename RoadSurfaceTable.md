@@ -6,8 +6,8 @@
 |----|----|----|
 |[AB](AB)|[AC](AB)||
 |[ABK](ABK)|||
-|[Betonikivipäällyste](Betonikivipäällyste)|[Concrete-stone pavement](Betonikivipäällyste) ||
-|[Betonilaatta](Betonilaatta)|[Concrete flagstone](Betonilaatta) ||
+|[Betonikivipäällyste](Betonikivipäällyste)|[Concrete-stone pavement](Betonikivipäällyste)|![Betonikivi](https://i0.wp.com/kakedigi.files.wordpress.com/2017/08/img_4558.jpg?ssl=1&w=450)|
+|[Betonilaatta](Betonilaatta)|[Concrete flagstone](Betonilaatta)||
 |[Betoniliukuvalukivi](Betoniliukuvalukivi)|||
 |[Graniittilaatta](Graniittilaatta)|[Granite flagstone](Graniittilaatta)||
 |[Graniittinen Reunakivi](GraniittinenReunakivi) | [Granite curb](GraniittinenReunakivi)||
