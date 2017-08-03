@@ -215,6 +215,7 @@ Tables, Attributes and their descriptions
 ##  [Actors -schema](ActorsSchema)
 ### [Owner](Owner)
 ### [Possessor](possessor)
+### [Maintainer](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Maintainer)
 ***
 ##  [Media -schema](MediaSchema)
 
