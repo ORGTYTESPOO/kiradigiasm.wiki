@@ -6,4 +6,4 @@
 * Vika/Puute / Fault/Shortage
 * Vika/Puute korjattu / Fault/Shortage
 * [Roska-astian](Roska-astia) tyhjennys / Evacuation of [trash bin](roska-astia)
-* [Roska-astian](Roska-astia) jätelaji / Trash bin's type of trash
+* [Roska-astian](Roska-astia) jätelaji / [Trash bin's](roska-astia) type of trash
