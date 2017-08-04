@@ -10,7 +10,7 @@ The attributes explained
 * geom_line
 * geom_point
 * [landuse](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse)
-* landusetype   
+* [landusetype](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landusetype)
 * address
 * ValidFrom 
 * ValidTo
