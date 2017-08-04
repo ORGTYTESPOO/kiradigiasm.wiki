@@ -16,7 +16,7 @@ The attributes explained
 * ValidTo
 * [winterMaintenance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/winterMaintenance)
 * addressNumber
-* status
+* [status](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/assetStatus)
 * note
 * additionalInfo
 * partClass
