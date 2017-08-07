@@ -30,6 +30,7 @@
 
 * [Kaiteet](Kaiteet) / [Railings](Kaiteet)
   * Kaide
+  * Railing
 
 ![Kaiteet](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/kaiteet.jpg?ssl=1&w=450)
 
@@ -57,7 +58,7 @@
 
 * [Lipputanko](Lipputanko) / [Flagpole](Lipputanko)
   * Lipputanko sijaitsee usein keskeisellä paikalla kaupunkirakenteessa tai esimerkiksi asukaspuistossa.
-  * Flagpole is usually located on central place on city environment or for example in residents' park.
+  * Flagpole is usually located on central place on urban structure or for example in residents' park.
 
 ![Lipputanko](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Lipputanko)
 
@@ -102,7 +103,7 @@
 
 * [Silta](Silta) / [Bridge](Silta)
   * Kaupunkirakenteessa oleva silta.
-  * A bridge on city environment.
+  * A bridge on urban structure.
 
 ![Silta](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/silta.jpg?ssl=1&w=450)
 
@@ -115,6 +116,7 @@
 
 * [Tomutusteline](Tomutusteline) / [Dust rack](Tomutusteline)
   * Mattojen ja muiden tekstiilien tomutukseen ja tuuletukseen tarkoitettu teline.
+  * A rack for dusting and airing of carpets and other textiles.
   
 
 ![Tomutusteline](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/tomutusteline.jpg?ssl=1&w=450)
@@ -122,9 +124,11 @@
 
 * [Viljelylaatikko](Viljelylaatikko) / [Cultivation box](Viljelylaatikko)
   * Kasvien ym. kasvattamiseen tarkoitettu laatikko.
+  * A box for growing of plants.
 
 * [Portaat](Portaat) / [Stairway](Portaat)
   * Kaupunkirakenteessa oleva porrasrakenne.
+  * A stairway on urban structure.
 
 ![Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)
 
