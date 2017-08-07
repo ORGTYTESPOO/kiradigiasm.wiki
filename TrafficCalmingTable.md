@@ -1,4 +1,4 @@
-## Selite / Description
+## Varustelaji
 * Ajoradassa olevat hidasteet, joiden tarkoituksena on ajoneuvon vauhdin hidastaminen.
 * Traffic calming types which aim to slow down the pace of vehicles.
 
