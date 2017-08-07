@@ -1,4 +1,4 @@
-## Selite / Description
+## Varustelajit
 * Ulkokalusteet
 * Outside furnitures
 
