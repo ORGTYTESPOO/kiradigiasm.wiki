@@ -211,6 +211,8 @@ Tables, Attributes and their descriptions
 ### [MaintenanceRegion](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceRegion)
 ### [MaintenanceWork](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceWork)
 ### [MaintenanceArea](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceArea)
+### [MaintenanceContract](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceContract)
+
 ***
 ##  [Management -schema](ManagementSchema)
 ***
