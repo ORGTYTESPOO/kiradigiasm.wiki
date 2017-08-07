@@ -22,6 +22,7 @@
 
 * [Ilmoitustaulu](Ilmoitustaulu) / [Notice board](Ilmoitustaulu)
   * Ilmoitustaulu voi sisältää esimerkiksi tietoa alueesta.
+  * Notice board might include for example information about the area.
 
 ![Ilmoitustaulu](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/ilmoitustaulu.jpg?ssl=1&w=450)
 
