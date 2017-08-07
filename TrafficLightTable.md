@@ -1,1 +1,3 @@
-## Liikennevalot / Trafficlight
+## Varustelaji
+
+* Liikennevalot / Trafficlight
