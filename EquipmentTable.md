@@ -4,7 +4,7 @@ Equipment table holds attributes that all equipments have in common. They all ha
 
 The attributes explained
 
-* type
+* [type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Type)
 * model
 * brand
 * equipmentGroup
