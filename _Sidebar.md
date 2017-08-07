@@ -231,6 +231,9 @@ Tables, Attributes and their descriptions
 
 ***
 ##  [Media -schema](MediaSchema)
+### [AssetPhotoLink](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AssetPhotoLink)
+### [Media](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Media)
+### [Symbol](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Symbol)
 
 
 
