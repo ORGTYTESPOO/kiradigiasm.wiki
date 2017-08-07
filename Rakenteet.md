@@ -57,6 +57,7 @@
 
 * [Lipputanko](Lipputanko) / [Flagpole](Lipputanko)
   * Lipputanko sijaitsee usein keskeisellä paikalla kaupunkirakenteessa tai esimerkiksi asukaspuistossa.
+  * Flagpole is usually located on central place on city environment or for example in residents' park.
 
 ![Lipputanko](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Lipputanko)
 
