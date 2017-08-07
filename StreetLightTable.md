@@ -1,3 +1,3 @@
-## Varustelaji
+## Varustelaji / equipment type
 
 * Katuvalot / streetlights
