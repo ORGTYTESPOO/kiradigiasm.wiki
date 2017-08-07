@@ -1,2 +1,3 @@
 ## Varusteryhmä / Equipmentgroup
-* EquipmentGroup -attribuutti kertoo mihin varusteryhmään varuste kuuluu. Varusteryhmiä ovat esimerkiksi [leikkivälineet](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PlayGroundEquipmentTable) ja [liikennemerkit](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/TrafficSignTable).
+* EquipmentGroup -attribuutti kertoo mihin [varusteryhmään](EquipmentGroup) varuste kuuluu. Varusteryhmiä ovat esimerkiksi [leikkivälineet](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PlayGroundEquipmentTable) ja [liikennemerkit](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/TrafficSignTable).
+* EquipmentGroup -attribute tells which [equipment group](EquipmentGroup) the asset belongs to. Equipment groups include for example for example [playground equipments](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PlayGroundEquipmentTable) and [traffic signs](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/TrafficSignTable).
