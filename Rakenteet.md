@@ -78,8 +78,8 @@
 * Portti / Gate
 
 * [Pumppu](Pumppu) / [Pump](Pumppu)
-  * Esimerkiksi vesipumppu
-  * For example water pump
+  * Vesipumppu
+  * Water pump
 
 ![Pumppu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/pumppu.jpg?ssl=1&w=450)
 
