@@ -118,7 +118,6 @@
   * Mattojen ja muiden tekstiilien tomutukseen ja tuuletukseen tarkoitettu teline.
   * A rack for dusting and airing of carpets and other textiles.
   
-
 ![Tomutusteline](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/tomutusteline.jpg?ssl=1&w=450)
 
 
@@ -126,9 +125,9 @@
   * Kasvien ym. kasvattamiseen tarkoitettu laatikko.
   * A box for growing of plants.
 
-* [Portaat](Portaat) / [Stairway](Portaat)
-  * Kaupunkirakenteessa oleva porrasrakenne.
-  * A stairway on urban structure.
+* [Portaat](Portaat) / [Stairway](Portaat)  
+  * Kaupunkirakenteessa oleva kaupungin ylläpitämä porrasrakenne.
+  * A stairway on urban structure. Stairway is maintained by the city.
 
 ![Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)
 
