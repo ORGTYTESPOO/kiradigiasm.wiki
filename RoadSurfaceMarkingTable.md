@@ -1,4 +1,4 @@
-## Selite / Description
+## Varustelaji / equipment type
 * Katu- ja ajoratamerkinnät.
 * Merkinnät ovat jyrsimällä tehtyjä upotettuja massamerkintöjä.
 
