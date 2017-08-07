@@ -1,1 +1,3 @@
-## Katuvalot / Streetlight
+## Varustelaji
+
+* Katuvalot / streetlights
