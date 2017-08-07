@@ -1,4 +1,4 @@
-## Liikennemerkit / Trafficsign
+## Varustelaji
 
 * Katu- ja parkkialueiden liikennemerkit
 * Trafficsign
