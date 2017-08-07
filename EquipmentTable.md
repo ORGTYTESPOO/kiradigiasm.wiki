@@ -9,5 +9,5 @@ The attributes explained
 * [brand](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Brand)
 * [equipmentGroup](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentGroup)
 * [installDate](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InstallDate)
-* installer
+* [installer](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Installer)
 * material
