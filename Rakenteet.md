@@ -43,6 +43,7 @@
 
 * [Kukkalaatikko](Kukkalaatikko) / [Flower box](Kukkalaatikko)
   * Kukkaistutuksiin tarkoitettu ruukku tai laatikko
+  * A pot or box for flowers.
 
 ![Kukkalaatikko](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/kukkalaatikko.jpg?ssl=1&w=450)
 
