@@ -82,6 +82,7 @@
 
 * [Puutarhakeinu](Puutarhakeinu) / [Lawn swing](Puutarhakeinu)
   * Puutarhakeinuja voi sijaita esimerkiksi puistoissa ja asukaspuistoissa.
+  * Lawn swings can be located on parks and residents' parks.
 
 ![Puutarhakeinu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/img_4647.jpg?ssl=1&w=450)
 
