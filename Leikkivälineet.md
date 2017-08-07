@@ -1,4 +1,4 @@
-## Varustelajit
+## Varustelajit / Equipment types
 
 * [Hiekkaleikit](Hiekkaleikit) / [Sand plays](Hiekkaleikit)
   * Hiekkalaatikot
