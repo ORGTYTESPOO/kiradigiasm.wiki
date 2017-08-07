@@ -123,7 +123,7 @@
 
 * [Viljelylaatikko](Viljelylaatikko) / [Cultivation box](Viljelylaatikko)
   * Kasvien ym. kasvattamiseen tarkoitettu laatikko.
-  * A box for growing of plants.
+  * A cultivation box for growing of plants etc.
 
 * [Portaat](Portaat) / [Stairway](Portaat)  
   * Kaupunkirakenteessa oleva kaupungin ylläpitämä porrasrakenne.
