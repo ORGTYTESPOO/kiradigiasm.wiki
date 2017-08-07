@@ -212,7 +212,7 @@ Tables, Attributes and their descriptions
 ### [MaintenanceWork](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceWork)
 ### [MaintenanceArea](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceArea)
 ### [MaintenanceContract](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceContract)
-
+### [MaintenanceRegionAssetLink](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceRegionAssetLink)
 ***
 ##  [Management -schema](ManagementSchema)
 ***
