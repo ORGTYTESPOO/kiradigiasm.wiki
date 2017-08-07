@@ -1,5 +1,6 @@
 ## Grilli / Grill
 
 * Asukkaiden käytössä oleva grilli.
+* A public grill for inhabitants.
 
 ![Grilli](https://camo.githubusercontent.com/bbc7f8edf27cb47eb3e5a07ba0d32cfc0fc686e2/68747470733a2f2f69322e77702e636f6d2f6b616b65646967692e66696c65732e776f726470726573732e636f6d2f323031372f30372f32303137303730335f3132323835362e706e673f73736c3d3126773d343530)
