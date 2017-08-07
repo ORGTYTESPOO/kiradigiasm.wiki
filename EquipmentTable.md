@@ -7,7 +7,7 @@ The attributes explained
 * [type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Type)
 * [model](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Model)
 * [brand](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Brand)
-* [equipmentgroup](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentGroup)
-* installDate
+* [equipmentGroup](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentGroup)
+* [installDate](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InstallDate)
 * installer
 * material
