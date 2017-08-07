@@ -2,7 +2,7 @@
 
 * [Aita](Aita) / [Fence](Aita)
   * Rakenne, jota käytetään alueiden rajaukseen
-  * Fence is a structure that is used on the bordering of areas.
+  * Fence is a structure that is used on bordering of areas.
 
 ![Aita](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/aita.jpg?ssl=1&w=450)
 
