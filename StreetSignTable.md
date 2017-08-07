@@ -1,4 +1,4 @@
-## Varusteliji
+## Varustelaji / equipment type
 
 * Kadunnimikyltti kertoo kadun nimen. Kyltti on sijoitettu risteyskohtiin ja kadun alkuun.
 * Streetsign tells name of the street.
