@@ -1,4 +1,4 @@
-## Selite / Description
+## Varusteliji
 
 * Kadunnimikyltti kertoo kadun nimen. Kyltti on sijoitettu risteyskohtiin ja kadun alkuun.
 
