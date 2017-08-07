@@ -10,4 +10,4 @@ The attributes explained
 * [equipmentGroup](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentGroup)
 * [installDate](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InstallDate)
 * [installer](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Installer)
-* material
+* [material](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Material)
