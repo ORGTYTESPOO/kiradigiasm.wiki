@@ -1,4 +1,4 @@
-## Varustelaji
+## Varustelaji / equipment type
 
 * [Meluaita](Meluaita) / [Noise fence](Meluaita)
   * Tyypillisesti asutuksen tai vilkkaan ajoradan läheisyydessä sijatiseva aita, joka vaimentaa ajoradalta tulevaa melua.
