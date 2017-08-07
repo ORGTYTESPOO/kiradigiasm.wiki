@@ -1,4 +1,4 @@
-## Varustelajit
+## Varustelajit / equipment type
 
 * [Ulkoveistokset](Ulkoveistokset) / [Sculptures](Ulkoveistokset)
 
