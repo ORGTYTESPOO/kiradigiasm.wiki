@@ -69,7 +69,9 @@
 ![Mattoteline](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/mattoteline.jpg?ssl=1&w=450)
 
 * [Opastaulu](Opastaulu) / [Guide sign](Opastaulu)
-  * Opastetaulu
+  * Opastaulussa esitetään tietoa alueesta, esimerkiksi alueen osoite hätätilanteita varten.
+  * Guide sign tells information about the area, for example its address for emergency.
+
 
 ![Opastaulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/opastaulu.jpg?ssl=1&w=450)
 
@@ -77,6 +79,7 @@
 
 * [Pumppu](Pumppu) / [Pump](Pumppu)
   * Esimerkiksi vesipumppu
+  * For example water pump
 
 ![Pumppu](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/pumppu.jpg?ssl=1&w=450)
 
