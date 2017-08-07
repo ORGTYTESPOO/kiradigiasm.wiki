@@ -88,27 +88,31 @@
 
 * [Pyöräteline](Pyöräteline) / [Bicycle stand](Pyöräteline)
   * Teline, johon voi jättää polkupyörät parkkiin. Useimmiten telin on tehty siten, että polkupyörät on helppo lukita kiinni siihen.
+  * A stand where bicycles can be parked. Usually the bicycles can be easily locked to the stand.
 
 ![Pyöräteline](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/pyc3b6rc3a4teline.jpg?ssl=1&w=450)
 
 
 * [Pyykinkuivausteline](Pyykinkuivausteline) / [Clothes rack](Pyykinkuivausteline)
   * Pyykkien kuivaamiseen tarkoitettu teline.
-
+  * A rack for the drying of clothes.
 
 * [Silta](Silta) / [Bridge](Silta)
   * Kaupunkirakenteessa oleva silta.
+  * A bridge on city environment.
 
 ![Silta](https://i2.wp.com/kakedigi.files.wordpress.com/2017/07/silta.jpg?ssl=1&w=450)
 
 * [Tarinataulu](Tarinataulu) / [Story sign](Tarinataulu)
-  * Taulu, jossa on kerrottu leikkipuistoon liittyvä (satu)tarina.
+  * Taulu, jossa on kerrottu [leikkipaikkaan](leikkipaikka) liittyvä tarina.
+  * A sign that includes a story about the [playground](leikkipaikka).
 
 ![Tarinataulu](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/tarinataulu1.png?ssl=1&w=450)
 
 
 * [Tomutusteline](Tomutusteline) / [Dust rack](Tomutusteline)
   * Mattojen ja muiden tekstiilien tomutukseen ja tuuletukseen tarkoitettu teline.
+  
 
 ![Tomutusteline](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/tomutusteline.jpg?ssl=1&w=450)
 
