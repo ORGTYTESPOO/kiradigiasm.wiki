@@ -1,4 +1,4 @@
-## Varustelaji
+## Varustelaji / equipment type
 
 * [Aita](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Aita) / [Fence](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Aita)
 
