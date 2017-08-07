@@ -1,6 +1,6 @@
 ## Yhdistelmäleikit / Combination plays
 
-* Leikkirakenne, jossa yhdistyy useampi leikkimuoto, kuten esimerkiksi [Kiipeily](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kiipeilyleikit)- ja [Liukuleikki](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liukuleikit).
+* Leikkirakenne, jossa yhdistyy useampi leikkimuoto, kuten esimerkiksi [kiipeily](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kiipeilyleikit)- ja [liukuleikki](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liukuleikit).
 
 * A toy, which combines multiple ways of playing, for example [climbing](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kiipeilyleikit) and [sliding](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liukuleikit).
 
