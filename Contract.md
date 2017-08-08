@@ -1,2 +1,3 @@
 ## Selite / Description
-* Sopimukset / contracts
+* Sopimukset
+* Contracts
