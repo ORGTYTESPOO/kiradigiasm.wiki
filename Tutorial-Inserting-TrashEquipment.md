@@ -9,7 +9,7 @@
 
 >Say we had inserted a set with dataids between 1 and 500. Then we'd start inserting a second set that also had 
 >dataids between 1 and 500. The 1st step would be fine. In the 2nd phase we'd get an error message. This is 
->because the Equipment -table would know to which 1,2,3,4,5...,500 dataid to connect to since we'd have 2 of 
+>because the Equipment -table wouldn't know to which 1,2,3,4,5...,500 dataid to connect to since we'd have 2 of 
 >each.    
 
 
