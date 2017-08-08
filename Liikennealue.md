@@ -1,4 +1,4 @@
-** Liikennealue / Traffic area
+## Liikennealue / Traffic area
 
 * Ajoneuvoliikenteelle tai kevyelle liikenteelle tarkoitettu infraosa. Liikennealue jaetaan [ajorataan](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ajorata) ja [kevyen liikenteen väylään](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kevyt-liikenne).
 * Part of infrastructure that has been reserved either for motor vehicles or vulnerable road users. Traffic area is divided into [roadway](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ajorata) and [lane for vulnerable road users](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kevyt-liikenne).
