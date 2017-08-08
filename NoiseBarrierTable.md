@@ -1,4 +1,4 @@
-## Varustelaji / equipment type
+## Varustelaji / Equipment type
 
 |Varustelaji|Equipment type|Kuva|
 |---|---|---|
