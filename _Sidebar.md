@@ -1,4 +1,8 @@
-Tables, Attributes and their descriptions  
+# [Home](home)
+## [Installation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/DB-Installation)   
+## [Tutorials](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tutorials)   
+## [DB performance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/database-performance)   
+# Tables, Attributes and their descriptions  
 ## [asm -schema](asmSchema)   
 ### [Asset](AssetTable)    
 1. [WinterMaintenance](winterMaintenance)   
