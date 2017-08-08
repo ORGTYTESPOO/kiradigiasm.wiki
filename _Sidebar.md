@@ -50,7 +50,7 @@
 ### [Route](RouteTable)   
 ### [Vegetation](Vegetation) 
 ### [RoadSurface](RoadSurfaceTable)   
-1. <details><summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SurfaceMaterial">material</a> </summary>
+1. <details><summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadSurfaceTable">material</a> </summary>
              <ul>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AB">AB</a></li>
              <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ABK">ABK</a></li>  
