@@ -1,3 +1,3 @@
 ## Selite / Description
-* Sopimukset
-* Contracts
+* Omaisuuteen liittyvät sopimukset.
+* Asset contracts.
