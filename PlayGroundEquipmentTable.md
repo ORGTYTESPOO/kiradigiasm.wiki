@@ -1,4 +1,4 @@
-## Selite / Description
+## Varusteryhmä / Equipment group
 
 * Leikkipaikoilla sijaitsevat leikkivälineet
 * Equipments in playground
