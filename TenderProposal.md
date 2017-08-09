@@ -1,3 +1,4 @@
 ## Selite / Description
 
-* Tarjousehdotus
+* Omaisuuteen liittyvät tarjousehdotus
+* Tender proposal of the asset
