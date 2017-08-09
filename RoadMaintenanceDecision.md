@@ -1,3 +1,3 @@
 ## Selite / Description
-* Kadun ylläpitoon liittyvät päätökset.
+* Kadun kunnossapitoon liittyvät päätökset.
 * Decisions about road maintenance.
