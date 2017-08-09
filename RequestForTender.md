@@ -1,3 +1,4 @@
 ## Selite / Description
 
-* Tarjouspyyntö
+* Omaisuuden tarjouspyyntö
+* Request tender for asset
