@@ -1,4 +1,3 @@
 ## Varustelaji / Equipment type
 
-* Katu- ja parkkialueiden liikennemerkit
-* Trafficsign
+* Liikennevirasto vastaa maanteiden sekä vesiliikenteen [liikennemerkeistä](http://www.liikennevirasto.fi/tieverkko/liikennemerkit#.WYrbThOGNaS).
