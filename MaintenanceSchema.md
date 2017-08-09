@@ -1,0 +1,1 @@
+Omaisuuden kunnossapito
