@@ -1,2 +1,2 @@
 ## Selite / Description
-* Infra koodisto
+* Infrakoodisto
