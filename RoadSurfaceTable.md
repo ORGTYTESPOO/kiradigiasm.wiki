@@ -17,7 +17,7 @@
 |[Kivituhka](Kivituhka)|[Stone dust](Kivituhka)|![Kivituhka](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kivituhka.jpg?ssl=1&w=450)|
 |[Saumausmassa](Saumausmassa)|[Jointing mass](Saumausmassa)||
 |[Noppakivi](Noppakivi)|||
-|[Nupukivi](Nupukivi)|[Sett](Nupukivi)||
+|[Nupukivi](Nupukivi)|[Sett](Nupukivi)|![nupukivi](https://i1.wp.com/kakedigi.files.wordpress.com/2017/08/nupukivi.jpg?ssl=1&w=450)|
 |[PAP-B](PAPB) | [Soft asphalt concrete](PAPB)||
 |[Reikäle-ruohokivi](Reikäleruohokivi)|||
 |[SIP/SOP](SIPSOP)|[Gravel/sprinkled surfacing](SIPSOP)|![SIP/SOP](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/sipsop.jpg?ssl=1&w=450)|
