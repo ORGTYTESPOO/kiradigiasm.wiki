@@ -1,6 +1,7 @@
-## Selite / Description
+## Varusteryhmä / Equipment group
 
 * Kaupunkiympäristössä olevat rakenteet.
+* Structures in urban environment
 
 |Varustelaji|Equipment type|Kuva|
 |--|--|--|
