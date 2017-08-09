@@ -1,1 +1,1 @@
-## Hallinto / Management
+## Hallinta / Management
