@@ -1,3 +1,4 @@
 ## Omaisuuden hallinnan tietokantataulu / Database of asset management
 
-* Omaisuuteen liittyvät hallinnolliset asiat
+* Taulu sisältää omaisuuteen liittyvät hallinnolliset teemat
+* Database contains schemas related to asset management
