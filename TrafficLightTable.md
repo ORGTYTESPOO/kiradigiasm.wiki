@@ -1,3 +1,4 @@
-## Varustelaji
+## Varustelaji / equipment type
 
-* Liikennevalot / Trafficlight
+* Liikennevalot
+* Trafficlight
