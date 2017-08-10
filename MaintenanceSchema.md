@@ -1,1 +1,2 @@
-## Omaisuuden kunnossapito / Asset maintenance
+## Omaisuuden kunnossapidon tietokantataulu / Database of asset maintenance
+* 
