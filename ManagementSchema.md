@@ -1,1 +1,1 @@
-## Hallinta / Management
+## Omaisuuden hallinnan tietokantataulu / Database of asset management
