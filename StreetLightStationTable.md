@@ -1,3 +1,4 @@
-## Katuvalokeskus / Streetlightstation
+## Varustelaji / Equipment type
 
-* Ulkovalaistuksen ohjausjärjestelmä.
+* Katuvalokeskus. Katuvalokeskuksessa sijaitsee ulkovalaistuksen ohjausjärjestelmä.
+* Streetlightstation. 
