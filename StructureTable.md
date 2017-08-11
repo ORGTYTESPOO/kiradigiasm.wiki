@@ -1,7 +1,9 @@
-## Rakenteet / Structures
+## Selite / Description
 
 * Kaupunkiympäristössä olevat rakenteet.
 * Structures in urban environment
+
+## Varustelajit / Equipment types
 
 |Varustelaji|Equipment type|Kuva|
 |--|--|--|
