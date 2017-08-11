@@ -1,3 +1,4 @@
 ## Varustelaji / equipment type
-* Kaupunkialueiden huleveden valumajärjestelmä.
+* Kaupunkialueiden hulevesijärjestelmän rakenteiden kokonaisuus.
 * Urban runoff system.
+
