@@ -1,4 +1,4 @@
-## Varusteryhmä / Equipment group
+## Rakenteet / Structures
 
 * Kaupunkiympäristössä olevat rakenteet.
 * Structures in urban environment
