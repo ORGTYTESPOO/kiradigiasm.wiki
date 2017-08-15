@@ -1,3 +1,3 @@
 ## Selite / Description
-* Keskiviivaa
+* Keskiviiva
 * Center line
