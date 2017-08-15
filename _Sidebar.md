@@ -211,7 +211,7 @@
           </details>
 ### [UrbanRunoffEquipment](UrbanRunoffEquipmentTable)
 ***
-## [Reports -schema](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Reports)
+## [Reports -schema](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Reports--schema)
 ### [InfraAreasGroupedByMaintenance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InfraAreasGroupedByMaintenance)
 ### [HighWayAreasClassl](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/HighWayAreasClassl)
 ### [RoadLengthsBySurfaceMaterial](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadLengthsBySurfaceMaterial)
