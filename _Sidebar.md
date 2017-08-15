@@ -210,6 +210,13 @@
           </details>
 ### [UrbanRunoffEquipment](UrbanRunoffEquipmentTable)
 ***
+## [Reports -schema](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Reports)
+### [InfraAreasGroupedByMaintenance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InfraAreasGroupedByMaintenance)
+### [HighWayAreasClassl](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/HighWayAreasClassl)
+### [RoadLengthsBySurfaceMaterial](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadLengthsBySurfaceMaterial)
+### [PlaygroundEquipmentList](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PlaygroundEquipmentList)
+### [TreeMaintenanceWorks](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/TreeMaintenanceWorks)
+***
 ##  [Maintenance -schema](MaintenanceSchema)
 ### [MaintenanceCard(MaintenanceClass)](MaintenanceClass)
 ### [MaintenanceRegion](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceRegion)
