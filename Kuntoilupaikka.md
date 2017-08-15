@@ -1,6 +1,6 @@
 ## Kuntoilupaikka / Exercise area
 
-* Kuntoilupaikka on virkistysalue, joka sisältää kuntoilulaitteita.
+* Kuntoilupaikka on kuntoiluun ja urheiluun tarkoitettu virkistysalue, joka sisältää kuntoilulaitteita.
 
 * Exercise area is a recreation area that contains exercise equipments.
 
