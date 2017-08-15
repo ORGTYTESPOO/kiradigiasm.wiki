@@ -86,6 +86,7 @@
 1. [Erityisalue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Erityisalue)
 ### [Bridge](BridgeTable)   
 ### [UnderPass](UnderPassTable) 
+### [CenterLine](CenterLine)
 ***  
 ## [Equipments -schema](EquipmentsSchema)
 ### [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentTable)
