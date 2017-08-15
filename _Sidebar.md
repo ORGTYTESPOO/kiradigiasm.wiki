@@ -217,6 +217,10 @@
 ### [PlaygroundEquipmentList](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PlaygroundEquipmentList)
 ### [TreeMaintenanceWorks](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/TreeMaintenanceWorks)
 ***
+## [History -schema](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/History--schema)
+### [HistoryEvent](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/HistoryEvent)
+### [TrafficSignDeleteReport](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/TrafficSignDeleteReport)
+***
 ##  [Maintenance -schema](MaintenanceSchema)
 ### [MaintenanceCard(MaintenanceClass)](MaintenanceClass)
 ### [MaintenanceRegion](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceRegion)
