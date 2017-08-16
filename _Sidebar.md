@@ -88,7 +88,7 @@
 ### [UnderPass](UnderPassTable) 
 ### [CenterLine](CenterLine)
 ***  
-## [Equipments -schema](EquipmentsSchema)
+## [Equipments -schema](EquipmentSchema)
 ### [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentTable)
 1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Type)
 1. [Model](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Model)
