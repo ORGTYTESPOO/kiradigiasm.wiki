@@ -1,4 +1,8 @@
 ## Omaisuuden hallinnan tietokantataulu / Database of asset management
 
-* Taulu sisältää omaisuuteen liittyvät hallinnolliset teemat
-* Database contains schemas related to asset management
+* Management -kaavio sisältää omaisuuden hallintaan liittyvät tietokantataulut
+* Management -schema contains database tables related to asset management
+
+Kaavio sisältää seuraavat omaisuuden hallintaan liittyvät tietokantataulut:
+* [RequestForTender](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RequestForTender)
+* [RoadMaintenanceDecision](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadMaintenanceDecision)
