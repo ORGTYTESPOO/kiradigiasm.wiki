@@ -4,7 +4,7 @@
 
 |Arvo|Value|Kuva/Picture|
 |----|----|----|
-|[AB](AB)|[AC](AB)||
+|[AB](AB)|[AC](AB)|![AB](https://i2.wp.com/kakedigi.files.wordpress.com/2017/08/img_6142.jpg?ssl=1&w=450)|
 |[ABK](ABK)|||
 |[Betonikivipäällyste](Betonikivipäällyste)|[Concrete-stone pavement](Betonikivipäällyste)|![Betonikivi](https://i0.wp.com/kakedigi.files.wordpress.com/2017/08/img_4558.jpg?ssl=1&w=450)|
 |[Betonilaatta](Betonilaatta)|[Concrete flagstone](Betonilaatta)||
