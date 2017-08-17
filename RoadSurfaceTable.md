@@ -15,7 +15,7 @@
 |[KBAB](KBAB)|[Bitumen rubber asphalt concrete](KBAB)||
 |[Kenttäkivi](Kenttäkivi)|[Fieldstone](Kenttäkivi)|![Kenttäkivi](https://i1.wp.com/kakedigi.files.wordpress.com/2017/08/img_4457.jpg?ssl=1&w=450)|
 |[Kivituhka](Kivituhka)|[Stone dust](Kivituhka)|![Kivituhka](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/kivituhka.jpg?ssl=1&w=450)|
-|[Saumausmassa](Saumausmassa)|[Jointing mass](Saumausmassa)||
+|[Saumausmassa](Saumausmassa)|[Jointing mass](Saumausmassa)|![Saumausmassa](https://i0.wp.com/kakedigi.files.wordpress.com/2017/08/img_6144.jpg?ssl=1&w=450)|
 |[Noppakivi](Noppakivi)||![noppakivi](https://i0.wp.com/kakedigi.files.wordpress.com/2017/08/noppakiveys.jpg?ssl=1&w=450)|
 |[Nupukivi](Nupukivi)|[Sett](Nupukivi)|![nupukivi](https://i1.wp.com/kakedigi.files.wordpress.com/2017/08/nupukivi.jpg?ssl=1&w=450)|
 |[PAP-B](PAPB) | [Soft asphalt concrete](PAPB)||
