@@ -1,6 +1,6 @@
 ## Selite / Description
-* Owner -attribuutti kertoo omaisuuden omistajan.
-* Owner -attribute indicates who owns the asset.
+* Owner kertoo kuka omaisuuden omistaa.
+* Owner indicates who owns the asset.
 
 ## Tyypilliset arvot / Common values
 * Esimerkki Espoon omaisuuden omistajista
