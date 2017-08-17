@@ -1,5 +1,5 @@
 ## Selite / Description
-* Attribuutti kertoo, missä kunnossa omaisuus on.
+* Condition -attribuutti kertoo, missä kunnossa omaisuus on.
 * Condition-attribute indicates the condition of the asset.
 
 ## Tyypilliset arvot / Common values
