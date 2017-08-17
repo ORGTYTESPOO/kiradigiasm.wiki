@@ -1,6 +1,6 @@
 ## Selite / Description
-* PlanNumber kertoo sen suunnitelman numeron, jonka pohjalta omaisuus on suunniteltu.
-* PlanNumber indicates the plan that has been used in order to build the asset.
+* PlanNumber -attribuutti kertoo sen suunnitelman numeron, jonka pohjalta omaisuus on suunniteltu.
+* PlanNumber -attribute indicates the plan that has been used in order to build the asset.
 
 ## Tyypilliset arvot / Common values
 
