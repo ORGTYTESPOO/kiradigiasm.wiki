@@ -1,0 +1,1 @@
+Actor table is the heart of actors-schema
