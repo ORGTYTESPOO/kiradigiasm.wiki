@@ -1,6 +1,6 @@
 ## Selite / Description
-* Possessor -attribuutti kertoo omaisuuden hallitsijan.
-* Possessor -attribute indicates who is possessing the asset.
+* Possessor kertoo omaisuuden hallitsijan.
+* Possessor indicates who is possessing the asset.
 
 ## Tyypilliset arvot / Common values
 
