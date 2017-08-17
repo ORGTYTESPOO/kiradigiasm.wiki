@@ -1,3 +1,3 @@
 ## Selite / Description
-* Kertoo mitä kunnossapito/huoltotöitä omaisuudelle on tehty.
-* Indicates the maintenance works that has been done to asset.
+* Erilaiset kunnossapitotyöt, jotka hinnoitellaan eri tavalla teille, tiemerkinnöille sekä istutetulle kasvillisuudelle. 
+* There are various maintenance works priced diffrently for roads, road markings, planting vegetation, etc.
