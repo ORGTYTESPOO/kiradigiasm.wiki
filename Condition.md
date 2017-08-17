@@ -1,6 +1,6 @@
 ## Selite / Description
-* Kunto(Condition) kertoo, missä kunnossa omaisuus on.
-* Condition indicates the condition of the asset.
+* Attribuutti kertoo, missä kunnossa omaisuus on.
+* Condition-attribute indicates the condition of the asset.
 
 ## Tyypilliset arvot / Common values
 * Vika/Puute / Fault/Shortage
