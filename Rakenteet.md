@@ -7,7 +7,7 @@
 ![Aita](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/aita.jpg?ssl=1&w=450)
 
 
-* [Grilli](Grilli) /[Grill](Grilli)
+* [Grilli](Grilli) / [Grill](Grilli)
   * Asukkaiden käytössä oleva grilli.
   * A public grill for inhabitants.
 
