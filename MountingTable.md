@@ -1,6 +1,6 @@
 ## Kiinnitys/asennuspinta
 * Erilaiset kiinnitystyypit. Kohteet ja pinnat, joissa on kiinnityksiä ja asennuksia. Esimerkiksi liikennemerkki voi olla kiinnitettynä katuvalotolppaan tai rakennuksen seinään.
-* Mounting types.
+* Different mounting types. Trafficsign can be attached for examble to streetlightpole. 
 
 ![kiinnitys](https://i1.wp.com/kakedigi.files.wordpress.com/2017/08/img_6095.jpg?ssl=1&w=450)
 
