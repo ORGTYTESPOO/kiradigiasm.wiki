@@ -1,3 +1,3 @@
 ## Selite / Description
-* Keskiviiva
-* Center line
+* Ajoradan keskilinja
+* Center line of the road
