@@ -238,6 +238,7 @@
 ### [TenderProposal](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/TenderProposal)
 ***
 ##  [Actors -schema](ActorsSchema)
+### [Actor](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ActorTable)
 ### [Owner](Owner)
 ### [Possessor](possessor)
 ### [Maintainer](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Maintainer)
