@@ -5,20 +5,20 @@ For instance they all have a name, some status, an address, a condition etc.
 
 The attributes explained 
 * gid  
-* Name
-* geom_poly
-* geom_line
-* geom_point
+* [Name](Name)
+* [geom_poly](geom_poly)
+* [geom_line](geom_line)
+* [geom_point](geom_point)
 * [landuse](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landuse)
 * [landusetype](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/landusetype)
-* address
-* ValidFrom 
-* ValidTo
+* [address](address)
+* [ValidFrom](ValidFrom) 
+* [ValidTo](ValidTo)
 * [winterMaintenance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/winterMaintenance)
-* addressNumber
+* [addressNumber](addressNumber)
 * [status](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/assetStatus)
-* note
-* additionalInfo
-* partClass
+* [note](note)
+* [additionalInfo](additionalInfo)
+* [partClass](partClass)
 * [planNumber](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/planNumber)
-* condition
+* [condition](condition)
