@@ -1,3 +1,3 @@
-## Kokonaan talvikunnossapidossa / Entirely in winter maintenance
+## Kokonaan talvikunnossapidossa / Entirely on winter maintenance
 * Alueet, jotka ovat kokonaan [talvikunnossapidossa](WinterMaintenance). Esimerkiksi [pääväylät](pääväylä) ja [-kadut](Pääkatu) sekä osa [leikkipaikoista](Leikkipaikka).
-* Areas that are entirely in [winter maintenance](WinterMaintenance). For example [main roads](Pääväylä), [main streets](Pääkatu) and some [playgrounds](Leikkipaikka).
+* Areas that are entirely on [winter maintenance](WinterMaintenance). For example [main roads](Pääväylä), [main streets](Pääkatu) and some [playgrounds](Leikkipaikka).
