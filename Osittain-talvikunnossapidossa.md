@@ -1,1 +1,1 @@
-## Osittain talvikunnossapidossa / Partly in winter maintenance
+## Osittain talvikunnossapidossa / Partly on winter maintenance
