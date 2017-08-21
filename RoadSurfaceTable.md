@@ -7,7 +7,7 @@
 |[AB](AB)|[AC](AB)|![AB](https://i2.wp.com/kakedigi.files.wordpress.com/2017/08/img_6142.jpg?ssl=1&w=450)|
 |[ABK](ABK)|||
 |[Betonikivipäällyste](Betonikivipäällyste)|[Concrete-stone pavement](Betonikivipäällyste)|![Betonikivi](https://i0.wp.com/kakedigi.files.wordpress.com/2017/08/img_4558.jpg?ssl=1&w=450)|
-|[Betonilaatta](Betonilaatta)|[Concrete flagstone](Betonilaatta)||
+|[Betonilaatta](Betonilaatta)|[Concrete flagstone](Betonilaatta)|![betonilaatta](https://i1.wp.com/kakedigi.files.wordpress.com/2017/08/img_6262.jpg?ssl=1&w=450)|
 |[Betoniliukuvalukivi](Betoniliukuvalukivi)|||
 |[Graniittilaatta](Graniittilaatta)|[Granite flagstone](Graniittilaatta)|![graniittilaatta](https://i0.wp.com/kakedigi.files.wordpress.com/2017/08/graniittilaatta.jpg?ssl=1&w=450)|
 |[Graniittinen Reunakivi](GraniittinenReunakivi)|[Granite curb](GraniittinenReunakivi)|![Graniittinen reunakivi](https://i2.wp.com/kakedigi.files.wordpress.com/2017/08/img_4557.jpg?ssl=1&w=450)|
