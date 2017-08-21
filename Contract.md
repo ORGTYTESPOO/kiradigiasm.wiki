@@ -1,3 +1,3 @@
 ## Selite / Description
 * Omaisuuteen liittyvät sopimukset.
-* Asset contracts.
+* Contracts related to the asset.
