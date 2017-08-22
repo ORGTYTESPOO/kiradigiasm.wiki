@@ -1,3 +1,3 @@
 ## Selite / Description
-* Sopimus omaisuuden kunnossapidosta.
+* Omaisuuden kunnossapitoon liittyvät sopimukset.
 * Contract of asset maintenance.
