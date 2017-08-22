@@ -4,7 +4,7 @@ The table holds attributes that all assets have in common.
 For instance they all have a name, some status, an address, a condition etc.    
 
 The attributes explained 
-* gid  
+* [gid](gid) 
 * [Name](Name)
 * [geom_poly](geom_poly)
 * [geom_line](geom_line)
