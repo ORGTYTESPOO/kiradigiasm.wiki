@@ -1,2 +1,2 @@
 ## Selite / Description
-* Taulu toimii linkkinä [asset -taulun](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AssetTable)
+* Taulu toimii linkkinä [asset -taulun](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AssetTable) ja [route -taulun](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RouteTable) välillä.
