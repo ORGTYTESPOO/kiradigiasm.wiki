@@ -1,0 +1,1 @@
+* Media -skeema mahdollistaa valokuvien ottamisen.
