@@ -1,4 +1,4 @@
-## Varustelaji / equipment type
+## Varusteryhmä / equipment group
 * Kaupunkialueiden hulevesijärjestelmän rakenteiden kokonaisuus.
 * Urban runoff system.
 
