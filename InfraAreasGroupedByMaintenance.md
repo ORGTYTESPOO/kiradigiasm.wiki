@@ -1,3 +1,3 @@
 ## Selite / Description
-* Infra-alueet, jotka on luokiteltu hoitoalueisiin.
-* Infra-areas that are classified as maintenance areas.
+* Summa infra-alueiden pinta-aloista, jotka on luokiteltu hoitoalueiden mukaan.
+* Sum of infra-areas that are classified as maintenance areas.
