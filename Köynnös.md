@@ -1,6 +1,6 @@
 ## Köynnös / Climber
-* Köynnös on [kasvillisuutta](vegetation) katu- tai viheralueella.
-* Climber is [vegetation](vegetation) on road- or green area.
+* Köynnös on [kasvillisuutta](vegetation), joka kiertyy tai tarttuu tukeen.
+* Climber is [vegetation](vegetation), that spin or catch to the pillar.
 
 ![Köynnös](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/img_5241.jpg?ssl=1&w=450)
 
