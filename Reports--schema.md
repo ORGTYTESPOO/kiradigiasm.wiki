@@ -1,6 +1,6 @@
 ## Selite / Description
 
-* Reports -skeema sisältää tietokantataulut omaisuuden perusteella tehdyistä raporteista ja lasketuista tilastoista.
+* Reports -skeema sisältää tietokantataulut omaisuuden eri ominaisuuksien perusteella tehdyistä raporteista ja lasketuista tilastoista.
 * Reports -schema contains database tables of asset reports and statistics.
 
 Reports -kaavio sisältää seuraavat omaisuuden raportointiin liittyvät tietokantataulut:
