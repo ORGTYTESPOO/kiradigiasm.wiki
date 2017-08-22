@@ -1,3 +1,3 @@
 ## Selite / Description
-* Lista leikkipaikkojen varusteista
-* List of equipments on playgrounds
+* Lista [leikkipaikkojen](leikkipaikka) [varusteista](equipmentschema).
+* List of [equipments](equipmentschema) on [playgrounds](leikkipaikka).
