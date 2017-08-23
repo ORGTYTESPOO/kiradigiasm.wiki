@@ -1,3 +1,3 @@
 ## Selite / Description
-* Esimerkiksi puiston tai kadun nimi
-* For example name of the park or road
+* Omaisuuden nimi, esimerkiksi puiston tai kadun nimi
+* Name of the asset, for example name of the park or road
