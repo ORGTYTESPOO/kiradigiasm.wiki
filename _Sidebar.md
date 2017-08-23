@@ -4,7 +4,8 @@
 ## [DB performance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/database-performance)   
 # Tables, Attributes and their descriptions  
 ## [asm -schema](asmSchema)   
-### [Asset](AssetTable)    
+### [Asset](AssetTable)
+1. [Gid](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/gid)
 1. [WinterMaintenance](winterMaintenance)   
 1. [AssetStatus](assetStatus)   
 1. [LandUse](landUse)   
