@@ -1,4 +1,4 @@
-## Infraosa tyyppi / Type
+## Infraosa / Type
 
 |Arvo|Value|Kuva|
 |--|--|--|
