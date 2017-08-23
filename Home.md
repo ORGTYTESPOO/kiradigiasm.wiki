@@ -22,4 +22,4 @@ The data model is still under construction. We're aiming to make the model as ef
 
 ![Data model](https://i2.wp.com/kakedigi.files.wordpress.com/2017/08/asm.png?ssl=1&w=450)
 
-_More accurate picture can be found on sidebar: Data model_
+_More accurate picture can be found on the sidebar or following link:_ [Data model](https://i2.wp.com/kakedigi.files.wordpress.com/2017/08/asm.png?ssl=1&w=450)
