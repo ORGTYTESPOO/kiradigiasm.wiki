@@ -21,3 +21,4 @@ We want to build a documented, flexible and open infra asset management database
 The data model is still under construction. We're aiming to make the model as efficient as possible. We'll publish all the results in December 2017! In the meantime fork it and make it your own! :)
 
 ![Data model](https://i2.wp.com/kakedigi.files.wordpress.com/2017/08/asm.png?ssl=1&w=450)
+__More accurate picture can be found on sidebar: Data model
