@@ -56,7 +56,8 @@
        </details>
 ### [AssetRouteLink](AssetRouteLinkTable)   
 ### [Route](RouteTable)   
-### [Vegetation](Vegetation) 
+### [Vegetation](Vegetation)
+1. [VegetationType](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/VegetationType)
 ### [RoadSurface](RoadSurfaceTable)   
 1. <details><summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadSurfaceTable">material</a> </summary>
              <ul>
