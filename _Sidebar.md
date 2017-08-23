@@ -2,7 +2,7 @@
 ## [Installation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/DB-Installation)   
 ## [Tutorials](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tutorials)   
 ## [DB performance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/database-performance)   
-## [Data model](https://i2.wp.com/kakedigi.files.wordpress.com/2017/08/asm.png?ssl=1&w=450)  
+## [Data model](https://raw.githubusercontent.com/ORGTYTESPOO/kiradigiasm/master/asm.png)  
 # Tables, Attributes and their descriptions  
 ## [asm -schema](asmSchema)   
 ### [Asset](AssetTable)
