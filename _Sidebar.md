@@ -185,6 +185,7 @@
              </ul>
           </details>
 ### [UrbanRunoffEquipment](UrbanRunoffEquipmentTable)
+1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/UrbanRunoffEquipmentType)
 ***
 ## [Reports -schema](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Reports--schema)
 ### [InfraAreasGroupedByMaintenance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InfraAreasGroupedByMaintenance)
