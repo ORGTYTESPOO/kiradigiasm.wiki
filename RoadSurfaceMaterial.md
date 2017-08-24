@@ -1,4 +1,5 @@
-* Material -attribuutti kertoo mitä materiaalia kohde on.
+* Material -attribuutti kertoo mitä materiaalia tien pinta on.
+* Material -attribute indicates what is the material of road surface. 
 
 |Arvo|Value|Kuva/Picture|
 |----|----|----|
