@@ -1,5 +1,5 @@
 ## Selite / Description
-* Eri leikkiväline-varusteryhmän varustelajit. Varustelajiin kuuluvat eri leikkivälinetyypit, joita voi sijaita leikkipuistoissa.
+* Leikkiväline-varusteryhmän varustelajit. Varustelajiin kuuluvat eri leikkivälinetyypit, joita voi sijaita leikkipuistoissa.
 * Playground equipment types
 
 |Varustelaji|Equipment type|Kuva|
