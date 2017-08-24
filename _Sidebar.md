@@ -82,6 +82,7 @@
 1. [Installer](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Installer)
 1. [Material](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Material)
 ### [Advertisement](AdvertisementTable)
+1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AdvertisementType)
 ### [Art](ArtTable)
 ### [Crossing](CrossingTable)
 ### [Fence](FenceTable)
