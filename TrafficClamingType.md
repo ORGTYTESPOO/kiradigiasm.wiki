@@ -1,3 +1,5 @@
+* Varustelajiin kuuluvat eri hidastetyypit
+
 |Tyyppi|Type|Kuva|
 |---|---|---|
 |[Kavennus](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kavennus)|[Road narrowing](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kavennus)|![Kavennus](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/kavennus.jpg?ssl=1&w=450)|
