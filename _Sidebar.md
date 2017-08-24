@@ -72,8 +72,8 @@
 ### [UnderPass](UnderPassTable) 
 ### [CenterLine](CenterLine)
 ***  
-## [Equipment -schema](EquipmentSchema)
-### [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentTable)
+# [Equipment -schema](EquipmentSchema)
+## [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentTable)
 1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Type)
 1. [Model](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Model)
 1. [Brand](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Brand)
@@ -81,9 +81,9 @@
 1. [InstallDate](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InstallDate)
 1. [Installer](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Installer)
 1. [Material](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Material)
-## [Advertisement](AdvertisementTable)
-## [Art](ArtTable)
-## [Crossing](CrossingTable)
+### [Advertisement](AdvertisementTable)
+### [Art](ArtTable)
+### [Crossing](CrossingTable)
 ### [Fence](FenceTable)
 ### [Furniture](FurnitureTable)
 1. <details>
