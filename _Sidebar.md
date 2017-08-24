@@ -81,9 +81,9 @@
 1. [InstallDate](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InstallDate)
 1. [Installer](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Installer)
 1. [Material](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Material)
-### [Advertisement](AdvertisementTable)
-### [Art](ArtTable)
-### [Crossing](CrossingTable)
+## [Advertisement](AdvertisementTable)
+## [Art](ArtTable)
+## [Crossing](CrossingTable)
 ### [Fence](FenceTable)
 ### [Furniture](FurnitureTable)
 1. <details>
