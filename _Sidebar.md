@@ -99,6 +99,7 @@
          </details>
 ### [Mounting](MountingTable)
 ### [NoiseBarrier](NoiseBarrierTable)
+1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/NoiceBarrierType)
 ### [PlayGroundEquipment](PlayGroundEquipmentTable)
 1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PlaygroundEquipmentType)
 ### [RoadSurfaceMarking](RoadSurfaceMarkingTable)
