@@ -1,3 +1,3 @@
 ## Selite / Description
-* AssetPhotoLink -taulu toimii linkkinä [asset -taulun](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AssetTable) ja [media -taulun](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Media) välillä. Taulun avulla voidaan yhdistää omaisuus sitä koskevaan valokuvaan.
-* AssetPhotoLink -table is a linkage between [asset -table](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AssetTable) and [media -table](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Media). Table connects the asset to a photo.
+* AssetPhotoLink -taulu toimii linkkinä [asset](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AssetTable) -taulun ja [media](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Media) -taulun välillä. Taulun avulla voidaan yhdistää omaisuus sitä koskevaan valokuvaan.
+* AssetPhotoLink -table is a linkage between [asset](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AssetTable) -table and [media](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Media) -table. Table connects the asset to a photo.
