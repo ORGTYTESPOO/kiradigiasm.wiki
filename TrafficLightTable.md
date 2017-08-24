@@ -1,6 +1,6 @@
 ## Varusteryhmä / equipment group
 
-* Varusteryhmään kuuluvat liikennevalot. TrafficLight -taulu saa attribuutit [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentTable) -taulusta.
+* Varusteryhmään kuuluu liikennevalot. TrafficLight -taulu saa attribuutit [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentTable) -taulusta.
 
 * Equipment group contains trafficlights. TrafficLight -table inherits its attributes from [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentTable) -table.
 
