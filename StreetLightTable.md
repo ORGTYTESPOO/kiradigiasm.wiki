@@ -1,4 +1,4 @@
-## Varustelaji / Equipment type
+## Varusteryhmä / Equipment group
 
 * Katuvalot. Katuvaloja sijaitsee katualueilla, [toreilla](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tori-Aukio) sekä [viheralueilla](Viheralue).
 * Street lights. Street lights are located on road areas, [market places](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tori-Aukio) and [green areas](Viheralue).
