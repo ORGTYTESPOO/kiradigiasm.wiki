@@ -97,20 +97,7 @@
 ### [Mounting](MountingTable)
 ### [NoiseBarrier](NoiseBarrierTable)
 ### [PlayGroundEquipment](PlayGroundEquipmentTable)
-1. <details>
-         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkiv%C3%A4lineet">type</a></summary>
-             <ul>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Hiekkaleikit">Hiekkaleikit</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Jousileikit">Jousileikit</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Karusellit">Karusellit</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Keinuleikit">Keinuleikit</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kiipeilyleikit">Kiipeilyleikit</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkihahmot">Leikkihahmot</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Leikkimökit-ja-katokset">Leikkimökit ja katokset</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Liukuleikit">Liukuleikit</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Yhdistelmäleikit">Yhdistelmäleikit</a></li>
-             </ul>
-         </details>   
+1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PlaygroundEquipmentType)
 ### [RoadSurfaceMarking](RoadSurfaceMarkingTable)
 1. <details>
     <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadSurfaceMarking">type</a></summary>
