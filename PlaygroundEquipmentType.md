@@ -1,3 +1,7 @@
+## Selite / Description
+* Eri leikkivälinetyypit, joita voi sijaita leikkipuistoissa.
+* Playground equipment types
+
 |Varustelaji|Equipment type|Kuva|
 |--|--|--|
 |[Hiekkaleikit](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Hiekkaleikit)|[Sand Plays](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Hiekkaleikit)|![Hiekkaleikit](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/hiekkaleikit.jpg?ssl=1&w=450)|
