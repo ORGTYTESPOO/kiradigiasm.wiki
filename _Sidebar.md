@@ -69,7 +69,8 @@
 1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/InfraPartType)
 1. [FunctionalClass](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/FunctionalClass)
 1. [RoadClass](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadClass)
-### [Bridge](BridgeTable)   
+### [Bridge](BridgeTable)
+1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/BridgeTypes)  
 ### [UnderPass](UnderPassTable) 
 ### [CenterLine](CenterLine)
 ***  
