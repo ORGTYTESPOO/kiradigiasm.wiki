@@ -1,7 +1,7 @@
-## Selite / Description
+## Varusteryhmä / Equipment group
 
-* Kaupunkiympäristössä olevat rakenteet.
-* Structures in urban environment
+* Varusteryhmään kuuluu kaupunkiympäristössä olevat rakenteet. 
+* Equipment group contains structures in urban environment.
 
 ## Varustelajit / Equipment types
 
