@@ -1,6 +1,6 @@
 ## Selite / Description
-* Possessor kertoo omaisuuden hallitsijan.
-* Possessor indicates who is possessing the asset.
+* Possessor kertoo omaisuuden hallitsijan. Possessor -taulu saa attribuutit [Actor](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ActorTable) -taulusta.
+* Possessor indicates who is possessing the asset. Possessor -table inherits its attributes from [Actor](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ActorTable) -table.
 
 ## Tyypilliset arvot / Common values
 * Esimerkki Espoon omaisuuden hallitsijoista.
