@@ -4,4 +4,4 @@
 * Equipment group contains [sculptures](Ulkoveistokset) in build environment. Art -table inherits its attributes from [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentTable) -table.
 
 Attributes explained:
-* 
+* [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ulkoveistokset)
