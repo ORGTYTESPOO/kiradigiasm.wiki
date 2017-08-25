@@ -3,8 +3,9 @@
 * Possessor indicates who is possessing the asset.
 
 ## Tyypilliset arvot / Common values
+* Esimerkki Espoon omaisuuden hallitsijoista.
 
-|Hallitsija|Possessor|
+|Hallitsija (nimi)|Possessor (name)|
 |---|---|
 |Espoon kaupunki (KAKE)|City of Espoo (Public works department)|
 |Espoon kaupunki (Liikuntatoimi)|City of Espoo (Sports Services)|
