@@ -1,0 +1,1 @@
+* TableName -attribuutti kertoo mihin tietokantatauluun muutoksia on tehty.
