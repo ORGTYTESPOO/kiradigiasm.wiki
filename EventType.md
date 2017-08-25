@@ -1,0 +1,1 @@
+* EventType -attribuutti kertoo mitä muutoksia tauluun on tehty.
