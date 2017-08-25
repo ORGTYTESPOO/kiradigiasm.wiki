@@ -152,13 +152,7 @@
 ### [TrafficLight](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/TrafficLightTable)
 ### [TrafficSign](TrafficSignTable)
 ### [TrashEquipment](TrashEquipmentTable)
-1. <details>
-          <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/J%C3%A4te">type</a></summary>
-             <ul>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roska-astia">Roska-astia</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Roskasäiliö">Roskasäiliö</a></li>
-             </ul>
-          </details>
+1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/TrashEquipmentType)
 ### [UrbanRunoffEquipment](UrbanRunoffEquipmentTable)
 1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/UrbanRunoffEquipmentType)
 ***
