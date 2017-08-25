@@ -1,6 +1,6 @@
 ## Selite / Description
 * Owner kertoo kuka omaisuuden omistaa. Owner -taulu saa attribuutit [Actor](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ActorTable) -taulusta.
-* Owner indicates who owns the asset. Owner -table inherits its attributes from [actor](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ActorTable) -table.
+* Owner indicates who owns the asset. Owner -table inherits its attributes from [Actor](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/ActorTable) -table.
 
 ## Tyypilliset arvot / Common values
 * Esimerkki Espoon omaisuuden omistajista
