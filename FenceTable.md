@@ -1,4 +1,4 @@
-## Varustelaji / equipment type
+## Varusteryhmä / equipment group
 
 * [Aita](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Aita) / [Fence](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Aita)
 
