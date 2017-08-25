@@ -4,3 +4,4 @@
 
 Attributes explained:
 * [TableName](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/TableName)
+* [EventType](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EventType)
