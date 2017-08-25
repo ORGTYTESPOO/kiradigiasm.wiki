@@ -1,5 +1,6 @@
 ## Selite / Description
-* Infrapart -taulu sisältää tiedot infra-alueista
+* Infrapart -taulu sisältää tiedot infra-alueista.
+* Infrapart -table contains information about the infraparts.
 
 The attributes explained
 * [SpeedLimit](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SpeedLimit)
