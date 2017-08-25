@@ -1,3 +1,3 @@
 ## Varustelaji / Equipment type
-* Katuvalojen johdot
+* Varusteryhmään kuuluu katuvalojen johdot. StreetLight -taulu saa attribuutit 
 * Streetlight conductors
