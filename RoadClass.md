@@ -1,5 +1,6 @@
 ## Selite / Description
-* RoadClass -attribuutti kertoo katualueen yleisluokan
+* RoadClass-attribuutti kertoo katualueen yleisluokan.
+* RoadClass-attribute the general class of the road area.
 
 |Katualue|Road area|Kuva|
 |---|---|---|
