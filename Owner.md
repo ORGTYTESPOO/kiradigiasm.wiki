@@ -5,7 +5,7 @@
 ## Tyypilliset arvot / Common values
 * Esimerkki Espoon omaisuuden omistajista
 
-|Omistaja|Owner|
+|Omistaja (nimi)|Owner(name)|
 |---|---|
 |Espoon kaupunki|City of Espoo|
 |Valtio|State|
