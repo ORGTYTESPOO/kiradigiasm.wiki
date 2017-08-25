@@ -1,5 +1,6 @@
 ## Selite / Description
-* Attribuutti, joka kertoo infraosan toiminnallisen luokan
+* Attribuutti, joka kertoo [infraosan](InfraPart) toiminnallisen luokan.
+* The attribute indicates the functional class of the [infra part](InfraPart).
 
 ## Katualueiden toiminnalliset luokat / Functional class for road areas
 
