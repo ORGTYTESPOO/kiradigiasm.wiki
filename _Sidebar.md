@@ -137,32 +137,7 @@
 ### [StreetLightStation](StreetLightStationTable)
 ### [StreetSign](StreetSignTable)
 ### [Structure](StructureTable)
-1.  <details>
-         <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Rakenteet">type</a></summary>
-             <ul>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Aita">Aita</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Grilli">Grilli</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Hiekoitushiekkalaatikko">Hiekoitushiekkalaatikko</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Ilmoitustaulu">Ilmoitustaulu</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kaiteet">Kaiteet</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Koirankieltomerkki">Koirankieltomerkki</a>    
-    </li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kukkalaatikko">Kukkalaatikko</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Kyltti">Kyltti</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Lipputanko">Lipputanko</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Mattoteline">Mattoteline</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Opastaulu">Opastaulu</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pumppu">Pumppu</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Puutarhakeinu">Puutarhakeinu</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pyöräteline">Pyöräteline</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Pyykinkuivausteline">Pyykinkuivausteline</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Silta">Silta</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tarinataulu">Tarinataulu</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tomutusteline">Tomutusteline</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viljelylaatikko">Viljelylaatikko</a></li>
-             <li><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Portaat">Portaat</a></li>
-             </ul>
-         </details> 
+1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/StructureType)
 ### [TrafficCalming](TrafficCalmingTable)
 1. <details>
     <summary><a href="https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Trafficcalming">type</a></summary>
