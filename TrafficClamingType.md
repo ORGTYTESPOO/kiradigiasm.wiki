@@ -1,4 +1,6 @@
-* Varustelajiin kuuluvat eri hidastetyypit
+## Varustelaji / equipment type
+* Varustelajiin kuuluvat eri hidastetyypit.
+* Equipment type contains different traffic claming types.
 
 |Tyyppi|Type|Kuva|
 |---|---|---|
