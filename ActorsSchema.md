@@ -10,3 +10,4 @@ Actors -kaavio sisältää seuraavat omaisuuden toimijoihin kuuluvat tietokantat
 * [Payer](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Payer)
 * [Orderer](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Orderer)
 * [Decider](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Decider)
+* [Supplier](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/SupplierTable)
