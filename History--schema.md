@@ -1,4 +1,4 @@
-* History -skeema sisältää tiedot tietokantaan tehdyistä muutoksista.
+* History -skeema sisältää taulut, jotka sisältävät tietoa tietokantaan tehdyistä muutoksista.
 * History -scheme contains changes that has been done to the database.
 
 History -schema contains following tables:
