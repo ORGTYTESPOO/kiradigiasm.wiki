@@ -3,6 +3,7 @@
 * Equipment-schema contains all equipment and their attributes.
 
 Equipment-schema contains following tables:
+* [Equipment](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentTable)
 * [Advertisement](AdvertisementTable)
 * [Art](ArtTable)
 * [Crossing](CrossingTable)
