@@ -1,4 +1,4 @@
-## Leikkiväline tyypit / Playground equipment type
+## Leikkivälinetyypit / Playground equipment type
 * Leikkiväline-varusteryhmän varustelajit. Varustelajeja ovat eri leikkivälinetyypit, joita voi sijaita leikkipuistoissa.
 * Playground equipment types
 
