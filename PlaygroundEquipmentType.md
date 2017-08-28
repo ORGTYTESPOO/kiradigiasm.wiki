@@ -1,4 +1,4 @@
-## Selite / Description
+## Leikkiväline tyypit / Playground equipment type
 * Leikkiväline-varusteryhmän varustelajit. Varustelajeja ovat eri leikkivälinetyypit, joita voi sijaita leikkipuistoissa.
 * Playground equipment types
 
