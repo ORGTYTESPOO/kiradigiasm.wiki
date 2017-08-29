@@ -1,0 +1,1 @@
+* Kertoo kunnossapitotyön yksikön. Esimerkiksi tietylle hoitoalueelle tai katualueelle tehty kunnossapitotyö määritellään neliömetreissä (m²). Kunnossapidon hinta määrittyy yksikön mukaan.
