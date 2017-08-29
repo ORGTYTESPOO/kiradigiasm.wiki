@@ -5,4 +5,5 @@
 Attributes explained:
 * [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceWorkType)
 * [Description](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceWorkDescription)
-*
+* [Unit](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceWorkUnit)
+* [Price](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceWorkPrice)
