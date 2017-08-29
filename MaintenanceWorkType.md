@@ -1,0 +1,1 @@
+* Kunnossapitotyö, joka omaisuudelle on tehdään. Kasvillisuuden kunnossapitotyö voi olla esimerkiksi leikkaus, kastelu, niitto tai rikkaruohojen poisto. Hoidon tarpeesta tehdään useimmissa tapauksissa tilannearvio. Kunnossapitotyöt vaihtelevat vuodenaikojen mukaan.
