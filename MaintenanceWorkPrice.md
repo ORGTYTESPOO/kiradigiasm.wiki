@@ -1,0 +1,1 @@
+* Jokainen katualueisiin, puistoihin, kasvillisuuteen ja varuisteisiin liittyvä kunnossapitotyö hinnoitellaan eritavalla. 
