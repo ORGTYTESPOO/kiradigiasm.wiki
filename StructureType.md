@@ -22,4 +22,4 @@
 |[Tomutusteline](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tomutusteline)|[Dust rack](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tomutusteline)|![Tomutusteline](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/tomutusteline.jpg?ssl=1&w=450)|
 |[Viljelylaatikko](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viljelylaatikko)|[Cultivation box](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viljelylaatikko)||
 |[Portaat](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Portaat)|[Stairway](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Portaat)|![Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450)|
-|Laatikko|Box||
+|[Laatikko](Laatikko)|[Box](Laatikko)||
