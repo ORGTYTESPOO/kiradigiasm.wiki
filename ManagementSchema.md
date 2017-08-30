@@ -1,6 +1,4 @@
-## Omaisuuden hallinnan tietokantataulu / Database of asset management
-
-* Management -kaavio sisältää omaisuuden hallintaan liittyvät tietokantataulut
+* Management -skeema sisältää omaisuuden hallintaan liittyvät tietokantataulut
 * Management -schema contains database tables related to asset management
 
 Kaavio sisältää seuraavat omaisuuden hallintaan liittyvät tietokantataulut:
