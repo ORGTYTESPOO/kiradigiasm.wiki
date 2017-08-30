@@ -1,0 +1,3 @@
+## Puurekisteri / Wood register
+* Puurekisteri on tietokanta, johon jokainen yksittäinen katupuu on yksilöity numerotunnuksin. Tyypillisesti numerointi tapahtuu järjestyksessä kadun tai väylän suunnan mukaisesti.
+* Wood register is a database where every single road-tree is individualised by numeric identifiers. Typically numbering occurs in systematic order that is done according to the orientation of road.
