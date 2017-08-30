@@ -14,8 +14,7 @@
 |Hoitoluokka|Maintenance class|Kuva|
 | ----  | ----  | -- |
 |Hoidon ulkopuolella oleva alue| Area that is out of management ||
-|[A1 Edustusviheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/A1-Edustusviheralue)
-| [A1 Representative green area](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/A1-Edustusviheralue)|![Edustusviheralue](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/img_5246.jpg?ssl=1&w=450)|
+|[A1 Edustusviheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/A1-Edustusviheralue)| [A1 Representative green area](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/A1-Edustusviheralue)|![Edustusviheralue](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/img_5246.jpg?ssl=1&w=450)|
 |[A2 Käyttöviheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%A4ytt%C3%B6viheralue)| [A2 Usage green area](Käyttöviheralue) |![Käyttöviheralue](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/alberganesplanadinpuisto_palvelukartta_leikkipaikat_puistot_2014-039.jpg?ssl=1&w=450)|
 |[A3 Käyttö- ja suojaviheralue](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/K%C3%A4ytt%C3%B6--ja-suojaviheralue)| [A3 Usage- and protection green area](Käyttö--ja-suojaviheralue)|![Käyttö- ja suojaviheralue](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/img_5327.jpg?ssl=1&w=450)|
 |[B1 Maisemapelto](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Maisemapelto)|[B1 Landscape field](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Maisemapelto)||
