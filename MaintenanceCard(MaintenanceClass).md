@@ -4,3 +4,4 @@
 * MaintenanceClass indicates how asset is maintained. Each [road](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Katualueiden-kunnossapitoluokat)- and [green area](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Viheralueiden-kunnossapitoluokat) belongs to some maintenance class.
 
 Attributes explained
+* [Class](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceClass)
