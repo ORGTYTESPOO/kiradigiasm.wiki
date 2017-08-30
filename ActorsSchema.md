@@ -1,4 +1,3 @@
-## Tietokantakaavio toimijoista / Database of actors
 * Actors -skeema sisältää tietokantataulut ja niiden attribuutit toimijoista, jotka ovat yhteydessä omaisuuteen.
 * Actors -schema contains actors and their attributes related to asset.
 
