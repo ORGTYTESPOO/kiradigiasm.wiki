@@ -141,6 +141,7 @@
 ***
 ##  [Maintenance -schema](MaintenanceSchema)
 ### [MaintenanceCard(MaintenanceClass)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceCard(MaintenanceClass))
+1. [Class](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceClass)
 ### [MaintenanceRegion](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceRegion)
 ### [MaintenanceWork](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceWork)
 1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceWorkType)
