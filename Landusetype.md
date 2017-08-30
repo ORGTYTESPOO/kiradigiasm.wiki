@@ -32,7 +32,7 @@
 | [Matonpesupaikka](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Matonpesupaikka) | [Carpet-washing area](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Matonpesupaikka) | ![Matonpesupaikka](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/espoonlahdenmatonpesupaikka1.jpg?ssl=1&w=450) |
 | [Portaat](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Portaat) | [Stairway](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Portaat) | ![Portaat](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/portaat.jpg?ssl=1&w=450) |
 | [Pulkkamäki](Pulkkamäki) | [Toboggan slide](Pulkkamäki) | ![Pulkkamäki](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/pulkkamc3a4ki.jpg?ssl=1&w=450) |
-| Puurekisteri | Wood register ||
+| [Puurekisteri](Puurekisteri) | [Wood register](Puurekisteri) ||
 | [Sähkölinja](Sähkölinja) | [Power line](Sähkölinja) |![Sähkölinja](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/sc3a4hkc3b6linja.jpg?ssl=1&w=450)|
 | [Uimaranta](Uimaranta) | [Uimaranta](Beach) | ![Uimaranta](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/uimaranta1.jpg?ssl=1&w=450) |
 |[Ulkoilualue](Ulkoilualue)|[Outdoor recreation area](Ulkoilualue)|![Ulkoilualue](https://i1.wp.com/kakedigi.files.wordpress.com/2017/07/img_5248.jpg?ssl=1&w=450)|
@@ -42,4 +42,4 @@
 | [Vesiaihe](Vesiaihe) | [Water statue](Vesiaihe) | ![Vesiaihe](https://i1.wp.com/kakedigi.files.wordpress.com/2017/06/soukantorinpuisto_palvelukartta_leikkipaikat_puistot_2014-114-2.jpg?ssl=1&w=450) |
 | [Viheralue](Viheralue) | [Green area](Viheralue) | ![Viheralue](https://i2.wp.com/kakedigi.files.wordpress.com/2017/06/viheralue.jpg?ssl=1&w=450) |
 | [Viljelypalsta](Viljelypalsta) | [Allotment garden](Viljelypalsta) | ![Viljelypalsta](https://i0.wp.com/kakedigi.files.wordpress.com/2017/06/bondaksen-palsta-e1497948738104.jpg?ssl=1&w=450) |
-| Haitalliset kasvilajit | Harmful plant species ||
+| [Haitalliset kasvilajit](Haitalliset kasvilajit) | [Harmful plant species](Haitalliset kasvilajit) ||
