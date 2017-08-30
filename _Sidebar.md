@@ -140,7 +140,7 @@
 ### [TrafficSignDeleteReport](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/TrafficSignDeleteReport)
 ***
 ##  [Maintenance -schema](MaintenanceSchema)
-### [MaintenanceCard(MaintenanceClass)](MaintenanceClass)
+### [MaintenanceCard(MaintenanceClass)](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceCard(MaintenanceClass))
 ### [MaintenanceRegion](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceRegion)
 ### [MaintenanceWork](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceWork)
 1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceWorkType)
