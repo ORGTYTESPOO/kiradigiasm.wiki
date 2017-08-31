@@ -1,3 +1,3 @@
 ## Selite / Description
-* Omaisuuden kunnossapitoon liittyvät sopimukset.
-* Contract of asset maintenance.
+* Taulu sisältää omaisuuden kunnossapitoon liittyvät sopimukset.
+* Table contains contracts of asset maintenance.
