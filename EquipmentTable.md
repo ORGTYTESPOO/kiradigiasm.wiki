@@ -2,7 +2,7 @@ The Equipment table is the heart of equipment -schema. It contains all equipment
 
 Equipment table holds attributes that all equipments have in common. They all have for example type, model and installDate.
 
-The attributes explained
+The attributes explained:
 
 * [type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Type)
 * [model](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Model)
