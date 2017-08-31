@@ -4,7 +4,7 @@
 
 * Route -table contains routes for vulnerable route users or vehicles. Route can be for example emergency route, quality route, or some other type of route. An example route could be "Rantaraitti" in Espoo.
 
-Table contains following attributes:
+Route table contains following attributes:
 * Name
 * Description
 * Type
