@@ -1,1 +1,3 @@
 ## Selite / Description
+* Taulu toimii linkkinä [Asset](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AssetTable) -taulun ja [MaintenanceRegion](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceRegion) -taulun välillä.
+* Table is a link between [Asset](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/AssetTable) -table and [MaintenanceRegion](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/MaintenanceRegion) -table.
