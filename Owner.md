@@ -4,6 +4,7 @@
 
 ## Tyypilliset arvot / Common values
 * Esimerkki Espoon omaisuuden omistajista
+* Examples of the owners of the Espoo's assets
 
 |Omistaja (nimi)|Owner(name)|
 |---|---|
