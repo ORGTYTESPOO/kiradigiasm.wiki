@@ -1,4 +1,4 @@
 ## Selite / Description
 
 * Omaisuuden ylläpitäjä / kunnossapitäjä
-* Asset's maintainer
+* Maintainer of the asset
