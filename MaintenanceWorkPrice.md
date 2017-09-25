@@ -1,1 +1,2 @@
-* Jokainen katualueisiin, puistoihin, kasvillisuuteen ja varuisteisiin liittyvä kunnossapitotyö hinnoitellaan eritavalla. 
+* Jokainen katualueisiin, puistoihin, kasvillisuuteen ja varuisteisiin liittyvä kunnossapitotyö hinnoitellaan eritavalla.
+* Every single maintenance work of roads, parks, vegetation or equipments is priced differently.
