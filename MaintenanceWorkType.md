@@ -1,1 +1,3 @@
+## Selite / Description
 * Kunnossapitotyö, joka omaisuudelle on tehdään. Kasvillisuuden kunnossapitotyö voi olla esimerkiksi leikkaus, kastelu, niitto tai rikkaruohojen poisto. Hoidon tarpeesta tehdään useimmissa tapauksissa tilannearvio. Kunnossapitotyöt vaihtelevat vuodenaikojen mukaan.
+* Maintenance work for the asset. Maintenance work for the vegetation might be for example cutting, irrigation, moving or remowal of weeds. Usually assessment of situation indicates the need of maintenance work. Maintenance work varies according to seasons.
