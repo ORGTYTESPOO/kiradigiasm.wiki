@@ -1,3 +1,3 @@
 ## Selite / Description
 * Tiettyjen [varusteiden](equipmenttable) tietueisiin liittyy symboleita, jotka antavat jotain lisätietoa varusteen ominaisuuksista. Esimerkiksi [katuvaloja](StreetLightTable) käsittelevissä kaavioissa on käytetty symboleja, jotka osoittavat esimerkiksi lampun tehokkuuden tai tyypin.
-* Symbols are related to the records of particular equipment. Symbols are giving some particular information about the equipment. For example charts about [street lights](streetlighttable) contains often symbols that indicates for example effectivity or type of the lamb.
+* Symbols are related to the records of particular [equipment](equipmenttable). Symbols are giving some particular information about the equipment. For example charts about [street lights](streetlighttable) contains often symbols that indicates for example effectivity or type of the lamb.
