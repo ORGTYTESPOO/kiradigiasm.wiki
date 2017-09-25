@@ -1,5 +1,5 @@
 ## Selite / Description
-* Varuste tietokantataulu on Equipment -scheman ydin. Se sisältää kaikki  varuste omaisuudet kuten leikkivälineet, liikennemerkit ja ulkokalusteet. Kaikki varusteryhmät kytkeytyvät tähän tauluun.
+* Varuste tietokantataulu on Equipment -scheman ydin. Se sisältää kaikki  varusteomaisuudet kuten leikkivälineet, liikennemerkit ja ulkokalusteet. Kaikki varusteryhmät kytkeytyvät tähän tauluun.
 
 * The Equipment table is the heart of Equipment -schema. It contains all equipment assets like playground equipments, trafficsigns and furnitures. All equipment groups are connected to this table.
 
