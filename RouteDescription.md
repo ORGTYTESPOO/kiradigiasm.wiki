@@ -1,2 +1,2 @@
-* Attribuutti sisältää kuvauksen reitistä
-* Attribute describes the route
+* Description-attribuutti sisältää kuvauksen reitistä.
+* Description-attribute includes description of the route.
