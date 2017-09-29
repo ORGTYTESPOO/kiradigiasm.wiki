@@ -56,7 +56,10 @@
            </ul>
        </details>
 ### [AssetRouteLink](AssetRouteLinkTable)   
-### [Route](RouteTable)   
+### [Route](RouteTable)
+1. [Name](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Name)
+1. [Description](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RouteDescription)
+1. [Type](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RouteType)
 ### [Vegetation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/VegetationTable)
 1. [VegetationType](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/VegetationType)
 ### [RoadSurface](RoadSurfaceTable)   
