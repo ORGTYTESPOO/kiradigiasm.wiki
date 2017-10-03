@@ -5,3 +5,4 @@
 
 Attributes explained:
 * material
+* [Thickness](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/_new)
