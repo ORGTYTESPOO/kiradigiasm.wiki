@@ -64,7 +64,7 @@
 1. [VegetationType](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/VegetationType)
 ### [RoadSurface](RoadSurfaceTable)   
 1. [Material](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadSurfaceMaterial)
-1. [Thickness](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/_new)
+1. [Thickness](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadSurfaceThickness)
 ### [RoadLayer](RoadLayerTable)
 1. [Material](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/_new)
 1. [Thickness](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/_new) 
