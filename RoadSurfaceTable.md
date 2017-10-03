@@ -4,4 +4,4 @@
 
 The attributes explained:
 * [Material](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadSurfaceMaterial)
-* Thickness
+* [Thickness](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadSurfaceThickness)
