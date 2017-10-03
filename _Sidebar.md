@@ -67,7 +67,7 @@
 1. [Thickness](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadSurfaceThickness)
 ### [RoadLayer](RoadLayerTable)
 1. [Material](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/_new)
-1. [Thickness](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/_new) 
+1. [Thickness](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadLayerThickness) 
 ### [SimplifiedCode](SimplifiedCodeTable)   
 ### [InfraCode](InfraCodeTable)   
 ### [InfraPart](InfraPart)
