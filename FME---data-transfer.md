@@ -1,5 +1,5 @@
-# Tutorials
-* [In English](https://github.com/ORGTYTESPOO/kiradigiasm/blob/master/FME/FME%20Tutorial.pdf)# Instructions for the FME data transfer   
+# Tutorials for the data transfer and how to use the FME -workspace    
+* [In English](https://github.com/ORGTYTESPOO/kiradigiasm/blob/master/FME/FME%20Tutorial.pdf)
 * [Suomeksi](https://github.com/ORGTYTESPOO/kiradigiasm/blob/master/FME/FME%20ohje.pdf)
 
 # The FME- workspace  
