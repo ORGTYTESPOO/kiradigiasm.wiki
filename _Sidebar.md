@@ -1,8 +1,8 @@
 # [Home](home)
 ## [Installation](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/DB-Installation)   
 ## Tutorials
-### [The database tutorials] (https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tutorials)   
-### [FME data transfer tutorial] (https://github.com/ORGTYTESPOO/kiradigiasm/wiki/FME---data-transfer)     
+### [The database tutorials](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Tutorials)   
+### [FME data transfer tutorial](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/FME---data-transfer)     
 ## [DB performance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/database-performance)   
 ## [Data model](https://raw.githubusercontent.com/ORGTYTESPOO/kiradigiasm/master/asm.png)  
 # Tables, Attributes and their descriptions  
