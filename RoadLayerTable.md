@@ -4,5 +4,5 @@
 * A road part consists of various layers in addition to the actual paving. Thickness of the layers depends on the traffic amounts.
 
 Attributes explained:
-* material
+* [Material](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadLayerMaterial)
 * [Thickness](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/_new)
