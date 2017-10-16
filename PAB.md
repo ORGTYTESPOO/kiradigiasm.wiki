@@ -1,4 +1,4 @@
-## PAB-B (Pehmeä asfalttibetoni) / Soft asphalt concrete
+## PAB (Pehmeä asfalttibetoni) / Soft asphalt concrete
 
 * Pehmeä asfalttibetoni on joustava asfalttipäällyste, jota käytetään huonopohjaisilla kaduilla.
 
