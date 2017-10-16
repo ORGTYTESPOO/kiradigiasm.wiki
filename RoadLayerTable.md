@@ -5,4 +5,4 @@
 
 Attributes explained:
 * [Material](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadLayerMaterial)
-* [Thickness](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/_new)
+* [Thickness](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/RoadLayerThickness)
