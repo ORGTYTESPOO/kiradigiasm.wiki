@@ -1,2 +1,2 @@
 ## Selite / Description
-* Tiekerrosten materiaali muodostuu murskekerroksista.
+* Tiekerrosten materiaali on raekooltaan eroavaa murskekerrosta.
