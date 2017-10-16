@@ -1,7 +1,7 @@
 ## Selite / Description
 
-* RoadLayer -taulu sisältää kadun rakennekerrokset, joista katu koostuu päällystekerroksen lisäksi. Tien rakenne vaihtelee sen mukaan, millaista liikenne virtaa se palvelee.
-* A road part consists of various layers in addition to the actual paving.
+* RoadLayer -taulu sisältää kadun rakennekerrokset, joista katu koostuu päällystekerroksen lisäksi. Tien rakenteen paksuus sekä kerrosten määrä vaihtelee sen mukaan, millaista liikenne virtaa se palvelee. Mitä enemmän on liikennettä, sitä enemmän ja paksumpia kerrokset ovat.
+* A road part consists of various layers in addition to the actual paving. Thickness of the layers depends on the traffic amounts.
 
 Attributes explained:
 * material
