@@ -19,7 +19,7 @@
 |[Nupukivi](Nupukivi)|[Sett](Nupukivi)|![nupukivi](https://i1.wp.com/kakedigi.files.wordpress.com/2017/08/nupukivi.jpg?ssl=1&w=450)|
 |[PAP-B](PAPB) | [Soft asphalt concrete](PAPB)|![PAB](https://i1.wp.com/kakedigi.files.wordpress.com/2017/10/20171016_104348.jpg?ssl=1&w=450)|
 |[Reikäle-ruohokivi](Reikäleruohokivi)|||
-|[SIP/SOP](SIPSOP)|[Gravel/sprinkled surfacing]|![SIP/SOP](https://i2.wp.com/kakedigi.files.wordpress.com/2017/10/20171016_103658.jpg?ssl=1&w=450)|
+|[SIP/SOP](SIPSOP)|[Gravel/sprinkled surfacing](SIPSOP)|![SIP/SOP](https://i2.wp.com/kakedigi.files.wordpress.com/2017/10/20171016_103658.jpg?ssl=1&w=450)|
 |[SMA](SMA)|[SMA](SMA)|![SMA](https://i2.wp.com/kakedigi.files.wordpress.com/2017/10/20171016_100745.jpg?ssl=1&w=450)|
 |[Uraremix](Uraremix)|||
 |[VA](VA)||![VA](https://i2.wp.com/kakedigi.files.wordpress.com/2017/10/20171016_101542.jpg?ssl=1&w=450)|
