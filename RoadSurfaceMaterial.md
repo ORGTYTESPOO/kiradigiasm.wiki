@@ -3,7 +3,7 @@
 
 |Arvo|Value|Kuva/Picture|
 |----|----|----|
-|[AB](AB)|[AC](AB)|![AB](https://i2.wp.com/kakedigi.files.wordpress.com/2017/08/img_6142.jpg?ssl=1&w=450)|
+|[AB](AB)|[AC](AB)|![AB](https://i1.wp.com/kakedigi.files.wordpress.com/2017/10/20171016_100932.jpg?ssl=1&w=450)|
 |[ABK](ABK)|||
 |[Betonikivipäällyste](Betonikivipäällyste)|[Concrete-stone pavement](Betonikivipäällyste)|![Betonikivi](https://i0.wp.com/kakedigi.files.wordpress.com/2017/08/img_4558.jpg?ssl=1&w=450)|
 |[Betonilaatta](Betonilaatta)|[Concrete flagstone](Betonilaatta)|![betonilaatta](https://i1.wp.com/kakedigi.files.wordpress.com/2017/08/img_6262.jpg?ssl=1&w=450)|
@@ -20,7 +20,7 @@
 |[PAP-B](PAPB) | [Soft asphalt concrete](PAPB)||
 |[Reikäle-ruohokivi](Reikäleruohokivi)|||
 |[SIP/SOP](SIPSOP)|[Gravel/sprinkled surfacing](SIPSOP)|![SIP/SOP](https://i0.wp.com/kakedigi.files.wordpress.com/2017/07/sipsop.jpg?ssl=1&w=450)|
-|[SMA](SMA)|[SMA](SMA)||
+|[SMA](SMA)|[SMA](SMA)|![SMA](https://i2.wp.com/kakedigi.files.wordpress.com/2017/10/20171016_100745.jpg?ssl=1&w=450)|
 |[Uraremix](Uraremix)|||
 |[VA](VA)|||
 |[Melua vaimentava asfaltti](MeluaVaimentavaAsfaltti)|[Noise-absorbing asphalt](MeluaVaimentavaAsfaltti) ||
