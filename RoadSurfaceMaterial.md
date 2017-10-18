@@ -17,7 +17,7 @@
 |[Saumausmassa](Saumausmassa)|[Jointing mass](Saumausmassa)|![Saumausmassa](https://i0.wp.com/kakedigi.files.wordpress.com/2017/08/img_6144.jpg?ssl=1&w=450)|
 |[Noppakivi](Noppakivi)||![noppakivi](https://i0.wp.com/kakedigi.files.wordpress.com/2017/08/noppakiveys.jpg?ssl=1&w=450)|
 |[Nupukivi](Nupukivi)|[Sett](Nupukivi)|![nupukivi](https://i1.wp.com/kakedigi.files.wordpress.com/2017/08/nupukivi.jpg?ssl=1&w=450)|
-|[PAP-B](PAPB) | [Soft asphalt concrete](PAPB)|![PAB](https://i1.wp.com/kakedigi.files.wordpress.com/2017/10/20171016_104348.jpg?ssl=1&w=450)|
+|[PAB](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PAB)| [Soft asphalt concrete](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/PAB)|![PAB](https://i1.wp.com/kakedigi.files.wordpress.com/2017/10/20171016_104348.jpg?ssl=1&w=450)|
 |[Reikäle-ruohokivi](Reikäleruohokivi)|||
 |[SIP/SOP](SIPSOP)|[Gravel/sprinkled surfacing](SIPSOP)|![SIP/SOP](https://i2.wp.com/kakedigi.files.wordpress.com/2017/10/20171016_103658.jpg?ssl=1&w=450)|
 |[SMA](SMA)|[SMA](SMA)|![SMA](https://i2.wp.com/kakedigi.files.wordpress.com/2017/10/20171016_100745.jpg?ssl=1&w=450)|
