@@ -5,7 +5,7 @@
 ### [FME data transfer tutorial](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/FME---data-transfer)     
 ## [DB performance](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/database-performance)   
 ## [Data model](https://raw.githubusercontent.com/ORGTYTESPOO/kiradigiasm/master/asm.png)  
-# [Tables attributes]()Tables, Attributes and their descriptions  
+# [Tables, Attributes and their descriptions]()  
 ## [asm -schema](asmSchema)   
 ### [Asset](AssetTable)
 1. [Gid](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/gid)
