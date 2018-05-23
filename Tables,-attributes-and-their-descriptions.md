@@ -1,5 +1,3 @@
-# Table, attributes and their descriptions            
-
 1. [Asm schema](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/asmSchema)            
 1. [Equipment schema](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/EquipmentSchema)            
 1. [Reports schema](https://github.com/ORGTYTESPOO/kiradigiasm/wiki/Reports--schema)            
